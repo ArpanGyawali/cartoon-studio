@@ -1,8 +1,10 @@
 # Case #001 v2 voice: final lines (15 Nov 2026)
 
-Script: `episodes/001-emu-war/script-v2.md`. Two voices, both synthetic (Chatterbox voice transfer from Kokoro refs,
+Script: `episodes/001-emu-war/script-v2.md`. Three voices, all synthetic (Proof and the pitch shifts were added in round 3; see
+"Round 3" at the end) (Chatterbox voice transfer from Kokoro refs,
 sha256-checked by `voice/tts.py`, which has no fallback voice; the output carries Resemble's inaudible Perth watermark):
 - **Narrator** (off screen): Chatterbox standard model from Kokoro **bm_fable**, `cartoon_voice/refs/ref_narrator_bm_fable.wav`.
+- **Proof**: Chatterbox standard model from Kokoro **af_heart**, `cartoon_voice/refs/ref_proof_af_heart.wav` (P01, P02).
 - **Mr. Sure**: Chatterbox standard model from Kokoro **am_puck**, `cartoon_voice/refs/ref_sure_am_puck.wav`. S03 and
   S04 are v1's L07 and L08, reused unchanged (S04 is v1's Turbo "Huh... [sigh]" take).
 
@@ -156,3 +158,85 @@ sbatch finalize_lipsync.sh     # picks.json -> takes/, final/ + manifest, remoti
 ```
 From inside an interactive allocation, clear the `SLURM_*` variables before calling `sbatch`, as `scripts/lipsync.sh` does.
 Otherwise `srun` queues as a step behind the interactive shell.
+
+## Round 3: Proof's voice and voice separation (15 Nov 2026)
+Script: `proof_sure.py` (render / score / shift / finalize / refix / report) and `finalize_proof.sh`; picks in
+`proof_picks.json`. **Still nobody has listened.** Everything here comes from ASR plus acoustic features.
+
+### Proof (P01, P02): Kokoro af_heart
+Refs: `cartoon_voice/refs/ref_proof_{af_heart,af_bella,bf_emma}.wav` (Kokoro speed 1.0, a dry "Mm. I heard him. Everyone
+heard him..." text, 13.8-15.3 s). They are in `refs_manifest.json`, and `tts.py`'s guard now accepts the role `proof`;
+the guard is otherwise unchanged. Per voice: 2 settings (0.35 / 0.50 / 0.70 and 0.50 / 0.40 / 0.75) x seeds 101-404 x
+{P01, P02 "colon" (three calls: "Fact check: the army left." / "Twice." / "The emus stayed.", 0.30 s gaps), P02 "split"
+(four calls: "Fact check." + 0.15 s + the rest)}. That is 72 renders.
+
+| Voice | WER-clean takes | Median f0 | Centroid | Pitch SD (st) | Notes |
+| --- | --- | --- | --- | --- | --- |
+| **af_heart** (chosen) | 8 / 24 (P01 4/8, P02 4/16) | 193 Hz | 1398 Hz | 2.4 | lands in the 190-230 Hz target; +5.5 st above the brightened Mr. Sure, +10.5 st above the narrator |
+| bf_emma (runner-up) | 14 / 24 (P01 8/8, P02 6/16) | 165 Hz | 1909 Hz | 2.1 | most reliable and driest, and the brightest timbre. But it is only about 2 st above Mr. Sure (+5 st), and it is British like the narrator |
+| af_bella | 0 / 24 | (210 Hz) | | | babbles: "Good, good. Ortametes stayed", "Ginnos", extra syllables. Rejected |
+
+"Twice." as a one-word generation call was the weak point for every voice (ASR heard "Guice", "Weiss", "Lice", "Voice").
+Finals: the reference values are the shipped files after the shifts below.
+
+| File | Take | Settings | Speech | File | f0 | Pitch SD | ASR |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| P01 | af_heart dryA s101 | 0.35 / 0.50 / 0.70, 0.20 s gap | 1.83 s | 2.00 s | 197 Hz | 2.15 st | "He's sure. Let's check the file." |
+| P02 | af_heart colon dryA s101 | 0.35 / 0.50 / 0.70, 0.30 s gaps | 4.21 s | 4.40 s | 196 Hz | 2.2 st | "Fact check. The army left. Twice. The EMUs stayed." |
+
+The colon beat inside "Fact check: the army left." is the model's own, measured as a 0.10 s pause. "Twice." sits between
+two pauses of about 0.4 s each. Alternates in `takes/`: P01_b (af_heart s303, 2.05 s), P02_b (af_heart split variant at
+0.50 / 0.40 / 0.75 s202: a 0.28 s beat after "Fact check", 4.23 s), and P01_c / P02_c (bf_emma, the runner-up voice).
+`takes.json` has every number.
+
+### Pitch shifts (duration unchanged, sample-exact)
+Method: torchaudio's phase vocoder pitch shift (n_fft 2048, hop 256), then a per-frame cepstral envelope correction
+(1.25 ms lifter, gain limited to +/-18 dB) that leaves the formants moved by alpha x the pitch shift. Then the same
+loudness rule as the masters. Trials (S01-S04 at +3.5 / +4 / +4.5 / +5 st and N03-N07 at -1 / -1.5 / -2 st, each at
+alpha 1 / 0.5 / 0) were judged on WER, 1-8 kHz spectral flatness against the original (rises = phasey or buzzy) and
+centroid (formant shift):
+- alpha 1 (plain phase vocoder) at +5 st moves the centroid up about 5 st (S01 1434 to 1968 Hz): chipmunk.
+- alpha 0 (formants kept) raises the 1-8 kHz flatness by +0.9 to +1.7 dB on S01/S02: buzzier.
+- alpha 0.5 kept the flatness within +/-0.2 dB on S01-S03 at every step, and gave all WER 0.
+
+**Chosen: Mr. Sure +5.0 st (formants +2.5 st); narrator N03-N26 -1.5 st (formants -0.75 st).** N01/N02 are unused and
+not shifted. Originals: `final/orig/` (S01-S04, N03-N26). The shifted files are in `final/` and in
+`remotion/public/episodes/001v2/voice/`.
+
+| Voice | Median f0 before -> after | Centroid before -> after | 1-8 kHz flatness |
+| --- | --- | --- | --- |
+| Narrator N03-N26 | 106 -> 95 Hz | 912 -> 913 Hz | -18.2 -> -18.2 dB |
+| Mr. Sure S01-S03 (S04 "Huh." is mostly unvoiced) | 111 -> 142 Hz measured (148 nominal) | 1340 -> 1453 Hz | -14.3 -> -14.2 dB |
+| Proof P01-P02 | 193 Hz | 1398 Hz | -15.4 dB |
+
+The pitch is pyin at 16 kHz with 64 ms frames, the median over the lines. Single short lines are noisy (+/-1-2 st, and a
+few octave errors to 60 Hz), so the shift sizes are the exact nominal values; the medians are a check. The coordinator's
+115 / 112 Hz baselines came from a different estimator, so "about 105 Hz" for the narrator works out here as 95-98 Hz for
+the same -1.5 st.
+Verification ASR on every shifted file and on P01/P02: all WER 0. N09 is borderline: the first pass heard "rabid fences",
+and a re-check of the same setting heard "rabbit".
+
+### What needs ears (round 3)
+- Proof's timbre against Mr. Sure: the pitch is far apart (193 vs about 145 Hz), but the spectral centroid is about the same
+  (1400 vs 1450 Hz). If they blur, swap to the bf_emma alternates (P01_c / P02_c, centroid 1900-2000 Hz).
+- Mr. Sure at +5 st with the hand-made formant correction: check for a phasey or robotic edge, especially on S04 "Huh.",
+  whose 1-8 kHz flatness fell 5 dB (it got more tonal and less breathy).
+- N09 "rabbit fences" after the shift.
+- "Twice." in P02: a clean word, not "Guice".
+- Lip sync: `lipsync/P01.json`, `P02.json` and `S01-S04.json` were all regenerated (Rhubarb 1.14.0, with the line text).
+
+### Slurm jobs (round 3)
+| Job | What | Partition | Elapsed |
+| --- | --- | --- | --- |
+| 35085671 | Kokoro refs (3) | sapphire | 1 min 08 s |
+| 35085672 | 72 Proof renders | gpu-a100-short (1 x A100) | 4 min 22 s |
+| 35085673 / 35085747 | Proof scoring (cancelled; then a run with an f0 filter that was later dropped) | sapphire | 3 min 40 s |
+| 35085817 | Proof scoring (final features) | sapphire | 4 min 48 s |
+| 35085674 / 35085748 / 35085818 | shift trials (OOM at 16 GB; cancelled; cancelled at N07 with memory climbing, after the S rows were complete) | sapphire | |
+| 35085807 | f0 estimator check | sapphire | <1 min |
+| 35085976 | finalise: masters, shifts, manifests, ASR check, Rhubarb | sapphire | 1 min 44 s |
+| 35085989 | N09 re-check + report | sapphire | |
+
+**Not done (needs approval):** pruning the 66 rejected raw Proof takes in `cartoon_voice/ep001v2/proof/` (72 files; keep
+the 6 listed in `proof_picks.json`). `python3 proof_sure.py finalize proof_picks.json --prune` would do it, but it also
+re-runs the shifts from `final/orig/` (idempotent) and re-masters the takes.

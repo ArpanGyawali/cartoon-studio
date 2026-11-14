@@ -259,7 +259,16 @@ const MUZZLE = "M -30 10 C -20 4 20 4 30 10 C 34 22 18 42 0 52 C -18 42 -34 22 -
  * `facing` is the rig's facing. The notch must stay on her TRUE left ear: when the rig is mirrored
  * (facing -1) the notch is drawn on the other ear in local space so it lands on the correct ear.
  */
-const CatHead: React.FC<{ h: HeadParams; look: Pt; clipId: string; facing: 1 | -1 }> = ({ h, look, clipId, facing }) => {
+/** Talking mouth: Rhubarb A-F/X folded to 3 shapes (0 closed, 1 small open, 2 open). */
+export type CatMouthShape = 0 | 1 | 2;
+export const catMouth = (shape?: string): CatMouthShape => {
+  if (!shape) return 0;
+  if (shape === "A" || shape === "X") return 0;
+  if (shape === "B" || shape === "F" || shape === "E") return 1;
+  return 2; // C, D (and G/H folded to B/C upstream)
+};
+
+const CatHead: React.FC<{ h: HeadParams; look: Pt; clipId: string; facing: 1 | -1; talk?: CatMouthShape }> = ({ h, look, clipId, facing, talk = 0 }) => {
   const yawn = h.mouth > 0.5;
   if (h.profile > 0.5) {
     // profile facing right; ears swivel back with h.ears
@@ -277,7 +286,11 @@ const CatHead: React.FC<{ h: HeadParams; look: Pt; clipId: string; facing: 1 | -
         <path d={innerEar(ear1.b0, ear1.b1, ear1.tip)} fill={palette.teal} />
         <Eyes eyes={[{ c: pt(34, -16), w: 38, tilt: 3 }]} lid={h.lid} shut={h.shut} yawn={yawn} look={{ x: Math.max(0.3, look.x), y: look.y }} clipId={clipId} />
         <path d="M 72 -6 L 80 0 L 72 4 Z" {...inked(palette.nose, 3)} />
-        <path d="M 64 12 Q 56 18 46 16" fill="none" stroke={palette.ink} strokeWidth={3.5} strokeLinecap="round" />
+        {talk === 0 ? (
+          <path d="M 64 12 Q 56 18 46 16" fill="none" stroke={palette.ink} strokeWidth={3.5} strokeLinecap="round" />
+        ) : (
+          <path d={`M 68 10 Q 56 ${talk === 2 ? 34 : 22} 44 14 Z`} {...inked(palette.mouthIn, 3.5)} />
+        )}
       </g>
     );
   }
@@ -315,6 +328,11 @@ const CatHead: React.FC<{ h: HeadParams; look: Pt; clipId: string; facing: 1 | -
           <path d={`M ${fx - 8} 58 Q ${fx} 50 ${fx + 8} 58 L ${fx + 3} 68 L ${fx - 3} 68 Z`} fill={palette.tongue} />
           <path d={`M ${fx - 15} 31 L ${fx - 11} 40 L ${fx - 8} 30 Z`} fill={palette.paper} />
           <path d={`M ${fx + 15} 31 L ${fx + 11} 40 L ${fx + 8} 30 Z`} fill={palette.paper} />
+        </g>
+      ) : talk > 0 ? (
+        <g>
+          <path d={`M ${fx - 11} 31 Q ${fx} 27 ${fx + 11} 31 Q ${fx + 6} ${talk === 2 ? 50 : 40} ${fx} ${talk === 2 ? 51 : 41} Q ${fx - 6} ${talk === 2 ? 50 : 40} ${fx - 11} 31 Z`} {...inked(palette.mouthIn, 3.5)} />
+          {talk === 2 ? <path d={`M ${fx - 5} 46 Q ${fx} 42 ${fx + 5} 46 Q ${fx} 50 ${fx - 5} 46 Z`} fill={palette.tongue} /> : null}
         </g>
       ) : (
         <path
@@ -391,6 +409,12 @@ export type ProofProps = RigPlacement & {
   walking?: boolean;
   /** Frame (relative) of one small satisfied tail flick. */
   tailFlickAt?: number;
+  /** Talking mouth: a Rhubarb shape (A-F, X); folded to 3 cat shapes. */
+  mouth?: string;
+  /** Extra head tilt in degrees (dry, unimpressed delivery). */
+  headTilt?: number;
+  /** 0..1 turns the head from profile/3-4 towards the camera (front view), e.g. to address the viewer. */
+  faceCamera?: number;
 };
 
 const BOUNDS: [number, number, number, number] = [-320, -520, 640, 550];
@@ -408,6 +432,9 @@ export const Proof: React.FC<ProofProps> = ({
   breathe = true,
   walking: walkingProp = true,
   tailFlickAt,
+  mouth,
+  headTilt = 0,
+  faceCamera = 0,
   ...placement
 }) => {
   const frame = useCurrentFrame();
@@ -478,7 +505,9 @@ export const Proof: React.FC<ProofProps> = ({
   const blinkAmt = blink(frame, fps, blinkSeed);
   const slow = slowBlinkAt !== undefined ? slowBlink(frame, slowBlinkAt) : 0;
   const lid = Math.max(lidOverride ?? p.head.lid, blinkAmt, slow);
-  const head = { ...p.head, lid };
+  const head = faceCamera > 0
+    ? { ...p.head, lid, turn: lerp(p.head.turn, 0, faceCamera), profile: faceCamera > 0.5 ? 0 : p.head.profile, rot: p.head.rot + headTilt }
+    : { ...p.head, lid, rot: p.head.rot + headTilt };
   const chest = CHEST[p.kind];
   const collar = COLLAR[p.kind];
 
@@ -503,7 +532,7 @@ export const Proof: React.FC<ProofProps> = ({
           {t.front >= 0.5 ? tailEl : null}
           {collar ? <InkStroke d={collar} width={8} color={palette.collar} ink={3} /> : null}
           <g transform={`translate(${head.x} ${head.y}) rotate(${head.rot})`}>
-            <CatHead h={head} look={lookAt} clipId={clipId} facing={placement.facing ?? 1} />
+            <CatHead h={head} look={lookAt} clipId={clipId} facing={placement.facing ?? 1} talk={catMouth(mouth)} />
           </g>
         </g>
       </g>

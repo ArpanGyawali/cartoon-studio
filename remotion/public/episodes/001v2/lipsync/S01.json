@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/episodes/001-emu-war/voice-v2/final/S01.wav",
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/remotion/public/episodes/001v2/voice/S01.wav",
     "duration": 1.83
   },
   "mouthCues": [
-    { "start": 0.00, "end": 0.09, "value": "X" },
-    { "start": 0.09, "end": 0.89, "value": "B" },
-    { "start": 0.89, "end": 1.10, "value": "X" },
-    { "start": 1.10, "end": 1.20, "value": "B" },
-    { "start": 1.20, "end": 1.41, "value": "D" },
-    { "start": 1.41, "end": 1.48, "value": "B" },
-    { "start": 1.48, "end": 1.56, "value": "A" },
-    { "start": 1.56, "end": 1.74, "value": "B" },
+    { "start": 0.00, "end": 0.08, "value": "X" },
+    { "start": 0.08, "end": 0.87, "value": "B" },
+    { "start": 0.87, "end": 1.09, "value": "X" },
+    { "start": 1.09, "end": 1.19, "value": "B" },
+    { "start": 1.19, "end": 1.40, "value": "D" },
+    { "start": 1.40, "end": 1.47, "value": "B" },
+    { "start": 1.47, "end": 1.55, "value": "A" },
+    { "start": 1.55, "end": 1.74, "value": "B" },
     { "start": 1.74, "end": 1.83, "value": "X" }
   ]
 }

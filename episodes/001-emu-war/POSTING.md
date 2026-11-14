@@ -1,6 +1,6 @@
 # Case #001 posting kit (v2, story-first)
 
-File: renders/case001v2/case001v2.mp4 (1080x1920, 76.7 s, -14.0 LUFS). Upload natively to each app. (v1, renders/case001/case001.mp4, is superseded.)
+File: renders/case001v2/case001v2.mp4 (1080x1920, 80.7 s, -14.0 LUFS). Upload natively to each app. (v1, renders/case001/case001.mp4, is superseded.)
 
 ## Caption (all platforms)
 In 1932, Australia sent soldiers with machine guns to fight emus. Mr. Sure is sure he knows who won.
@@ -22,7 +22,7 @@ Sources for Case #001:
 Timeline: began 2 Nov 1932, guns withdrawn 8 Nov, back in the field 13 Nov, ended 10 Dec. The dam jam and the truck chase are reported details. "10 bullets per emu" is the army's own count (986 birds for 9,860 rounds); historians dispute the real toll. Did the emus "win"? The guns were withdrawn twice; farmers turned to fences and bounties.
 
 ## Per platform
-- TikTok / Instagram: turn on the AI-generated content label. Instagram may reach fewer people past 90 s; this is 77 s.
+- TikTok / Instagram: turn on the AI-generated content label. Instagram may reach fewer people past 90 s; this is 81 s.
 - YouTube Shorts: title "Australia vs. emus, 1932 | Case #001". Do NOT tick "altered or synthetic content" (cartoon, nothing realistic).
 - Facebook Reels: same caption.
-- After posting: log in analytics/log.csv (hook_type question, opening_device standoff, payoff_kind visual pop-back, anchor_type animal, proof_reaction tally+file, length_s 77).
+- After posting: log in analytics/log.csv (hook_type question, opening_device standoff, payoff_kind visual pop-back, anchor_type animal, proof_reaction tally+file, length_s 81).

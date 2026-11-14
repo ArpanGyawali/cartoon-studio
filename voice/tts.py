@@ -48,7 +48,7 @@ def verify_ref(ref):
     p = Path(ref).resolve()
     if p.parent != REFS_DIR:
         die(f"ref {p} is not inside {REFS_DIR}")
-    if not re.fullmatch(r"ref_(sure|narrator)_(af|am|bf|bm)_[a-z]+\.wav", p.name):
+    if not re.fullmatch(r"ref_(sure|narrator|proof)_(af|am|bf|bm)_[a-z]+\.wav", p.name):
         die(f"ref name {p.name} is not ref_<role>_<kokoro voice>.wav")
     if not p.is_file():
         die(f"ref {p} does not exist")
@@ -184,7 +184,7 @@ def run_jobs(path):
 def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
-    r = sp.add_parser("ref"); r.add_argument("--role", choices=["sure", "narrator"], required=True)
+    r = sp.add_parser("ref"); r.add_argument("--role", choices=["sure", "narrator", "proof"], required=True)
     r.add_argument("--voice", required=True); r.add_argument("--text", required=True); r.add_argument("--speed", type=float, default=1.0)
     c = sp.add_parser("check-ref"); c.add_argument("ref")
     l = sp.add_parser("line")

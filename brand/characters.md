@@ -24,7 +24,7 @@ Names: the clerk is **Mr. Sure**, the cat is **Proof**. (CLAUDE.md and older not
 - Eyes at least 8% of head height, pupils that clearly travel toward what he looks at. Shape language round and soft.
 
 ### Voice
-- Voice (chosen by ear 2026-11-15; brightened about +2 semitones in post on 2026-11-15 so he never sounds like the narrator): Chatterbox standard model, voice transfer from the synthetic Kokoro voice **am_puck** (ref /data/gpfs/projects/punim0406/cartoon_voice/refs/ref_sure_am_puck.wav). Smug lines 0.85/0.30/0.80, caught-out 0.40/0.50/0.70, setup 0.50/0.50/0.80 (exaggeration/cfg_weight/temperature). See voice/SETUP.md. Smug and warm, slows down when he is sure (~140 wpm on the wrong guess, 160-170 wpm on setup lines), deflates on the caught-out beat.
+- Voice (chosen by ear 2026-11-15; brightened +5 semitones in post on 2026-11-15, formants +2.5 st, so he never sounds like the narrator (who is shifted -1.5 st); see episodes/001-emu-war/voice-v2/VOICE.md, Round 3): Chatterbox standard model, voice transfer from the synthetic Kokoro voice **am_puck** (ref /data/gpfs/projects/punim0406/cartoon_voice/refs/ref_sure_am_puck.wav). Smug lines 0.85/0.30/0.80, caught-out 0.40/0.50/0.70, setup 0.50/0.50/0.80 (exaggeration/cfg_weight/temperature). See voice/SETUP.md. Smug and warm, slows down when he is sure (~140 wpm on the wrong guess, 160-170 wpm on setup lines), deflates on the caught-out beat.
 - Reaction bank, made once and reused: "huh", gulp, throat clear, tie-adjust. Logged in brand/sound-credits.md.
 
 ## Proof (the cat)
@@ -34,7 +34,7 @@ Names: the clerk is **Mr. Sure**, the cat is **Proof**. (CLAUDE.md and older not
 - One notched ear (left), so she stays recognisable back-turned or asleep.
 - Colours (from the Gemini concepts): charcoal #23262B fur with deep-teal inner ears and chest patch, lamp-yellow half-lidded eyes, one white front paw, a thin stamp-red collar (echoes Mr. Sure's tie). Charcoal on night is only 1.25:1, so she always sits in the lamp pool or gets the paper rim.
 - Concept lessons: the slim, long-necked, triangular build and the spiral tail are the keepers. Fix: in silhouette her front-sitting and back-turned poses were identical. Back-turned must show the head in profile over the shoulder (nose and chin break the outline), ears swivelled back, and the tail trailing out to one side instead of curled up.
-- Voice (decided 2026-11-15): a cool, dry, unimpressed woman's voice (Chatterbox from a synthetic Kokoro female voice; config in brand/sound-credits.md). Clearly distinct from the narrator (male British) and Mr. Sure (brighter male US). The chirp SFX stays for non-speaking reactions.
+- Voice (decided 2026-11-15): a cool, dry, unimpressed woman's voice (Chatterbox standard model from the synthetic Kokoro voice **af_heart**, ref cartoon_voice/refs/ref_proof_af_heart.wav, 0.35/0.50/0.70; about 195 Hz; config in brand/sound-credits.md). Clearly distinct from the narrator (male British) and Mr. Sure (brighter male US). The chirp SFX stays for non-speaking reactions.
 
 ### Proof's reaction bank (replaces the fixed ending)
 1. Slow unimpressed blink

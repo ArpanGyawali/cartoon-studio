@@ -93,7 +93,7 @@ const Story: React.FC = () => {
 };
 
 /** Fact pill with the active word highlighted ("word@n" = its n-th occurrence). */
-const Fact: React.FC<{ text: string; active?: string }> = ({ text, active }) => {
+const Fact: React.FC<{ text: string; active?: string; y?: number }> = ({ text, active, y }) => {
   const [aw, an] = (active ?? "").split("@");
   const nth = an ? Number(an) : 1;
   let seen = 0;
@@ -106,7 +106,7 @@ const Fact: React.FC<{ text: string; active?: string }> = ({ text, active }) => 
     });
   const n = text.length;
   const fontSize = n > 30 ? 46 : n > 25 ? 52 : n > 21 ? 58 : 64;
-  return <CaptionPill words={words} at={0} fontSize={fontSize} />;
+  return <CaptionPill words={words} at={0} fontSize={fontSize} y={y} />;
 };
 
 const Captions: React.FC = () => {
@@ -117,7 +117,7 @@ const Captions: React.FC = () => {
       {CAPTIONS.map((c, i) => (
         <Sequence key={i} from={c.from} durationInFrames={c.to - c.from} layout="none" name={`caption: ${c.text}`}>
           {c.kind === "question" ? <QuestionCard text={c.text} /> : null}
-          {c.kind === "fact" ? <Fact text={c.text} active={c.active} /> : null}
+          {c.kind === "fact" ? <Fact text={c.text} active={c.active} y={c.y} /> : null}
           {c.kind === "guess" && c.text.startsWith("The army") ? <GuessCloud text={c.text} x={690} y={690} w={560} tailTo={{ x: head2.x + 60, y: head2.y }} at={0} /> : null}
           {c.kind === "guess" && c.text.startsWith("Three") ? <GuessCloud text={c.text} x={640} y={470} w={520} tailTo={{ x: head9.x + 70, y: head9.y }} at={0} tilt={3} /> : null}
         </Sequence>
@@ -146,7 +146,7 @@ const CountLabel: React.FC = () => (
 );
 
 // ---------------------------------------------------------------- sound
-const VOICE: LineId[] = ["S01", "N01", "N02", "N03", "N04", "N05", "N07", "N08", "N09", "N10", "N11", "N12", "N13", "N14", "S02", "N15", "N16", "N17", "N18", "N19", "N20", "N21", "N22", "N23", "N24", "S03", "N25", "N26", "S04"];
+const VOICE: LineId[] = ["S01", "P01", "N03", "N04", "N05", "N07", "N08", "N09", "N10", "N11", "N12", "N13", "N14", "S02", "N15", "N16", "N17", "N18", "N19", "N20", "N21", "N22", "N23", "N24", "S03", "N25", "N26", "S04", "P02"];
 type Sfx = { at: number; src: string; v: number };
 export const SFX: Sfx[] = [
   { at: 0, src: "v2_wind", v: 0.3 },
@@ -208,6 +208,7 @@ export const SFX: Sfx[] = [
   { at: G.cloudPop + 2, src: "v2_squeak", v: 0.5 },
   { at: G.proofHop, src: "tick_soft", v: 0.3 },
   { at: G.tick, src: "v2_chalk", v: 0.6 },
+  { at: G.hopDown + 12, src: "tick_soft", v: 0.35 },
   { at: G.chirp - 3, src: "cat_chirp", v: 0.85 },
 ];
 
@@ -223,7 +224,7 @@ export const Case001v2: React.FC<Case001v2Props> = ({ showSafeZone }) => {
       <Sequence from={L.S03.start + 20} durationInFrames={PUSHES[2].at - 6 - L.S03.start - 20} layout="none" name="army's own count + REPORTED">
         <CountLabel />
       </Sequence>
-      {VOICE.map((id) => (
+      {VOICE.filter((id) => L[id].hasFile).map((id) => (
         <Sequence key={id} from={L[id].start} layout="none" name={`voice ${id}`}>
           <Audio src={staticFile(`episodes/001v2/voice/${id}.wav`)} volume={id.startsWith("S") ? 1.06 : 1} />
         </Sequence>

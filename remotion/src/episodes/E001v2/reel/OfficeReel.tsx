@@ -3,7 +3,7 @@
 // caught out + Proof chalks the tally (wide, s17). The camera is always back at the wide shot when
 // a push or pull happens, so the wall screen lines up with the story picture.
 import React from "react";
-import { Easing, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { continueRender, delayRender, Easing, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Camera, REEL_ZOOM, REEL_ZOOM_ORIGIN, reelToScreen } from "../../../camera/Camera";
 import { NightOffice, screenTileRect, SET, STORY_TILE } from "../../../sets/NightOffice";
 import { MrSure, type SurePoseName } from "../../../rigs/MrSure";
@@ -25,6 +25,8 @@ const WIDE: Shot = { zoom: REEL_ZOOM, origin: REEL_ZOOM_ORIGIN };
 const TWO: Shot = { zoom: 1.5, origin: [540, 1406] };
 const CLOSE: Shot = { zoom: 1.5, origin: [400, 1798] };
 const ENDING: Shot = { zoom: 1.24, origin: [600, 1200] };
+/** Proof's verdict by the tally: close enough that her mouth reads on a phone. */
+const VERDICT: Shot = { zoom: 1.5, origin: [780, 880] };
 
 const mix = (a: Shot, b: Shot, t: number): Shot => ({
   zoom: a.zoom + (b.zoom - a.zoom) * t,
@@ -38,7 +40,10 @@ const inOut = (f: number, a: number, b: number) =>
 export const officeShot = (f: number): Shot => {
   if (f >= M.s9 && f < M.s10) return mix(WIDE, TWO, inOut(f, M.s9 + 9, PUSHES[1].at - 1));
   if (f >= M.s14 && f < M.s15) return mix(WIDE, CLOSE, inOut(f, M.s14 + 9, PUSHES[2].at - 1));
-  if (f >= M.s17) return mix(WIDE, ENDING, inOut(f, G.caughtOut - 6, PUSHES[3].at - 1));
+  if (f >= M.s17) {
+    const base = mix(WIDE, ENDING, inOut(f, G.caughtOut - 6, PUSHES[3].at - 1));
+    return mix(base, VERDICT, inOut(f, L.P02.start - 8, G.hopDown + 4));
+  }
   return WIDE;
 };
 export const toScreen = (s: Shot, x: number, y: number) => reelToScreen(x, y, s.zoom, s.origin);
@@ -58,6 +63,40 @@ const CUES: { start: number; cues: MouthCue[]; dur: number }[] = [
 ];
 const mouthAt = (f: number, fps: number): MouthShape | undefined => {
   for (const l of CUES) if (f >= l.start && f < l.start + l.dur * fps) return mouthAtFrame(l.cues, f, fps, l.start);
+  return undefined;
+};
+
+// ---------------------------------------------------------------- Proof's voice (P01, P02)
+type Cues = { P01: MouthCue[]; P02: MouthCue[] };
+let cueCache: Cues | null = null;
+/** Loads Proof's Rhubarb files at render time (they may not exist yet: then no cues). */
+const useProofCues = (): Cues => {
+  const [cues, setCues] = React.useState<Cues | null>(cueCache);
+  const [handle] = React.useState(() => (cueCache ? null : delayRender("Proof lipsync")));
+  React.useEffect(() => {
+    if (cueCache) return;
+    const get = (id: string) =>
+      fetch(staticFile(`episodes/001v2/lipsync/${id}.json`))
+        .then((r) => (r.ok ? r.json() : { mouthCues: [] }))
+        .then((j: { mouthCues?: MouthCue[] }) => j.mouthCues ?? [])
+        .catch(() => [] as MouthCue[]);
+    Promise.all([get("P01"), get("P02")]).then(([P01, P02]) => {
+      cueCache = { P01, P02 };
+      setCues(cueCache);
+      if (handle !== null) continueRender(handle);
+    });
+  }, [handle]);
+  return cues ?? { P01: [], P02: [] };
+};
+/** Proof's mouth at a global frame: real cues if present, else a placeholder chatter while the line plays. */
+const proofMouth = (f: number, fps: number, cues: Cues): string | undefined => {
+  for (const id of ["P01", "P02"] as const) {
+    const l = L[id];
+    if (f < l.start || f >= l.end) continue;
+    if (cues[id].length) return mouthAtFrame(cues[id], f, fps, l.start);
+    const k = Math.floor((f - l.start) / 3) % 4;
+    return f > l.end - 4 ? "X" : ["B", "C", "B", "X"][k];
+  }
   return undefined;
 };
 
@@ -83,7 +122,7 @@ const Sure: React.FC = () => {
   const wilt = f >= M.s14 && f < M.s15 ? lin(f, L.S03.start + 6, L.S03.end, 0, 84) : f >= G.caughtOut ? lin(f, G.caughtOut, G.caughtOut + 20, 0, 34) : 0;
   const holding = f >= G.sip - 2 && f < L.S02.end + 4;
   const look =
-    f < M.s3 ? { x: 0.3, y: -0.6 } : f < M.s14 ? { x: 0.9, y: -0.2 } : f < M.s15 ? { x: 1, y: 0.7 } : f < G.caughtOut ? { x: 0.3, y: -0.6 } : { x: 0.1, y: -0.9 };
+    f >= L.P01.start && f < M.s3 ? { x: 1, y: 0.25 } : f < M.s3 ? { x: 0.3, y: -0.6 } : f < M.s14 ? { x: 0.9, y: -0.2 } : f < M.s15 ? { x: 1, y: 0.7 } : f < G.caughtOut ? { x: 0.3, y: -0.6 } : { x: 0.1, y: -0.9 };
   return (
     <MrSure
       x={SURE_X}
@@ -106,42 +145,81 @@ const Sure: React.FC = () => {
 
 const PROOF_DESK = { x: 770, y: SET.deskY + 2, s: 0.9 };
 const PROOF_SHELF = { x: 762, y: 742, s: 0.6 };
+const PROOF_FILE = { x: 770, y: SET.deskY + 2, s: 0.9 };
 const ProofActor: React.FC = () => {
   const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const cues = useProofCues();
+  const mouth = proofMouth(f, fps, cues);
+  // dry delivery: a slow little head tilt while she talks
+  const talking = mouth !== undefined;
+  const tilt = talking ? Math.sin((f / fps) * Math.PI * 0.9) * 5 : 0;
   if (f >= M.s14 && f < M.s15) return null; // off frame in the close shot anyway
   if (f < G.proofHop) {
-    const pose: ProofPoseName = f >= M.s9 && f >= G.proofTurn && f < M.s10 + 4 ? "look" : "sit";
-    const side = f >= G.proofSideEye && f < M.s3 + 10;
+    // s2: side-eye at him during the guess, "He's sure." to him (profile), "Let's check the file." to camera
+    const inS2 = f < M.s3 + 10;
+    const toCam = inS2 ? ip(f, G.proofToCamera - 3, G.proofToCamera + 5, 0, 1, Easing.inOut(Easing.cubic)) : 0;
+    const atHim = inS2 && f >= G.proofSideEye && f < G.proofToCamera + 2;
+    const pose: ProofPoseName = atHim ? "look" : f >= M.s9 && f >= G.proofTurn && f < M.s10 + 4 ? "look" : "sit";
     return (
       <Proof
         x={PROOF_DESK.x - (f >= M.s9 && f < M.s10 ? 80 : 0)}
         y={PROOF_DESK.y}
         scale={PROOF_DESK.s}
         facing={-1}
-        poseKeys={[{ at: 0, value: "sit" }, { at: G.proofTurn, value: pose }, { at: M.s10 + 4, value: "sit" }]}
-        lookAt={side ? { x: 1, y: 0.1 } : pose === "look" ? { x: 1, y: -0.35 } : { x: 0.2, y: 0.1 }}
-        lid={side ? 0.62 : pose === "look" ? 0.55 : undefined}
-        slowBlinkAt={G.proofTurn + 14}
+        pose={pose}
+        mouth={mouth}
+        headTilt={inS2 ? tilt + 6 * toCam : 0}
+        faceCamera={toCam}
+        lookAt={toCam > 0.5 ? { x: 0, y: 0.05 } : atHim ? { x: 1, y: -0.15 } : pose === "look" ? { x: 1, y: -0.35 } : { x: 0.2, y: 0.1 }}
+        lid={toCam > 0.5 ? 0.55 : atHim ? 0.6 : pose === "look" ? 0.55 : undefined}
+        slowBlinkAt={inS2 ? G.proofToCamera + 10 : G.proofTurn + 14}
         blinkSeed="v2-proof"
       />
     );
   }
-  // the hop up to the shelf beside the tally (an arc, shrinking as she goes back to the wall)
-  const u = ip(f, G.proofHop, G.proofHop + 12, 0, 1, Easing.inOut(Easing.quad));
-  const x = PROOF_DESK.x + (PROOF_SHELF.x - PROOF_DESK.x) * u;
-  const y = PROOF_DESK.y + (PROOF_SHELF.y - PROOF_DESK.y) * u - Math.sin(u * Math.PI) * 160;
-  const s = PROOF_DESK.s + (PROOF_SHELF.s - PROOF_DESK.s) * u;
+  if (f < G.hopDown) {
+    // up to the shelf beside the tally, deliver the verdict to camera, chalk the tick on "The emus stayed."
+    const u = ip(f, G.proofHop, G.proofHop + 12, 0, 1, Easing.inOut(Easing.quad));
+    const x = PROOF_DESK.x + (PROOF_SHELF.x - PROOF_DESK.x) * u;
+    const y = PROOF_DESK.y + (PROOF_SHELF.y - PROOF_DESK.y) * u - Math.sin(u * Math.PI) * 160;
+    const sc = PROOF_DESK.s + (PROOF_SHELF.s - PROOF_DESK.s) * u;
+    const chalking = f >= G.tick - 6 && f < G.tick + 12;
+    return (
+      <Proof
+        x={x}
+        y={y}
+        scale={sc}
+        facing={-1}
+        pose={u < 1 ? "walkOut" : chalking ? "pawTap" : "sit"}
+        walking={false}
+        mouth={mouth}
+        headTilt={tilt}
+        faceCamera={u >= 1 && !chalking ? 1 : 0}
+        lookAt={chalking ? { x: 0.6, y: -0.4 } : { x: 0, y: 0.05 }}
+        lid={0.55}
+        slowBlinkAt={L.P02.start + 26}
+        blinkSeed="v2-proof"
+      />
+    );
+  }
+  // hop down onto the case file and sit on it (reaction #5), one satisfied tail flick on the chirp
+  const u = ip(f, G.hopDown, G.hopDown + 12, 0, 1, Easing.inOut(Easing.quad));
+  const x = PROOF_SHELF.x + (PROOF_FILE.x - PROOF_SHELF.x) * u;
+  const y = PROOF_SHELF.y + (PROOF_FILE.y - PROOF_SHELF.y) * u - Math.sin(u * Math.PI) * 140;
+  const sc = PROOF_SHELF.s + (PROOF_FILE.s - PROOF_SHELF.s) * u;
   return (
     <Proof
       x={x}
       y={y}
-      scale={s}
+      scale={sc}
       facing={-1}
-      poseKeys={[{ at: G.proofHop, value: "walkOut" }, { at: G.proofHop + 12, value: "sit" }, { at: G.tick - 6, value: "pawTap" }, { at: G.tick + 14, value: "sit" }]}
+      pose={u < 1 ? "walkOut" : "sitOnFile"}
       walking={false}
-      lookAt={f < G.tick + 14 ? { x: 0.6, y: -0.4 } : { x: -0.2, y: 0.2 }}
-      lid={0.5}
+      lookAt={{ x: 0.1, y: 0.1 }}
+      lid={0.6}
       tailFlickAt={G.chirp}
+      slowBlinkAt={G.sitOnFile + 6}
       blinkSeed="v2-proof"
     />
   );

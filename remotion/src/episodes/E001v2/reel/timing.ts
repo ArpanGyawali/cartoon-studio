@@ -11,14 +11,28 @@ import manifest from "../../../../public/episodes/001v2/voice/manifest.json";
 export const FPS = 30;
 
 export type LineId =
-  | "S01" | "N01" | "N02" | "N03" | "N04" | "N05" | "N07" | "N08" | "N09" | "N10" | "N11" | "N12" | "N13"
+  | "S01" | "P01" | "N01" | "N02" | "N03" | "N04" | "N05" | "N07" | "N08" | "N09" | "N10" | "N11" | "N12" | "N13"
   | "N14" | "S02" | "N15" | "N16" | "N17" | "N18" | "N19" | "N20" | "N21" | "N22" | "N23" | "N24" | "S03"
-  | "N25" | "N26" | "S04";
+  | "N25" | "N26" | "S04" | "P02";
 
+/**
+ * Proof's lines (added 2026-11-15, being recorded). Until P01/P02 appear in the manifest, these
+ * estimates hold their place (no audio plays, the mouth chatters on a placeholder rhythm). When the
+ * files land, the manifest durations take over automatically: the retime is this one table.
+ */
+const PENDING: Partial<Record<LineId, { duration: number; text: string }>> = {
+  P01: { duration: 2.3, text: "He's sure. Let's check the file." },
+  P02: { duration: 3.6, text: "Fact check: the army left. Twice. The emus stayed." },
+};
+type ManifestLine = { file: string; duration: number; text: string; speaker: string; speech: number };
 const durOf = (id: LineId) => {
-  const l = manifest.lines.find((x) => x.file === `${id}.wav`);
-  if (!l) throw new Error(`voice manifest has no ${id}.wav`);
-  return { frames: Math.ceil(l.duration * FPS), text: l.text, speaker: l.speaker, speech: l.speech };
+  const l = (manifest.lines as ManifestLine[]).find((x) => x.file === `${id}.wav`);
+  if (!l) {
+    const p = PENDING[id];
+    if (!p) throw new Error(`voice manifest has no ${id}.wav`);
+    return { frames: Math.ceil(p.duration * FPS), text: p.text, speaker: "proof", speech: p.duration, hasFile: false };
+  }
+  return { frames: Math.ceil(l.duration * FPS), text: l.text, speaker: l.speaker, speech: l.speech, hasFile: true };
 };
 
 type Step = { line: LineId; gap: number } | { wait: number } | { mark: SceneMark };
@@ -30,8 +44,7 @@ const STEPS: Step[] = [
   { wait: 46 },
   { mark: "s2" }, // pull out to the office
   { line: "S01", gap: 3 }, // "Easy. The army."  (tie adjust starts at s2 = anticipation)
-  { line: "N01", gap: 8 }, // wrong buzz sits in this gap, ~0.3 s after "army."
-  { line: "N02", gap: 2 },
+  { line: "P01", gap: 8 }, // PROOF: "He's sure. Let's check the file." (wrong buzz sits in this gap)
   { mark: "s3" }, // pushed into the wall screen by now
   { line: "N03", gap: 3 },
   { line: "N04", gap: -7 }, // overlaps only N03's breath tail
@@ -82,13 +95,14 @@ const STEPS: Step[] = [
   { wait: 50 }, // 12-frame pop cascade + 36-frame silent hold + 2
   { mark: "s17" }, // pull out to the office
   { line: "S04", gap: 22 }, // "Huh." as the guess cloud pops
-  { wait: 50 }, // hold, Proof chalks the tick, chirp, loop push
+  { line: "P02", gap: 12 }, // PROOF: "Fact check: the army left. Twice. The emus stayed." (she hops up, lands, speaks)
+  { wait: 40 }, // she hops down and sits on the file, chirp, loop push
   { mark: "end" },
 ];
 
 const build = () => {
   let cursor = 0;
-  const lines = {} as Record<LineId, { start: number; end: number; frames: number; text: string; speaker: string }>;
+  const lines = {} as Record<LineId, { start: number; end: number; frames: number; text: string; speaker: string; hasFile: boolean }>;
   const marks = {} as Record<SceneMark, number>;
   for (const s of STEPS) {
     if ("wait" in s) cursor += s.wait;
@@ -96,7 +110,7 @@ const build = () => {
     else {
       const d = durOf(s.line);
       const start = cursor + s.gap;
-      lines[s.line] = { start, end: start + d.frames, frames: d.frames, text: d.text, speaker: d.speaker };
+      lines[s.line] = { start, end: start + d.frames, frames: d.frames, text: d.text, speaker: d.speaker, hasFile: d.hasFile };
       cursor = start + d.frames;
     }
   }
@@ -156,6 +170,8 @@ export const G = {
   easy: L.S01.start + 3,
   cloudIn: L.S01.start + 4,
   proofSideEye: L.S01.start + 24,
+  /** Proof turns from Mr. Sure to the camera on "Let's check the file." (P01 cues: "sure" ends 0.66 s). */
+  proofToCamera: at("P01", 0.66),
   buzz: L.S01.end + 5,
   // 3
   titleOut: L.N03.end - 18,
@@ -224,16 +240,20 @@ export const G = {
   cloudBack: M.s17 + 6,
   cloudPop: L.S04.start - 2,
   caughtOut: L.S04.start - 4,
-  proofHop: L.S04.end + 1,
-  tick: L.S04.end + 17,
-  chirp: L.S04.end + 19,
+  proofHop: L.S04.end + 1, // up to the shelf by the tally (12 frames), lands as P02 starts
+  /** "The emus stayed." starts here (P02 cues: pause after "Twice." 3.02-3.42 s): the tick and the 2nd pill. */
+  stayed: at("P02", 3.42),
+  tick: at("P02", 3.42) + 2,
+  hopDown: L.P02.end + 2, // down onto the case file
+  sitOnFile: L.P02.end + 14,
+  chirp: L.P02.end + 22,
 };
 
 // ---------------------------------------------------------------- captions (shown while their line plays)
-export type Caption = { from: number; to: number; text: string; kind: "fact" | "guess" | "question"; active?: string };
+export type Caption = { from: number; to: number; text: string; kind: "fact" | "guess" | "question"; active?: string; /** pill centre y (default: bottom of the safe area) */ y?: number };
 export const CAPTIONS: Caption[] = [
   { from: 0, to: M.s2 + 2, text: "Machine guns vs. emus. Who won?", kind: "question" },
-  { from: G.cloudIn, to: L.N02.end - 10, text: "The army. Easy.", kind: "guess" },
+  { from: G.cloudIn, to: G.proofToCamera, text: "The army. Easy.", kind: "guess" },
   { from: L.N04.start, to: L.N05.end, text: "Ex-soldiers. Wheat farms.", kind: "fact", active: "Ex-soldiers." },
   { from: L.N07.start, to: L.N07.end + 2, text: "The help never came.", kind: "fact", active: "never" },
   { from: G.head10, to: L.N08.end + 2, text: "About 20,000 emus", kind: "fact", active: "20,000" },
@@ -249,4 +269,6 @@ export const CAPTIONS: Caption[] = [
   { from: M.s13c, to: L.N24.end + 2, text: "Withdrawn. Back. Withdrawn.", kind: "fact", active: "Withdrawn.@2" },
   { from: L.S03.start + 2, to: L.S03.end + 6, text: "10 bullets per emu?", kind: "fact", active: "10" },
   { from: at("N25", 1.6), to: L.N26.end + 8, text: "Expensive failure? \"No.\"", kind: "fact", active: "\"No.\"" },
+  { from: L.P02.start + 1, to: G.stayed, text: "Fact check: the army left. Twice.", kind: "fact", active: "Twice.", y: 860 },
+  { from: G.stayed, to: L.P02.end + 14, text: "The emus stayed.", kind: "fact", active: "stayed.", y: 860 },
 ];

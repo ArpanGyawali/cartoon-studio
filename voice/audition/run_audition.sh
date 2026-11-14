@@ -20,7 +20,7 @@ nvidia-smi --query-gpu=name --format=csv,noheader || true
 # Safety (belt and braces; tts.py also verifies manifest + sha256): every ref must be one of OUR Kokoro refs.
 # There is no fallback voice anywhere in this pipeline; a bad ref stops the job before the GPU is used.
 for r in $($PY -c 'import json,sys; print("\n".join(sorted({json.loads(l)["ref"] for l in open(sys.argv[1]) if l.strip()})))' "$JOBS"); do
-  case "$r" in "$CV"/refs/ref_sure_*.wav|"$CV"/refs/ref_narrator_*.wav) test -f "$r" || { echo "missing ref $r"; exit 2; } ;;
+  case "$r" in "$CV"/refs/ref_sure_*.wav|"$CV"/refs/ref_narrator_*.wav|"$CV"/refs/ref_proof_*.wav) test -f "$r" || { echo "missing ref $r"; exit 2; } ;;
                *) echo "ref outside $CV/refs: $r"; exit 2 ;; esac
   $PY $REPO/voice/tts.py check-ref "$r" >/dev/null
 done

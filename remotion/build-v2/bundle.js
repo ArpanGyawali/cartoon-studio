@@ -28366,10 +28366,13 @@ const Eyes = ({ eyes, lid, shut, yawn, look, clipId })=>{
     });
 };
 const MUZZLE = "M -30 10 C -20 4 20 4 30 10 C 34 22 18 42 0 52 C -18 42 -34 22 -30 10 Z";
-/**
- * `facing` is the rig's facing. The notch must stay on her TRUE left ear: when the rig is mirrored
- * (facing -1) the notch is drawn on the other ear in local space so it lands on the correct ear.
- */ const CatHead = ({ h, look, clipId, facing })=>{
+const catMouth = (shape)=>{
+    if (!shape) return 0;
+    if (shape === "A" || shape === "X") return 0;
+    if (shape === "B" || shape === "F" || shape === "E") return 1;
+    return 2; // C, D (and G/H folded to B/C upstream)
+};
+const CatHead = ({ h, look, clipId, facing, talk = 0 })=>{
     const yawn = h.mouth > 0.5;
     if (h.profile > 0.5) {
         // profile facing right; ears swivel back with h.ears
@@ -28431,12 +28434,15 @@ const MUZZLE = "M -30 10 C -20 4 20 4 30 10 C 34 22 18 42 0 52 C -18 42 -34 22 -
                     d: "M 72 -6 L 80 0 L 72 4 Z",
                     ...inked(palette.nose, 3)
                 }),
-                /*#__PURE__*/ (0,jsx_runtime.jsx)("path", {
+                talk === 0 ? /*#__PURE__*/ (0,jsx_runtime.jsx)("path", {
                     d: "M 64 12 Q 56 18 46 16",
                     fill: "none",
                     stroke: palette.ink,
                     strokeWidth: 3.5,
                     strokeLinecap: "round"
+                }) : /*#__PURE__*/ (0,jsx_runtime.jsx)("path", {
+                    d: `M 68 10 Q 56 ${talk === 2 ? 34 : 22} 44 14 Z`,
+                    ...inked(palette.mouthIn, 3.5)
                 })
             ]
         });
@@ -28528,6 +28534,17 @@ const MUZZLE = "M -30 10 C -20 4 20 4 30 10 C 34 22 18 42 0 52 C -18 42 -34 22 -
                         d: `M ${fx + 15} 31 L ${fx + 11} 40 L ${fx + 8} 30 Z`,
                         fill: palette.paper
                     })
+                ]
+            }) : talk > 0 ? /*#__PURE__*/ (0,jsx_runtime.jsxs)("g", {
+                children: [
+                    /*#__PURE__*/ (0,jsx_runtime.jsx)("path", {
+                        d: `M ${fx - 11} 31 Q ${fx} 27 ${fx + 11} 31 Q ${fx + 6} ${talk === 2 ? 50 : 40} ${fx} ${talk === 2 ? 51 : 41} Q ${fx - 6} ${talk === 2 ? 50 : 40} ${fx - 11} 31 Z`,
+                        ...inked(palette.mouthIn, 3.5)
+                    }),
+                    talk === 2 ? /*#__PURE__*/ (0,jsx_runtime.jsx)("path", {
+                        d: `M ${fx - 5} 46 Q ${fx} 42 ${fx + 5} 46 Q ${fx} 50 ${fx - 5} 46 Z`,
+                        fill: palette.tongue
+                    }) : null
                 ]
             }) : /*#__PURE__*/ (0,jsx_runtime.jsx)("path", {
                 d: `M ${fx - 10} 33 Q ${fx - 5} 38 ${fx} 31 Q ${fx + 5} 38 ${fx + 10} 33`,
@@ -28628,7 +28645,7 @@ const Proof_BOUNDS = [
 const Proof = ({ pose = "sit", poseKeys, lookAt = {
     x: 0.3,
     y: 0
-}, lid: lidOverride, slowBlinkAt, squash: extraSquash = 1, blinkSeed = "proof", breathe = true, walking: walkingProp = true, tailFlickAt, ...placement })=>{
+}, lid: lidOverride, slowBlinkAt, squash: extraSquash = 1, blinkSeed = "proof", breathe = true, walking: walkingProp = true, tailFlickAt, mouth, headTilt = 0, faceCamera = 0, ...placement })=>{
     const frame = (0,esm/* .useCurrentFrame */.UC)();
     const { fps } = (0,esm/* .useVideoConfig */.Bk)();
     const clipId = `eyes${(0,react.useId)().replace(/[^a-zA-Z0-9]/g, "")}`;
@@ -28705,9 +28722,16 @@ const Proof = ({ pose = "sit", poseKeys, lookAt = {
     const blinkAmt = springs_blink(frame, fps, blinkSeed);
     const slow = slowBlinkAt !== undefined ? slowBlink(frame, slowBlinkAt) : 0;
     const lid = Math.max(lidOverride ?? p.head.lid, blinkAmt, slow);
-    const head = {
+    const head = faceCamera > 0 ? {
         ...p.head,
-        lid
+        lid,
+        turn: lerp(p.head.turn, 0, faceCamera),
+        profile: faceCamera > 0.5 ? 0 : p.head.profile,
+        rot: p.head.rot + headTilt
+    } : {
+        ...p.head,
+        lid,
+        rot: p.head.rot + headTilt
     };
     const chest = CHEST[p.kind];
     const collar = COLLAR[p.kind];
@@ -28784,7 +28808,8 @@ const Proof = ({ pose = "sit", poseKeys, lookAt = {
                                 h: head,
                                 look: lookAt,
                                 clipId: clipId,
-                                facing: placement.facing ?? 1
+                                facing: placement.facing ?? 1,
+                                talk: catMouth(mouth)
                             })
                         })
                     ]
@@ -48893,7 +48918,7 @@ const Case001v2Storyboard = ({ showSafeZone })=>{
 };
 
 ;// CONCATENATED MODULE: ./public/episodes/001v2/voice/manifest.json
-var manifest_namespaceObject = /*#__PURE__*/JSON.parse('{"Mn":[{"order":1,"file":"S01.wav","scene":2,"speaker":"mr_sure","text":"Easy. The army.","duration":1.83,"speech":1.66},{"order":2,"file":"N01.wav","scene":2,"speaker":"narrator","text":"He\'s sure.","duration":0.99,"speech":0.83},{"order":3,"file":"N02.wav","scene":2,"speaker":"narrator","text":"Let\'s check the file.","duration":1.38,"speech":1.2},{"order":4,"file":"N03.wav","scene":3,"speaker":"narrator","text":"Western Australia, nineteen thirty-two.","duration":3.15,"speech":2.83},{"order":5,"file":"N04.wav","scene":3,"speaker":"narrator","text":"Ex-soldiers had been given land to farm.","duration":2.8,"speech":2.64},{"order":6,"file":"N05.wav","scene":3,"speaker":"narrator","text":"The government told them: grow more wheat.","duration":2.55,"speech":2.26},{"order":7,"file":"N06.wav","scene":4,"speaker":"narrator","text":"They did.","duration":0.92,"speech":0.75},{"order":8,"file":"N07.wav","scene":4,"speaker":"narrator","text":"The promised help never came.","duration":2.08,"speech":1.88},{"order":9,"file":"N08.wav","scene":5,"speaker":"narrator","text":"Then, in a dry spell, about twenty thousand emus arrived.","duration":4.2,"speech":3.97},{"order":10,"file":"N09.wav","scene":6,"speaker":"narrator","text":"They flattened the crops, and knocked down the rabbit fences.","duration":3.3,"speech":3.12},{"order":11,"file":"N10.wav","scene":6,"speaker":"narrator","text":"So the rabbits came too.","duration":1.69,"speech":1.42},{"order":12,"file":"N11.wav","scene":7,"speaker":"narrator","text":"Rifles were useless: the birds just scattered.","duration":2.87,"speech":2.68},{"order":13,"file":"N12.wav","scene":7,"speaker":"narrator","text":"So the farmers asked the Minister of Defence for machine guns.","duration":3.51,"speech":3.3},{"order":14,"file":"N13.wav","scene":8,"speaker":"narrator","text":"He sent two machine guns, ten thousand bullets... and three soldiers.","duration":4.68,"speech":4.48},{"order":15,"file":"N14.wav","scene":8,"speaker":"narrator","text":"The farmers paid for the bullets.","duration":2.4,"speech":2.21},{"order":16,"file":"S02.wav","scene":9,"speaker":"mr_sure","text":"Three\'s plenty.","duration":1.35,"speech":1.18},{"order":17,"file":"N15.wav","scene":10,"speaker":"narrator","text":"Day one.","duration":0.79,"speech":0.65},{"order":18,"file":"N16.wav","scene":10,"speaker":"narrator","text":"The emus split into small groups and ran.","duration":2.8,"speech":2.64},{"order":19,"file":"N17.wav","scene":11,"speaker":"narrator","text":"Two days later, about a thousand came to drink.","duration":3.16,"speech":2.71},{"order":20,"file":"N18.wav","scene":11,"speaker":"narrator","text":"The perfect ambush.","duration":1.61,"speech":1.42},{"order":21,"file":"N19.wav","scene":11,"speaker":"narrator","text":"Then the gun jammed.","duration":1.51,"speech":1.3},{"order":22,"file":"N20.wav","scene":12,"speaker":"narrator","text":"So they put a gun on a truck.","duration":2.08,"speech":1.9},{"order":23,"file":"N21.wav","scene":12,"speaker":"narrator","text":"Reportedly, the emus were faster.","duration":2.76,"speech":2.59},{"order":24,"file":"N22.wav","scene":13,"speaker":"narrator","text":"Withdrawn after six days.","duration":1.95,"speech":1.72},{"order":25,"file":"N23.wav","scene":13,"speaker":"narrator","text":"Sent back.","duration":0.96,"speech":0.82},{"order":26,"file":"N24.wav","scene":13,"speaker":"narrator","text":"Withdrawn again in December.","duration":2.28,"speech":2.1},{"order":27,"file":"S03.wav","scene":14,"speaker":"mr_sure","text":"Ten bullets... per emu?","duration":2.02,"speech":1.8},{"order":28,"file":"N25.wav","scene":15,"speaker":"narrator","text":"Asked in Parliament if it was an expensive failure, the government said...","duration":4.3,"speech":3.79},{"order":29,"file":"N26.wav","scene":15,"speaker":"narrator","text":"No.","duration":0.68,"speech":0.51},{"order":30,"file":"S04.wav","scene":17,"speaker":"mr_sure","text":"Huh.","duration":0.83,"speech":0.59}]}')
+var manifest_namespaceObject = /*#__PURE__*/JSON.parse('{"Mn":[{"order":1,"file":"S01.wav","scene":2,"speaker":"mr_sure","text":"Easy. The army.","duration":1.83,"speech":1.66,"pitch_shift_st":5.0,"formant_shift_st":2.5,"note":"pitch-shifted +5.0 st (formants +2.50 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":2,"file":"N01.wav","scene":2,"speaker":"narrator","text":"He\'s sure.","duration":0.99,"speech":0.83,"unused":true,"note":"replaced by P01 (Proof\'s handover); file kept, not placed in the reel"},{"order":3,"file":"N02.wav","scene":2,"speaker":"narrator","text":"Let\'s check the file.","duration":1.38,"speech":1.2,"unused":true,"note":"replaced by P01 (Proof\'s handover); file kept, not placed in the reel"},{"order":4,"file":"P01.wav","scene":2,"speaker":"proof","text":"He\'s sure. Let\'s check the file.","duration":2.0,"speech":1.83},{"order":5,"file":"N03.wav","scene":3,"speaker":"narrator","text":"Western Australia, nineteen thirty-two.","duration":3.15,"speech":2.83,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":6,"file":"N04.wav","scene":3,"speaker":"narrator","text":"Ex-soldiers had been given land to farm.","duration":2.8,"speech":2.64,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":7,"file":"N05.wav","scene":3,"speaker":"narrator","text":"The government told them: grow more wheat.","duration":2.55,"speech":2.26,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":8,"file":"N06.wav","scene":4,"speaker":"narrator","text":"They did.","duration":0.92,"speech":0.75,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":9,"file":"N07.wav","scene":4,"speaker":"narrator","text":"The promised help never came.","duration":2.08,"speech":1.88,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":10,"file":"N08.wav","scene":5,"speaker":"narrator","text":"Then, in a dry spell, about twenty thousand emus arrived.","duration":4.2,"speech":3.97,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":11,"file":"N09.wav","scene":6,"speaker":"narrator","text":"They flattened the crops, and knocked down the rabbit fences.","duration":3.3,"speech":3.12,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; borderline ASR: the first check heard \'rabid fences\', a re-check of the same setting heard \'rabbit\' (listen); original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":12,"file":"N10.wav","scene":6,"speaker":"narrator","text":"So the rabbits came too.","duration":1.69,"speech":1.42,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":13,"file":"N11.wav","scene":7,"speaker":"narrator","text":"Rifles were useless: the birds just scattered.","duration":2.87,"speech":2.68,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":14,"file":"N12.wav","scene":7,"speaker":"narrator","text":"So the farmers asked the Minister of Defence for machine guns.","duration":3.51,"speech":3.3,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":15,"file":"N13.wav","scene":8,"speaker":"narrator","text":"He sent two machine guns, ten thousand bullets... and three soldiers.","duration":4.68,"speech":4.48,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":16,"file":"N14.wav","scene":8,"speaker":"narrator","text":"The farmers paid for the bullets.","duration":2.4,"speech":2.21,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":17,"file":"S02.wav","scene":9,"speaker":"mr_sure","text":"Three\'s plenty.","duration":1.35,"speech":1.18,"pitch_shift_st":5.0,"formant_shift_st":2.5,"note":"pitch-shifted +5.0 st (formants +2.50 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":18,"file":"N15.wav","scene":10,"speaker":"narrator","text":"Day one.","duration":0.79,"speech":0.65,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":19,"file":"N16.wav","scene":10,"speaker":"narrator","text":"The emus split into small groups and ran.","duration":2.8,"speech":2.64,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":20,"file":"N17.wav","scene":11,"speaker":"narrator","text":"Two days later, about a thousand came to drink.","duration":3.16,"speech":2.71,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":21,"file":"N18.wav","scene":11,"speaker":"narrator","text":"The perfect ambush.","duration":1.61,"speech":1.42,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":22,"file":"N19.wav","scene":11,"speaker":"narrator","text":"Then the gun jammed.","duration":1.51,"speech":1.3,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":23,"file":"N20.wav","scene":12,"speaker":"narrator","text":"So they put a gun on a truck.","duration":2.08,"speech":1.9,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":24,"file":"N21.wav","scene":12,"speaker":"narrator","text":"Reportedly, the emus were faster.","duration":2.76,"speech":2.59,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":25,"file":"N22.wav","scene":13,"speaker":"narrator","text":"Withdrawn after six days.","duration":1.95,"speech":1.72,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":26,"file":"N23.wav","scene":13,"speaker":"narrator","text":"Sent back.","duration":0.96,"speech":0.82,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":27,"file":"N24.wav","scene":13,"speaker":"narrator","text":"Withdrawn again in December.","duration":2.28,"speech":2.1,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":28,"file":"S03.wav","scene":14,"speaker":"mr_sure","text":"Ten bullets... per emu?","duration":2.02,"speech":1.8,"pitch_shift_st":5.0,"formant_shift_st":2.5,"note":"pitch-shifted +5.0 st (formants +2.50 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":29,"file":"N25.wav","scene":15,"speaker":"narrator","text":"Asked in Parliament if it was an expensive failure, the government said...","duration":4.3,"speech":3.79,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":30,"file":"N26.wav","scene":15,"speaker":"narrator","text":"No.","duration":0.68,"speech":0.51,"pitch_shift_st":-1.5,"formant_shift_st":-0.75,"note":"pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":31,"file":"S04.wav","scene":17,"speaker":"mr_sure","text":"Huh.","duration":0.83,"speech":0.59,"pitch_shift_st":5.0,"formant_shift_st":2.5,"note":"pitch-shifted +5.0 st (formants +2.50 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"},{"order":32,"file":"P02.wav","scene":17,"speaker":"proof","text":"Fact check: the army left. Twice. The emus stayed.","duration":4.4,"speech":4.21}]}')
 ;// CONCATENATED MODULE: ./src/episodes/E001v2/reel/timing.ts
 // Case #001 v2: THE timing table. Everything in the reel is placed from here, in frames at 30 fps.
 // Voice lines are laid end to end from the real files (public/episodes/001v2/voice/manifest.json):
@@ -48905,14 +48930,39 @@ var manifest_namespaceObject = /*#__PURE__*/JSON.parse('{"Mn":[{"order":1,"file"
 // and N26 (~0.5 s); N03's breathy tail (after ~2.9 s, below -45 dB) is overlapped by N04, not cut.
 
 const timing_FPS = 30;
+/**
+ * Proof's lines (added 2026-11-15, being recorded). Until P01/P02 appear in the manifest, these
+ * estimates hold their place (no audio plays, the mouth chatters on a placeholder rhythm). When the
+ * files land, the manifest durations take over automatically: the retime is this one table.
+ */ const PENDING = {
+    P01: {
+        duration: 2.3,
+        text: "He's sure. Let's check the file."
+    },
+    P02: {
+        duration: 3.6,
+        text: "Fact check: the army left. Twice. The emus stayed."
+    }
+};
 const durOf = (id)=>{
     const l = manifest_namespaceObject.Mn.find((x)=>x.file === `${id}.wav`);
-    if (!l) throw new Error(`voice manifest has no ${id}.wav`);
+    if (!l) {
+        const p = PENDING[id];
+        if (!p) throw new Error(`voice manifest has no ${id}.wav`);
+        return {
+            frames: Math.ceil(p.duration * timing_FPS),
+            text: p.text,
+            speaker: "proof",
+            speech: p.duration,
+            hasFile: false
+        };
+    }
     return {
         frames: Math.ceil(l.duration * timing_FPS),
         text: l.text,
         speaker: l.speaker,
-        speech: l.speech
+        speech: l.speech,
+        hasFile: true
     };
 };
 /** The table. Read top to bottom: it is the reel. */ const STEPS = [
@@ -48930,12 +48980,8 @@ const durOf = (id)=>{
         gap: 3
     },
     {
-        line: "N01",
+        line: "P01",
         gap: 8
-    },
-    {
-        line: "N02",
-        gap: 2
     },
     {
         mark: "s3"
@@ -49114,7 +49160,11 @@ const durOf = (id)=>{
         gap: 22
     },
     {
-        wait: 50
+        line: "P02",
+        gap: 12
+    },
+    {
+        wait: 40
     },
     {
         mark: "end"
@@ -49135,7 +49185,8 @@ const build = ()=>{
                 end: start + d.frames,
                 frames: d.frames,
                 text: d.text,
-                speaker: d.speaker
+                speaker: d.speaker,
+                hasFile: d.hasFile
             };
             cursor = start + d.frames;
         }
@@ -49276,6 +49327,7 @@ const timing_G = {
     easy: timing_L.S01.start + 3,
     cloudIn: timing_L.S01.start + 4,
     proofSideEye: timing_L.S01.start + 24,
+    /** Proof turns from Mr. Sure to the camera on "Let's check the file." (P01 cues: "sure" ends 0.66 s). */ proofToCamera: timing_at("P01", 0.66),
     buzz: timing_L.S01.end + 5,
     // 3
     titleOut: timing_L.N03.end - 18,
@@ -49345,8 +49397,11 @@ const timing_G = {
     cloudPop: timing_L.S04.start - 2,
     caughtOut: timing_L.S04.start - 4,
     proofHop: timing_L.S04.end + 1,
-    tick: timing_L.S04.end + 17,
-    chirp: timing_L.S04.end + 19
+    /** "The emus stayed." starts here (P02 cues: pause after "Twice." 3.02-3.42 s): the tick and the 2nd pill. */ stayed: timing_at("P02", 3.42),
+    tick: timing_at("P02", 3.42) + 2,
+    hopDown: timing_L.P02.end + 2,
+    sitOnFile: timing_L.P02.end + 14,
+    chirp: timing_L.P02.end + 22
 };
 const timing_CAPTIONS = [
     {
@@ -49357,7 +49412,7 @@ const timing_CAPTIONS = [
     },
     {
         from: timing_G.cloudIn,
-        to: timing_L.N02.end - 10,
+        to: timing_G.proofToCamera,
         text: "The army. Easy.",
         kind: "guess"
     },
@@ -49464,6 +49519,22 @@ const timing_CAPTIONS = [
         text: "Expensive failure? \"No.\"",
         kind: "fact",
         active: "\"No.\""
+    },
+    {
+        from: timing_L.P02.start + 1,
+        to: timing_G.stayed,
+        text: "Fact check: the army left. Twice.",
+        kind: "fact",
+        active: "Twice.",
+        y: 860
+    },
+    {
+        from: timing_G.stayed,
+        to: timing_L.P02.end + 14,
+        text: "The emus stayed.",
+        kind: "fact",
+        active: "stayed.",
+        y: 860
     }
 ];
 
@@ -49498,13 +49569,13 @@ const lin = (f, a, b, x, y)=>ip(f, a, b, x, y, (t)=>t);
 };
 
 ;// CONCATENATED MODULE: ./public/episodes/001v2/lipsync/S01.json
-var S01_namespaceObject = /*#__PURE__*/JSON.parse('{"y":{"p":1.83},"Q":[{"start":0,"end":0.09,"value":"X"},{"start":0.09,"end":0.89,"value":"B"},{"start":0.89,"end":1.10,"value":"X"},{"start":1.10,"end":1.20,"value":"B"},{"start":1.20,"end":1.41,"value":"D"},{"start":1.41,"end":1.48,"value":"B"},{"start":1.48,"end":1.56,"value":"A"},{"start":1.56,"end":1.74,"value":"B"},{"start":1.74,"end":1.83,"value":"X"}]}')
+var S01_namespaceObject = /*#__PURE__*/JSON.parse('{"y":{"p":1.83},"Q":[{"start":0,"end":0.08,"value":"X"},{"start":0.08,"end":0.87,"value":"B"},{"start":0.87,"end":1.09,"value":"X"},{"start":1.09,"end":1.19,"value":"B"},{"start":1.19,"end":1.40,"value":"D"},{"start":1.40,"end":1.47,"value":"B"},{"start":1.47,"end":1.55,"value":"A"},{"start":1.55,"end":1.74,"value":"B"},{"start":1.74,"end":1.83,"value":"X"}]}')
 ;// CONCATENATED MODULE: ./public/episodes/001v2/lipsync/S02.json
-var S02_namespaceObject = /*#__PURE__*/JSON.parse('{"y":{"p":1.35},"Q":[{"start":0,"end":0.44,"value":"X"},{"start":0.44,"end":0.73,"value":"B"},{"start":0.73,"end":0.81,"value":"A"},{"start":0.81,"end":1.06,"value":"C"},{"start":1.06,"end":1.27,"value":"B"},{"start":1.27,"end":1.35,"value":"X"}]}')
+var S02_namespaceObject = /*#__PURE__*/JSON.parse('{"y":{"p":1.35},"Q":[{"start":0,"end":0.45,"value":"X"},{"start":0.45,"end":0.73,"value":"B"},{"start":0.73,"end":0.81,"value":"A"},{"start":0.81,"end":1.06,"value":"C"},{"start":1.06,"end":1.27,"value":"B"},{"start":1.27,"end":1.35,"value":"X"}]}')
 ;// CONCATENATED MODULE: ./public/episodes/001v2/lipsync/S03.json
-var S03_namespaceObject = /*#__PURE__*/JSON.parse('{"y":{"p":2.02},"Q":[{"start":0,"end":0.04,"value":"X"},{"start":0.04,"end":0.09,"value":"B"},{"start":0.09,"end":0.28,"value":"C"},{"start":0.28,"end":0.36,"value":"A"},{"start":0.36,"end":0.52,"value":"F"},{"start":0.52,"end":0.66,"value":"C"},{"start":0.66,"end":1.01,"value":"B"},{"start":1.01,"end":1.09,"value":"A"},{"start":1.09,"end":1.35,"value":"E"},{"start":1.35,"end":1.49,"value":"B"},{"start":1.49,"end":1.57,"value":"A"},{"start":1.57,"end":1.86,"value":"F"},{"start":1.86,"end":2.02,"value":"X"}]}')
+var S03_namespaceObject = /*#__PURE__*/JSON.parse('{"y":{"p":2.02},"Q":[{"start":0,"end":0.03,"value":"X"},{"start":0.03,"end":0.09,"value":"B"},{"start":0.09,"end":0.28,"value":"C"},{"start":0.28,"end":0.36,"value":"A"},{"start":0.36,"end":0.51,"value":"F"},{"start":0.51,"end":0.65,"value":"C"},{"start":0.65,"end":1.00,"value":"B"},{"start":1.00,"end":1.08,"value":"A"},{"start":1.08,"end":1.27,"value":"E"},{"start":1.27,"end":1.48,"value":"B"},{"start":1.48,"end":1.56,"value":"A"},{"start":1.56,"end":1.86,"value":"F"},{"start":1.86,"end":2.02,"value":"X"}]}')
 ;// CONCATENATED MODULE: ./public/episodes/001v2/lipsync/S04.json
-var S04_namespaceObject = /*#__PURE__*/JSON.parse('{"y":{"p":0.83},"Q":[{"start":0,"end":0.11,"value":"X"},{"start":0.11,"end":0.19,"value":"A"},{"start":0.19,"end":0.33,"value":"F"},{"start":0.33,"end":0.54,"value":"A"},{"start":0.54,"end":0.83,"value":"X"}]}')
+var S04_namespaceObject = /*#__PURE__*/JSON.parse('{"y":{"p":0.83},"Q":[{"start":0,"end":0.22,"value":"X"},{"start":0.22,"end":0.59,"value":"B"},{"start":0.59,"end":0.83,"value":"X"}]}')
 ;// CONCATENATED MODULE: ./src/episodes/E001v2/reel/OfficeReel.tsx
 
 // Case #001 v2 reel: the office, one continuous set on the GLOBAL frame (StoryScreen hosts it).
@@ -49553,6 +49624,13 @@ const ENDING = {
         1200
     ]
 };
+/** Proof's verdict by the tally: close enough that her mouth reads on a phone. */ const VERDICT = {
+    zoom: 1.5,
+    origin: [
+        780,
+        880
+    ]
+};
 const mix = (a, b, t)=>({
         zoom: a.zoom + (b.zoom - a.zoom) * t,
         origin: [
@@ -49584,7 +49662,10 @@ const inOut = (f, a, b)=>(0,esm/* .interpolate */.GW)(f, [
 /** The office camera at a global frame. */ const officeShot = (f)=>{
     if (f >= M.s9 && f < M.s10) return mix(OfficeReel_WIDE, TWO, inOut(f, M.s9 + 9, timing_PUSHES["1"].at - 1));
     if (f >= M.s14 && f < M.s15) return mix(OfficeReel_WIDE, OfficeReel_CLOSE, inOut(f, M.s14 + 9, timing_PUSHES["2"].at - 1));
-    if (f >= M.s17) return mix(OfficeReel_WIDE, ENDING, inOut(f, timing_G.caughtOut - 6, timing_PUSHES["3"].at - 1));
+    if (f >= M.s17) {
+        const base = mix(OfficeReel_WIDE, ENDING, inOut(f, timing_G.caughtOut - 6, timing_PUSHES["3"].at - 1));
+        return mix(base, VERDICT, inOut(f, timing_L.P02.start - 8, timing_G.hopDown + 4));
+    }
     return OfficeReel_WIDE;
 };
 const OfficeReel_toScreen = (s, x, y)=>reelToScreen(x, y, s.zoom, s.origin);
@@ -49626,6 +49707,52 @@ const OfficeReel_CUES = [
 ];
 const OfficeReel_mouthAt = (f, fps)=>{
     for (const l of OfficeReel_CUES)if (f >= l.start && f < l.start + l.dur * fps) return mouthAtFrame(l.cues, f, fps, l.start);
+    return undefined;
+};
+let cueCache = null;
+/** Loads Proof's Rhubarb files at render time (they may not exist yet: then no cues). */ const useProofCues = ()=>{
+    const [cues, setCues] = react.useState(cueCache);
+    const [handle] = react.useState(()=>cueCache ? null : (0,esm/* .delayRender */.IH)("Proof lipsync"));
+    react.useEffect(()=>{
+        if (cueCache) return;
+        const get = (id)=>fetch((0,esm/* .staticFile */.dQ)(`episodes/001v2/lipsync/${id}.json`)).then((r)=>r.ok ? r.json() : {
+                    mouthCues: []
+                }).then((j)=>j.mouthCues ?? []).catch(()=>[]);
+        Promise.all([
+            get("P01"),
+            get("P02")
+        ]).then(([P01, P02])=>{
+            cueCache = {
+                P01,
+                P02
+            };
+            setCues(cueCache);
+            if (handle !== null) (0,esm/* .continueRender */._8)(handle);
+        });
+    }, [
+        handle
+    ]);
+    return cues ?? {
+        P01: [],
+        P02: []
+    };
+};
+/** Proof's mouth at a global frame: real cues if present, else a placeholder chatter while the line plays. */ const proofMouth = (f, fps, cues)=>{
+    for (const id of [
+        "P01",
+        "P02"
+    ]){
+        const l = timing_L[id];
+        if (f < l.start || f >= l.end) continue;
+        if (cues[id].length) return mouthAtFrame(cues[id], f, fps, l.start);
+        const k = Math.floor((f - l.start) / 3) % 4;
+        return f > l.end - 4 ? "X" : [
+            "B",
+            "C",
+            "B",
+            "X"
+        ][k];
+    }
     return undefined;
 };
 const OfficeReel_SURE_X = 330;
@@ -49681,7 +49808,10 @@ const OfficeReel_Sure = ()=>{
     const proud = Math.max(0, sp(f, timing_G.easy, "pop") - sp(f, M.s3, "snap"), f >= M.s17 ? sp(f, M.s17 + 2, "pop") - sp(f, timing_G.caughtOut, "snap") : 0);
     const wilt = f >= M.s14 && f < M.s15 ? lin(f, timing_L.S03.start + 6, timing_L.S03.end, 0, 84) : f >= timing_G.caughtOut ? lin(f, timing_G.caughtOut, timing_G.caughtOut + 20, 0, 34) : 0;
     const holding = f >= timing_G.sip - 2 && f < timing_L.S02.end + 4;
-    const look = f < M.s3 ? {
+    const look = f >= timing_L.P01.start && f < M.s3 ? {
+        x: 1,
+        y: 0.25
+    } : f < M.s3 ? {
         x: 0.3,
         y: -0.6
     } : f < M.s14 ? {
@@ -49727,34 +49857,41 @@ const PROOF_SHELF = {
     y: 742,
     s: 0.6
 };
+const PROOF_FILE = {
+    x: 770,
+    y: SET.deskY + 2,
+    s: 0.9
+};
 const OfficeReel_ProofActor = ()=>{
     const f = (0,esm/* .useCurrentFrame */.UC)();
+    const { fps } = (0,esm/* .useVideoConfig */.Bk)();
+    const cues = useProofCues();
+    const mouth = proofMouth(f, fps, cues);
+    // dry delivery: a slow little head tilt while she talks
+    const talking = mouth !== undefined;
+    const tilt = talking ? Math.sin(f / fps * Math.PI * 0.9) * 5 : 0;
     if (f >= M.s14 && f < M.s15) return null; // off frame in the close shot anyway
     if (f < timing_G.proofHop) {
-        const pose = f >= M.s9 && f >= timing_G.proofTurn && f < M.s10 + 4 ? "look" : "sit";
-        const side = f >= timing_G.proofSideEye && f < M.s3 + 10;
+        // s2: side-eye at him during the guess, "He's sure." to him (profile), "Let's check the file." to camera
+        const inS2 = f < M.s3 + 10;
+        const toCam = inS2 ? ip(f, timing_G.proofToCamera - 3, timing_G.proofToCamera + 5, 0, 1, esm/* .Easing.inOut */.GS.inOut(esm/* .Easing.cubic */.GS.cubic)) : 0;
+        const atHim = inS2 && f >= timing_G.proofSideEye && f < timing_G.proofToCamera + 2;
+        const pose = atHim ? "look" : f >= M.s9 && f >= timing_G.proofTurn && f < M.s10 + 4 ? "look" : "sit";
         return /*#__PURE__*/ (0,jsx_runtime.jsx)(Proof, {
             x: PROOF_DESK.x - (f >= M.s9 && f < M.s10 ? 80 : 0),
             y: PROOF_DESK.y,
             scale: PROOF_DESK.s,
             facing: -1,
-            poseKeys: [
-                {
-                    at: 0,
-                    value: "sit"
-                },
-                {
-                    at: timing_G.proofTurn,
-                    value: pose
-                },
-                {
-                    at: M.s10 + 4,
-                    value: "sit"
-                }
-            ],
-            lookAt: side ? {
+            pose: pose,
+            mouth: mouth,
+            headTilt: inS2 ? tilt + 6 * toCam : 0,
+            faceCamera: toCam,
+            lookAt: toCam > 0.5 ? {
+                x: 0,
+                y: 0.05
+            } : atHim ? {
                 x: 1,
-                y: 0.1
+                y: -0.15
             } : pose === "look" ? {
                 x: 1,
                 y: -0.35
@@ -49762,49 +49899,59 @@ const OfficeReel_ProofActor = ()=>{
                 x: 0.2,
                 y: 0.1
             },
-            lid: side ? 0.62 : pose === "look" ? 0.55 : undefined,
-            slowBlinkAt: timing_G.proofTurn + 14,
+            lid: toCam > 0.5 ? 0.55 : atHim ? 0.6 : pose === "look" ? 0.55 : undefined,
+            slowBlinkAt: inS2 ? timing_G.proofToCamera + 10 : timing_G.proofTurn + 14,
             blinkSeed: "v2-proof"
         });
     }
-    // the hop up to the shelf beside the tally (an arc, shrinking as she goes back to the wall)
-    const u = ip(f, timing_G.proofHop, timing_G.proofHop + 12, 0, 1, esm/* .Easing.inOut */.GS.inOut(esm/* .Easing.quad */.GS.quad));
-    const x = PROOF_DESK.x + (PROOF_SHELF.x - PROOF_DESK.x) * u;
-    const y = PROOF_DESK.y + (PROOF_SHELF.y - PROOF_DESK.y) * u - Math.sin(u * Math.PI) * 160;
-    const s = PROOF_DESK.s + (PROOF_SHELF.s - PROOF_DESK.s) * u;
+    if (f < timing_G.hopDown) {
+        // up to the shelf beside the tally, deliver the verdict to camera, chalk the tick on "The emus stayed."
+        const u = ip(f, timing_G.proofHop, timing_G.proofHop + 12, 0, 1, esm/* .Easing.inOut */.GS.inOut(esm/* .Easing.quad */.GS.quad));
+        const x = PROOF_DESK.x + (PROOF_SHELF.x - PROOF_DESK.x) * u;
+        const y = PROOF_DESK.y + (PROOF_SHELF.y - PROOF_DESK.y) * u - Math.sin(u * Math.PI) * 160;
+        const sc = PROOF_DESK.s + (PROOF_SHELF.s - PROOF_DESK.s) * u;
+        const chalking = f >= timing_G.tick - 6 && f < timing_G.tick + 12;
+        return /*#__PURE__*/ (0,jsx_runtime.jsx)(Proof, {
+            x: x,
+            y: y,
+            scale: sc,
+            facing: -1,
+            pose: u < 1 ? "walkOut" : chalking ? "pawTap" : "sit",
+            walking: false,
+            mouth: mouth,
+            headTilt: tilt,
+            faceCamera: u >= 1 && !chalking ? 1 : 0,
+            lookAt: chalking ? {
+                x: 0.6,
+                y: -0.4
+            } : {
+                x: 0,
+                y: 0.05
+            },
+            lid: 0.55,
+            slowBlinkAt: timing_L.P02.start + 26,
+            blinkSeed: "v2-proof"
+        });
+    }
+    // hop down onto the case file and sit on it (reaction #5), one satisfied tail flick on the chirp
+    const u = ip(f, timing_G.hopDown, timing_G.hopDown + 12, 0, 1, esm/* .Easing.inOut */.GS.inOut(esm/* .Easing.quad */.GS.quad));
+    const x = PROOF_SHELF.x + (PROOF_FILE.x - PROOF_SHELF.x) * u;
+    const y = PROOF_SHELF.y + (PROOF_FILE.y - PROOF_SHELF.y) * u - Math.sin(u * Math.PI) * 140;
+    const sc = PROOF_SHELF.s + (PROOF_FILE.s - PROOF_SHELF.s) * u;
     return /*#__PURE__*/ (0,jsx_runtime.jsx)(Proof, {
         x: x,
         y: y,
-        scale: s,
+        scale: sc,
         facing: -1,
-        poseKeys: [
-            {
-                at: timing_G.proofHop,
-                value: "walkOut"
-            },
-            {
-                at: timing_G.proofHop + 12,
-                value: "sit"
-            },
-            {
-                at: timing_G.tick - 6,
-                value: "pawTap"
-            },
-            {
-                at: timing_G.tick + 14,
-                value: "sit"
-            }
-        ],
+        pose: u < 1 ? "walkOut" : "sitOnFile",
         walking: false,
-        lookAt: f < timing_G.tick + 14 ? {
-            x: 0.6,
-            y: -0.4
-        } : {
-            x: -0.2,
-            y: 0.2
+        lookAt: {
+            x: 0.1,
+            y: 0.1
         },
-        lid: 0.5,
+        lid: 0.6,
         tailFlickAt: timing_G.chirp,
+        slowBlinkAt: timing_G.sitOnFile + 6,
         blinkSeed: "v2-proof"
     });
 };
@@ -52411,7 +52558,7 @@ const Case001v2_Story = ()=>{
         children: /*#__PURE__*/ (0,jsx_runtime.jsx)(StoryInner, {})
     });
 };
-/** Fact pill with the active word highlighted ("word@n" = its n-th occurrence). */ const Fact = ({ text, active })=>{
+/** Fact pill with the active word highlighted ("word@n" = its n-th occurrence). */ const Fact = ({ text, active, y })=>{
     const [aw, an] = (active ?? "").split("@");
     const nth = an ? Number(an) : 1;
     let seen = 0;
@@ -52427,7 +52574,8 @@ const Case001v2_Story = ()=>{
     return /*#__PURE__*/ (0,jsx_runtime.jsx)(CaptionPill, {
         words: words,
         at: 0,
-        fontSize: fontSize
+        fontSize: fontSize,
+        y: y
     });
 };
 const Captions = ()=>{
@@ -52445,7 +52593,8 @@ const Captions = ()=>{
                     }) : null,
                     c.kind === "fact" ? /*#__PURE__*/ (0,jsx_runtime.jsx)(Fact, {
                         text: c.text,
-                        active: c.active
+                        active: c.active,
+                        y: c.y
                     }) : null,
                     c.kind === "guess" && c.text.startsWith("The army") ? /*#__PURE__*/ (0,jsx_runtime.jsx)(GuessCloud, {
                         text: c.text,
@@ -52529,8 +52678,7 @@ const Captions = ()=>{
 // ---------------------------------------------------------------- sound
 const VOICE = [
     "S01",
-    "N01",
-    "N02",
+    "P01",
     "N03",
     "N04",
     "N05",
@@ -52556,7 +52704,8 @@ const VOICE = [
     "S03",
     "N25",
     "N26",
-    "S04"
+    "S04",
+    "P02"
 ];
 const SFX = [
     {
@@ -52874,6 +53023,11 @@ const SFX = [
         v: 0.6
     },
     {
+        at: timing_G.hopDown + 12,
+        src: "tick_soft",
+        v: 0.35
+    },
+    {
         at: timing_G.chirp - 3,
         src: "cat_chirp",
         v: 0.85
@@ -52909,7 +53063,7 @@ const Case001v2 = ({ showSafeZone })=>{
                 name: "army's own count + REPORTED",
                 children: /*#__PURE__*/ (0,jsx_runtime.jsx)(CountLabel, {})
             }),
-            VOICE.map((id)=>/*#__PURE__*/ (0,jsx_runtime.jsx)(esm/* .Sequence */.gd, {
+            VOICE.filter((id)=>timing_L[id].hasFile).map((id)=>/*#__PURE__*/ (0,jsx_runtime.jsx)(esm/* .Sequence */.gd, {
                     from: timing_L[id].start,
                     layout: "none",
                     name: `voice ${id}`,
@@ -107781,7 +107935,7 @@ __webpack_require__.u = (chunkId) => {
 })();
 // webpack/runtime/get_full_hash
 (() => {
-__webpack_require__.h = () => ("6bc0242966c3ea4a")
+__webpack_require__.h = () => ("f94b7c389608395a")
 })();
 // webpack/runtime/global
 (() => {

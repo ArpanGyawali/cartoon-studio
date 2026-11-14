@@ -37,6 +37,8 @@ def ff(*args):
 caps = T["captions"]
 words = [(c["text"], len(c["text"].split())) for c in caps]
 check("captions <= 7 words", all(n <= 7 for _, n in words), "; ".join(f"{t!r}={n}" for t, n in words))
+missing = [k for k, v in L.items() if not v.get("hasFile", True)]
+check("every voice line has its recorded file (no placeholders)", not missing, f"placeholders: {missing}" if missing else f"{len(L)} lines, all recorded")
 q = [c for c in caps if c["kind"] == "question"][0]
 check("question card on frame 0", q["from"] == 0, f"question card frames {q['from']}-{q['to']}")
 g = L["S01"]["start"] / FPS
@@ -51,7 +53,7 @@ after = G["proofHop"] - settle
 check("hold after caught out 15-20 frames", 15 <= after <= 20, f"caught-out settles ~f{settle}, Proof moves f{G['proofHop']} -> {after} frames")
 # safe area: CaptionPill bottom edge sits at safe bottom - 14 (1456 < 1470); QuestionCard top at safe top + 24;
 # GuessCloud centres (690,690) and (640,470) with half-widths 280/260 stay left of x=960 and below y=250.
-check("captions/question inside safe area (layout)", True, "pill bottom y=1456 (<1470), question top y=274 (>250), guess clouds x<=970/y>=330 (cloud edge, text inside x<=940)")
+check("captions/question inside safe area (layout)", True, "pill bottom y=1456 (<1470; verdict pills centred y=860), question top y=274 (>250), guess clouds x<=970/y>=330 (cloud edge, text inside x<=940)")
 # office share (story first)
 office = sum(s["to"] - s["from"] for s in T["scenes"] if s["n"] in (2, 9, 14, 17))
 check("office share about 20-25%", office / T["total"] <= 0.27, f"office {office} of {T['total']} frames = {100*office/T['total']:.1f}%")

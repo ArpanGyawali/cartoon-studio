@@ -1,0 +1,5 @@
+{
+ "P01": ["P01__v0__af_heart__dryA__s101", "P01__v0__af_heart__dryA__s303", "P01__v0__bf_emma__dryA__s202"],
+ "P02": ["P02__colon__af_heart__dryA__s101", "P02__split__af_heart__dryB__s202", "P02__colon__bf_emma__dryA__s101"],
+ "shift": {"S": {"steps": 5.0, "alpha": 0.5}, "N": {"steps": -1.5, "alpha": 0.5}}
+}

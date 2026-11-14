@@ -1318,5 +1318,234 @@
   "end_st": 0.0,
   "onset_lag": -0.22,
   "reused_from": "v1 L08_b"
+ },
+ "P01_a": {
+  "source": "P01__v0__af_heart__dryA__s101.wav",
+  "voice": "af_heart",
+  "seconds": 2.0,
+  "gain_db": 4.8,
+  "text": "He's sure. Let's check the file.",
+  "var": "v0",
+  "segments": [
+   [
+    "He's sure.",
+    0.2
+   ],
+   [
+    "Let's check the file.",
+    0
+   ]
+  ],
+  "setting": "dryA",
+  "exaggeration": 0.35,
+  "cfg_weight": 0.5,
+  "temperature": 0.7,
+  "seed": 101,
+  "model": "std",
+  "asr": "He's sure. Let's check the file.",
+  "wer": 0.0,
+  "dur": 1.83,
+  "f0": 197.2,
+  "st_std": 2.15,
+  "centroid": 1345.0,
+  "flat_hi": -15.83,
+  "pauses": [
+   0.31
+  ]
+ },
+ "P01_b": {
+  "source": "P01__v0__af_heart__dryA__s303.wav",
+  "voice": "af_heart",
+  "seconds": 2.22,
+  "gain_db": 2.0,
+  "text": "He's sure. Let's check the file.",
+  "var": "v0",
+  "segments": [
+   [
+    "He's sure.",
+    0.2
+   ],
+   [
+    "Let's check the file.",
+    0
+   ]
+  ],
+  "setting": "dryA",
+  "exaggeration": 0.35,
+  "cfg_weight": 0.5,
+  "temperature": 0.7,
+  "seed": 303,
+  "model": "std",
+  "asr": "He's sure. Let's check the file.",
+  "wer": 0.0,
+  "dur": 2.05,
+  "f0": 184.0,
+  "st_std": 2.38,
+  "centroid": 1259.0,
+  "flat_hi": -16.73,
+  "pauses": [
+   0.31
+  ]
+ },
+ "P01_c": {
+  "source": "P01__v0__bf_emma__dryA__s202.wav",
+  "voice": "bf_emma",
+  "seconds": 2.09,
+  "gain_db": -3.2,
+  "text": "He's sure. Let's check the file.",
+  "var": "v0",
+  "segments": [
+   [
+    "He's sure.",
+    0.2
+   ],
+   [
+    "Let's check the file.",
+    0
+   ]
+  ],
+  "setting": "dryA",
+  "exaggeration": 0.35,
+  "cfg_weight": 0.5,
+  "temperature": 0.7,
+  "seed": 202,
+  "model": "std",
+  "asr": "He's sure. Let's check the file.",
+  "wer": 0.0,
+  "dur": 1.9,
+  "f0": 156.5,
+  "st_std": 1.59,
+  "centroid": 1860.0,
+  "flat_hi": -15.5,
+  "pauses": [
+   0.29
+  ]
+ },
+ "P02_a": {
+  "source": "P02__colon__af_heart__dryA__s101.wav",
+  "voice": "af_heart",
+  "seconds": 4.4,
+  "gain_db": -1.0,
+  "text": "Fact check: the army left. Twice. The emus stayed.",
+  "var": "colon",
+  "segments": [
+   [
+    "Fact check: the army left.",
+    0.3
+   ],
+   [
+    "Twice.",
+    0.3
+   ],
+   [
+    "The emus stayed.",
+    0
+   ]
+  ],
+  "setting": "dryA",
+  "exaggeration": 0.35,
+  "cfg_weight": 0.5,
+  "temperature": 0.7,
+  "seed": 101,
+  "model": "std",
+  "asr": "Fact check. The army left. Twice. The EMUs stayed.",
+  "wer": 0.0,
+  "dur": 4.21,
+  "f0": 196.1,
+  "st_std": 2.2,
+  "centroid": 1451.0,
+  "flat_hi": -14.92,
+  "pauses": [
+   0.1,
+   0.27,
+   0.08,
+   0.43,
+   0.42
+  ]
+ },
+ "P02_b": {
+  "source": "P02__split__af_heart__dryB__s202.wav",
+  "voice": "af_heart",
+  "seconds": 4.41,
+  "gain_db": 1.7,
+  "text": "Fact check: the army left. Twice. The emus stayed.",
+  "var": "split",
+  "segments": [
+   [
+    "Fact check.",
+    0.15
+   ],
+   [
+    "The army left.",
+    0.3
+   ],
+   [
+    "Twice.",
+    0.3
+   ],
+   [
+    "The emus stayed.",
+    0
+   ]
+  ],
+  "setting": "dryB",
+  "exaggeration": 0.5,
+  "cfg_weight": 0.4,
+  "temperature": 0.75,
+  "seed": 202,
+  "model": "std",
+  "asr": "Fact check the army left twice the emus stayed",
+  "wer": 0.0,
+  "dur": 4.23,
+  "f0": 189.4,
+  "st_std": 2.02,
+  "centroid": 1536.0,
+  "flat_hi": -14.53,
+  "pauses": [
+   0.28,
+   0.39,
+   0.41
+  ]
+ },
+ "P02_c": {
+  "source": "P02__colon__bf_emma__dryA__s101.wav",
+  "voice": "bf_emma",
+  "seconds": 4.22,
+  "gain_db": -3.1,
+  "text": "Fact check: the army left. Twice. The emus stayed.",
+  "var": "colon",
+  "segments": [
+   [
+    "Fact check: the army left.",
+    0.3
+   ],
+   [
+    "Twice.",
+    0.3
+   ],
+   [
+    "The emus stayed.",
+    0
+   ]
+  ],
+  "setting": "dryA",
+  "exaggeration": 0.35,
+  "cfg_weight": 0.5,
+  "temperature": 0.7,
+  "seed": 101,
+  "model": "std",
+  "asr": "Fact check. The army left. Twice. The emus stayed.",
+  "wer": 0.0,
+  "dur": 4.01,
+  "f0": 163.9,
+  "st_std": 2.07,
+  "centroid": 2010.0,
+  "flat_hi": -16.35,
+  "pauses": [
+   0.1,
+   0.31,
+   0.38,
+   0.41
+  ]
  }
 }
