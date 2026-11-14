@@ -3,7 +3,7 @@
 File: renders/case001/case001.mp4 (1080x1920, 26.3 s, -14.0 LUFS). Upload natively to each app.
 
 ## Caption (all platforms)
-Australia sent machine guns after emus in 1932. Mr. Sure is sure he knows who won. 🦤
+Australia sent machine guns after emus in 1932. Mr. Sure is sure he knows who won.
 
 Would you have guessed the army?
 
