@@ -36,3 +36,35 @@ Voices are synthetic: Chatterbox voice transfer from Kokoro reference voices (no
 | Case #001 L06 "Fine. They went back. Round two!" (smug) | am_puck | same | std | 0.85 | 0.30 | 0.80 | 303 (alt 505) |
 | Case #001 L07 "Ten bullets... per emu?" (caught out) | am_puck | same | std | 0.40 | 0.50 | 0.70 | 303 (alt 202) |
 | Case #001 L08 "Huh." reaction, rendered as "Huh... [sigh]" | am_puck | same | Turbo | n/a (Turbo ignores it) | n/a | 0.80 | 101 (alt 1212) |
+| Narrator (dry / payoff) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std (chatterbox-tts 0.1.7) | 0.35 | 0.50 | 0.70 | per line, best of N |
+| Narrator (setup) | bm_fable | same | std | 0.50 | 0.50 | 0.80 | per line |
+| Case #001 v2 S01 "Easy. The army." (Mr. Sure) | am_puck | cartoon_voice/refs/ref_sure_am_puck.wav | std | 0.85 | 0.30 | 0.80 | 202 (alt 101); sentence gap 0.15 s |
+| Case #001 v2 N01 "He's sure." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 404 (alt 101) |
+| Case #001 v2 N02 "Let's check the file." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 303 (alt 404) |
+| Case #001 v2 N03 "Western Australia, nineteen thirty-two." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.30 | 0.80 | 1212 (alt 1111); rendered as two calls with a 0.25 s gap |
+| Case #001 v2 N04 "Ex-soldiers had been given land to farm." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.50 | 0.80 | 202 (alt 404) |
+| Case #001 v2 N05 "The government told them: grow more wheat." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.50 | 0.80 | 303 (alt 202) |
+| Case #001 v2 N06 "They did." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 202 (alt 303) |
+| Case #001 v2 N07 "The promised help never came." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 202 (alt 404) |
+| Case #001 v2 N08 "Then, in a dry spell, about twenty thousand emus arrived." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.50 | 0.80 | 101 (alt 202) |
+| Case #001 v2 N09 "They flattened the crops, and knocked down the rabbit fences." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.50 | 0.80 | 202 (alt 404) |
+| Case #001 v2 N10 "So the rabbits came too." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 404 (alt 202) |
+| Case #001 v2 N11 "Rifles were useless: the birds just scattered." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.50 | 0.80 | 404 (alt 202) |
+| Case #001 v2 N12 "So the farmers asked the Minister of Defence for machine guns." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.50 | 0.80 | 1010 (alt 1010 at cfg 0.30) |
+| Case #001 v2 N13 "He sent two machine guns, ten thousand bullets... and three soldiers." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 202 (alt 101); rendered as two calls with a 0.40 s gap |
+| Case #001 v2 N14 "The farmers paid for the bullets." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 303 (alt 202) |
+| Case #001 v2 S02 "Three's plenty." (Mr. Sure) | am_puck | cartoon_voice/refs/ref_sure_am_puck.wav | std | 0.85 | 0.30 | 0.80 | 808 (alt 101); sentence gap 0.15 s |
+| Case #001 v2 N15 "Day one." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 909 (alt 101) |
+| Case #001 v2 N16 "The emus split into small groups and ran." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.50 | 0.80 | 303 (alt 404) |
+| Case #001 v2 N17 "Two days later, about a thousand came to drink." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.50 | 0.80 | 303 (alt 1010) |
+| Case #001 v2 N18 "The perfect ambush." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 101 (alt 404) |
+| Case #001 v2 N19 "Then the gun jammed." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 101 (alt 1313) |
+| Case #001 v2 N20 "So they put a gun on a truck." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.50 | 0.80 | 202 (alt 101) |
+| Case #001 v2 N21 "Reportedly, the emus were faster." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 101 (alt 202) |
+| Case #001 v2 N22 "Withdrawn after six days." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 101 (alt 202) |
+| Case #001 v2 N23 "Sent back." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 909 (alt 1414) |
+| Case #001 v2 N24 "Withdrawn again in December." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 101 (alt 404) |
+| Case #001 v2 S03 "Ten bullets... per emu?" (Mr. Sure, reuses v1 L07) | am_puck | cartoon_voice/refs/ref_sure_am_puck.wav | std | 0.4 | 0.5 | 0.7 | 303 (alt 202) |
+| Case #001 v2 N25 "Asked in Parliament if it was an expensive failure, the government said..." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.50 | 0.30 | 0.80 | 909 (alt 404) |
+| Case #001 v2 N26 "No." (Narrator) | bm_fable | cartoon_voice/refs/ref_narrator_bm_fable.wav | std | 0.35 | 0.50 | 0.70 | 505 (alt 202) |
+| Case #001 v2 S04 "Huh." (Mr. Sure, reuses v1 L08) | am_puck | cartoon_voice/refs/ref_sure_am_puck.wav | Turbo | n/a | n/a | 0.8 | 101 (alt 1212) |
