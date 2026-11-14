@@ -1,0 +1,14 @@
+{
+  "case": 0,
+  "fps": 30,
+  "beats": [
+    {"id": "question", "start": 0.0, "end": 2.0, "caption": "", "visual": ""},
+    {"id": "setup1", "start": 2.0, "end": 8.0, "caption": "", "visual": ""},
+    {"id": "setup2", "start": 8.0, "end": 15.0, "caption": "", "visual": ""},
+    {"id": "wrongGuess", "start": 15.0, "end": 21.0, "caption": "", "visual": ""},
+    {"id": "guessRing", "start": 21.0, "end": 24.0, "caption": "Your guess?", "visual": "3-second ring"},
+    {"id": "reveal", "start": 24.0, "end": 36.0, "caption": "", "visual": "", "stamps": []},
+    {"id": "catTag", "start": 36.0, "end": 38.5, "caption": "", "visual": ""},
+    {"id": "endCard", "start": 38.5, "end": 40.0, "caption": "Next case: ...", "visual": ""}
+  ]
+}

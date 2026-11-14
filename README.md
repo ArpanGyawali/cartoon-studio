@@ -1,0 +1,28 @@
+# Cartoon channel starter
+
+One odd question. One wrong guess. One funny true answer.
+
+## Setup
+1. Unzip, open a terminal in this folder and start Claude Code: `claude`
+2. Say: **"Set up this channel."**
+   Claude Code runs the setup-channel skill: checks Node 22+, runs `git init`, installs the Remotion skills, creates the Remotion project and builds the minimum kit (clerk, cat, office, captions, stamps).
+3. It will ask you to do three things it cannot do itself:
+   - type two plugin commands (`/plugin install skill-creator@claude-plugins-official` and `frontend-design`),
+   - answer five questions about the clerk and the cat,
+   - approve the kit preview in Remotion Studio.
+
+## Your first reel
+Say: **"Make case R01."** (the missing dollar riddle)
+1. Claude writes the beat sheet and stops. You approve or change the joke.
+2. It builds the scenes, adds sound, renders and runs the checks.
+3. You watch it on your phone, finish in CapCut if you want, and upload natively to Instagram, Facebook, YouTube Shorts and TikTok.
+4. At 72 hours and 7 days, paste the numbers and say "add this to the log".
+
+## Weekly loop (from week 3: five reels)
+- Sat: story-scout, fact-check and beat-sheets for next week's three full reels; build them.
+- Mon / Wed / Fri: full reels (history, odd true story, news or viewer's pick).
+- Tue / Thu: quick reels (riddle, Spot It, Real or Made Up, or a cut from a long video).
+- Sun: 20 minutes on numbers with weekly-report. From month 2, long-video work.
+
+## When to build more automation
+Only after 10 reels. If a step has been slow or error-prone three times, improve that skill with skill-creator.

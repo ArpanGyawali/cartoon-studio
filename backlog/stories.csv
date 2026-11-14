@@ -1,0 +1,31 @@
+id,pillar,format,title,hook,payoff,status,verify
+H01,history,case-file,The Great Emu War 1932,"Australia sent soldiers with machine guns to fight birds. Who won?",The birds,backlog,two sources
+H02,history,case-file,The man who sold the Eiffel Tower,"He sold the Eiffel Tower. Then he tried to sell it again.",Con man reveal,backlog,two sources
+H03,history,case-file,The Pig War 1859,"Two countries nearly went to war over one pig.",Only casualty: the pig,backlog,two sources
+H04,history,case-file,Napoleon and the rabbits,"The emperor who conquered Europe once fled from rabbits.",Tame rabbits charge,backlog,story is disputed: hedge
+H05,history,case-file,The dancing plague 1518,"A whole town started dancing and could not stop.",Officials hired musicians,backlog,two sources
+H06,history,case-file,The 1904 Olympic marathon,"The winner took a car. He was not the strangest runner.",Chaos list,backlog,two sources
+H07,history,case-file,Tulip mania,"A single flower bulb once cost more than a house.",Crash,backlog,scale is debated: hedge
+H08,history,case-file,Mansa Musa in Cairo,"One man's holiday crashed a country's economy.",Too much gold,backlog,two sources
+H09,history,case-file,Kentucky meat shower 1876,"It rained meat in Kentucky. Scientists tasted it.",Vulture theory,backlog,two sources
+H10,history,case-file,War of the Bucket,"Two cities fought a battle over a wooden bucket.",Bucket still on display,backlog,two sources
+H11,history,timeline-shock,Cleopatra and the pyramids,"Cleopatra lived closer to the iPhone than to the pyramids.",Timeline bar,backlog,dates
+H12,history,case-file,Wald and the bombers,"The planes came back full of holes. Where do you add armour?",Where there are no holes,backlog,two sources
+O01,odd,odd-thing,Two horses take the Detroit bus,"Two horses got on a city bus. Nobody stopped them.",Horses narrate the commute,backlog,recheck latest
+O02,odd,odd-thing,The great ant heist,"Thieves stole England's rarest ants. All of them.",Heist with ants as loot,backlog,recheck latest
+O03,odd,odd-thing,The $3m painting under the coats,"What was hiding under the fur coats in this closet?",Lost O'Keeffe,backlog,auction result after 17 Nov
+O04,odd,odd-thing,The lion that never escaped,"The zoo's lion escaped. The lion disagrees.",Fake AI photo,backlog,two sources
+O05,odd,odd-thing,570 Rockys,"How many Rockys fit on one staircase?",Record count,backlog,two sources
+O06,odd,odd-thing,The cruise for life,"How long is a cruise 'for life'?",Seven hours notice,backlog,two sources
+O07,odd,case-file,The brown M&Ms clause,"A band's contract banned one colour of sweet. Diva or genius?",Safety test,backlog,two sources
+O08,odd,case-file,The fly in the airport urinal,"An airport cut cleaning costs with one tiny drawing. Of what?",A fly,backlog,figures vary: hedge
+N01,news,news-cartoon,Ram Altman,"Two billionaires are fighting about computer memory.",Name change,backlog,dates quickly: recheck
+N02,news,news-cartoon,THIS WEEK slot,(fill from story-scout),,open,two sources within 48h
+R01,riddle,classic-botched,The missing dollar,"Three guests pay 30. Where did the last dollar go?",The clerk's sums are the trick,backlog,none
+R02,riddle,classic-botched,The car and the hotel,"He pushes his car to a hotel and goes broke. Why?",Board game,backlog,none
+R03,riddle,classic-botched,The glass of water,"He asks for water. The barman screams. He says thanks.",Hiccups,backlog,none
+R04,riddle,spot-it,The lying camera,"One of these four cameras is lying.",Clock never moves,backlog,none
+R05,tale,way-out,Weighing the elephant,"No scale is big enough. How do you weigh an elephant?",Boat and waterline,backlog,none
+R06,tale,way-out,The smell of soup,"A cook wants payment for the smell of his food.",Paid with the sound of coins,backlog,none
+R07,quick,real-or-made-up,Three strange old laws,"Two of these are real laws.",Clerk backs the fake,backlog,primary sources for the real two
+R08,quick,spot-it,Who took the cake,"Three suspects. One crumb trail.",The cat,backlog,none
