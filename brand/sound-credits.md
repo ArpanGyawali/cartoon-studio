@@ -28,3 +28,11 @@ Voices are synthetic: Chatterbox voice transfer from Kokoro reference voices (no
 | Mr. Sure (smug / catchphrase) | am_puck | cartoon_voice/refs/ref_sure_am_puck.wav | std (chatterbox-tts 0.1.7) | 0.85 | 0.30 | 0.80 | per line, best of N |
 | Mr. Sure (caught out) | am_puck | same | std | 0.40 | 0.50 | 0.70 | per line |
 | Mr. Sure (setup) | am_puck | same | std | 0.50 | 0.50 | 0.80 | per line |
+| Case #001 L01 "Australia sent machine guns after emus. Who won?" (setup) | am_puck | same | std | 0.50 | 0.50 | 0.80 | 101 (alt 303); sentence gap 0.10 s |
+| Case #001 L02 "Two guns. Ten thousand rounds." (setup) | am_puck | same | std | 0.50 | 0.50 | 0.80 | 202 (alt 404); sentence gap 0.10 s |
+| Case #001 L03 "About twenty thousand emus." (setup) | am_puck | same | std | 0.50 | 0.50 | 0.80 | 303 (alt 202) |
+| Case #001 L04 "Easy. Machine guns. The army wins." (smug) | am_puck | same | std | 0.85 | 0.30 | 0.80 | 1010 (alt 606); sentence gap 0.12 s |
+| Case #001 L05 "Withdrawn? After six days?" (caught out) | am_puck | same | std | 0.40 | 0.50 | 0.70 | 404 (alt 101) |
+| Case #001 L06 "Fine. They went back. Round two!" (smug) | am_puck | same | std | 0.85 | 0.30 | 0.80 | 303 (alt 505) |
+| Case #001 L07 "Ten bullets... per emu?" (caught out) | am_puck | same | std | 0.40 | 0.50 | 0.70 | 303 (alt 202) |
+| Case #001 L08 "Huh." reaction, rendered as "Huh... [sigh]" | am_puck | same | Turbo | n/a (Turbo ignores it) | n/a | 0.80 | 101 (alt 1212) |
