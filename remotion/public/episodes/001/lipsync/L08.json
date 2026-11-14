@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/episodes/001-emu-war/voice/final/L08.wav",
+    "duration": 0.83
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.11, "value": "X" },
+    { "start": 0.11, "end": 0.19, "value": "A" },
+    { "start": 0.19, "end": 0.33, "value": "F" },
+    { "start": 0.33, "end": 0.54, "value": "A" },
+    { "start": 0.54, "end": 0.83, "value": "X" }
+  ]
+}
