@@ -9,6 +9,9 @@
 ## The lane
 Big Shorts fact channels are narrator-led with no characters; character-comedy history channels are long-form only. Ours is character comedy plus a true fact in under 40 s. The cast is the moat.
 
+## Story first
+The viewer must understand what happened. The narrator tells the true story and the story world shows it, with a visual gag per scene. Mr. Sure is seasoning: the opening guess, at most two interruptions, and the caught-out ending (about 20-25% of screen time). Length follows the story, short and sweet. The script and then the storyboard are approved before animation. See CLAUDE.md "Story first".
+
 ## Office and story world
 - The office is home base: the question, Mr. Sure's guess, his caught-out reaction and Proof's reaction happen there.
 - Setup and reveal happen in the story world, the case's own place (a 1932 wheat field, a 1920s Paris street...). We push into a wall screen or the case folder and pull back out. The cast is fixed; the story world changes every reel.
@@ -22,7 +25,7 @@ All three measure: do people stay past the first ~3 s, do they finish or replay,
 ## Retention rules
 - Strangest image + clear gap in frame 1. A named anchor (known person, brand, animal) in frame 1 when the story has one.
 - Spoken question up to 12 words; on-screen text 7 words or fewer.
-- Mr. Sure's wrong guess lands by 8 s. "Your guess?" ring (1.5 s) comes BEFORE his guess, not after.
+- Mr. Sure's wrong guess lands early (within about 5 s), then the story takes over. "Your guess?" ring (1.5 s) comes BEFORE his guess, not after.
 - No separate end card. Case number and three-word tease sit on the folder during Proof's reaction; the last frame loops into the opening desk shot.
 - Riddles are single reels (about 20 s) that Mr. Sure botches, never compilations.
 

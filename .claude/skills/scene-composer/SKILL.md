@@ -4,6 +4,7 @@ description: Build the Remotion composition for an approved episode from its bea
 ---
 
 # Scene composer
+0. Storyboard first: build each scene as a static key frame (final characters, set, props and caption) and render one still per scene to renders/<case>/storyboard/. Show them to the creator and animate only after approval. The story world carries most of the reel: every scene gets a distinct staging and its own visual gag.
 1. Read brief.md and beats.json. Reuse existing sets, props and rigs first; list anything new that must be built and keep it minimal.
 2. One component per beat, timed from beats.json so a pause is a one-number change.
 3. Frame one shows the strangest image with the question card. The reveal is carried by the picture: motion, a stamp, a reaction. Captions support it.

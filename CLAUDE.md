@@ -15,19 +15,19 @@ One odd question. One wrong guess. One funny true answer.
 ## Content mix (per 20 reels)
 7 history · 6 odd true stories · 4 real news · 3 riddles and tales. Never the same format twice in a row.
 
-## Length: the story sets it
-Make each reel as long as the joke needs and not a second longer. Start from what has to be shown (setup, guess, reveal, hold) and count it with the word budget (speaking seconds x 2.7), then fit it in a band:
-- quick reel 15-25 s: a single twist, riddles (about 20 s);
-- full reel 25-35 s: the default;
-- up to 45 s only when the story has a real escalation (e.g. Mr. Sure doubles down and is wrong twice).
-Never pad to reach a band and never cut a protected punchline hold to fit one. Successful comparable Shorts run 14-35 s (docs/research-2026-11.md). Across the first 20 reels aim for roughly half quick reels, then let weekly-report's length-bucket comparison decide.
+## Story first (decided 2026-11-15 after Case #001)
+The viewer must understand what actually happened. Case #001 v1 failed this: Mr. Sure took two-thirds of the screen, and the plot was squeezed into captions and props.
+- The true story is the main event. Tell it as a clear chain (context, problem, attempt, complications, outcome, twist) and SHOW each step in the story world with its own visual gag. Do not tell it through captions or office props.
+- A dry narrator (Chatterbox from Kokoro bm_fable) tells the true story. Mr. Sure gets the bookends (the opening wrong guess and the caught-out ending with Proof) plus at most two short interruptions: about 20-25% of screen time.
+- Length: as long as the story needs, kept short and sweet. Cut anything that doesn't move the story or land a laugh. History and odd-story reels typically run 45-75 s; quick reels and riddles 15-25 s. Never cut a story beat the viewer needs to follow it.
+- Approvals before animation: the creator approves (1) the script, then (2) a storyboard of one still frame per scene. Only then is it animated.
 
-## Reel structure
+## Reel structure## Reel structure
 1. 0-1 s: the question on screen over the strangest image. No logo, no intro.
-2. Setup: two or three beats.
-3. The clerk's wrong guess (the obvious answer).
-4. Reveal: the true answer, delivered VISUALLY. The joke must land on mute.
-5. Cat tag. Cut within two seconds. No outro, no "follow for more" speech.
+2. Mr. Sure's wrong guess (the obvious answer), short.
+3. The story, told by the narrator and shown in the story world: context, problem, attempts, complications, outcome. Mr. Sure may interrupt at most twice.
+4. Reveal and twist: the true answer, delivered VISUALLY. The joke must land on mute.
+5. Mr. Sure caught out, then Proof's reaction. Cut within two seconds. No outro, no "follow for more" speech.
 Every reel carries a case number ("Case #014") and a three-word tease of the next case, both on the folder during Proof's reaction (no separate end card; the last frame loops into the first). Mr. Sure's guess lands by 8 s. Details: brand/show-bible.md and brand/motion.md.
 
 ## Facts (non-negotiable)
@@ -53,7 +53,7 @@ Every reel carries a case number ("Case #014") and a three-word tease of the nex
 A fixed cast and look is the brand. A fixed script with swapped nouns is a template, which platforms demote. Vary the opening device, the kind of payoff and the structure between consecutive reels.
 
 ## Workflow per reel
-story-scout -> fact-check -> beat-sheet -> (creator approves the joke) -> scene-composer -> sound-pass -> render-qa -> post -> log numbers
+story-scout -> fact-check -> beat-sheet (story script) -> (creator approves the script) -> storyboard stills -> (creator approves the storyboard) -> scene-composer -> sound-pass -> render-qa -> post -> log numbers
 Skills live in `.claude/skills/`. They are first drafts: improve one only after the same step has been painful three times.
 
 ## Commands the creator may say

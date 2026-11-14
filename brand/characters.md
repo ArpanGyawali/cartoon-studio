@@ -59,6 +59,10 @@ Rules:
 - Running-gag ledger (logged in each brief.md): a wall tally "SURE 0 - PROOF N" that ticks up every case, the shelf of props from past cases, and Mr. Sure's small grudges. Gags can be copied; a character people know cannot.
 - Characters always stand in front of the lamp pool or a lighter shape, never bare night wall (see style.md contrast).
 
+## The narrator
+- Voice only, never on screen. Dry, clear, quietly amused British storyteller: Chatterbox standard model from the synthetic Kokoro voice bm_fable (auditioned 2026-11-15, clean in every take, says "Mr. Sure" correctly). Starting settings 0.35 / 0.50 / 0.70 (dry), 0.50 / 0.50 / 0.80 (setup).
+- Tells only confirmed or properly hedged facts ("the story goes", "reports say"). Never jokes at the expense of the truth; the comedy comes from the facts and the pictures.
+
 ## Guests
 - Real public figures: flat caricatures with 2-3 signature features (hair, glasses, jacket). Keep a library in remotion/src/rigs/guests/.
 - Objects and animals from the story can talk. Real people get captions, never voices (see the Voice rule in CLAUDE.md).
