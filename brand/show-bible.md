@@ -12,6 +12,10 @@ Big Shorts fact channels are narrator-led with no characters; character-comedy h
 ## Story first
 The viewer must understand what happened. The narrator tells the true story and the story world shows it, with a visual gag per scene. Mr. Sure is seasoning: the opening guess, at most two interruptions, and the caught-out ending (about 20-25% of screen time). Length follows the story, short and sweet. The script and then the storyboard are approved before animation. See CLAUDE.md "Story first".
 
+## Guess vs fact (visual grammar)
+- Mr. Sure's guesses always appear in a wobbly thought-cloud caption with a small GUESS tag. Facts always appear in the solid paper pill or as stamps. The narrator follows a guess with a short handover ("He's sure. Let's check the file." or a variant), and Proof side-eyes him.
+- Ending: the guess cloud floats back and pops like a balloon, Mr. Sure deflates, and Proof chalks a tick on the wall tally (SURE 0 - PROOF N).
+
 ## Office and story world
 - The office is home base: the question, Mr. Sure's guess, his caught-out reaction and Proof's reaction happen there.
 - Setup and reveal happen in the story world, the case's own place (a 1932 wheat field, a 1920s Paris street...). We push into a wall screen or the case folder and pull back out. The cast is fixed; the story world changes every reel.

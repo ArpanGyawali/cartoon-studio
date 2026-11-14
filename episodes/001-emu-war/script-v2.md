@@ -1,13 +1,13 @@
 # Case #001 v2: The Great Emu War (story-first script, for approval)
 
 Voices: NARRATOR (bm_fable, dry, quietly amused) tells the true story. MR. SURE (am_puck) gets the opening guess, two interruptions and the caught-out ending. Proof is silent.
-Target length: about 62 s (narrator about 135 words at a brisk pace; every scene has its own visual gag).
+Target length: about 65 s (narrator about 135 words at a brisk pace; every scene has its own visual gag).
 Facts: S-IDs from sources.md and story-research.md. "Reported" items are spoken with "reportedly" and/or get the REPORTED stamp. No emu is shown being shot or hurt: every shot misses, scatters or jams.
 
 | # | Time (s) | What you SEE (story world unless marked) | Voice line | On-screen caption | Gag | Facts |
 |---|---|---|---|---|---|---|
 | 1 | 0-2.5 | HOOK: an emu nose to nose with a Lewis gun in a wheat field, chewing a stalk, staring at camera | (no voice; a single wind whistle) | Machine guns vs. emus. Who won? | The emu's slow blink at the gun barrel | S1 |
-| 2 | 2.5-5 | OFFICE: Mr. Sure adjusts his tie, curl springs up; Proof's ear twitches | MR. SURE: "Easy. The army." | The army. Easy. | Curl as mood meter | – |
+| 2 | 2.5-6.5 | OFFICE: Mr. Sure adjusts his tie, curl springs up. His line appears in a WOBBLY THOUGHT-CLOUD caption with a small "GUESS" tag (never the solid fact pill). Proof gives a slow side-eye, one ear flattening. Narrator answers; push into the wall screen | MR. SURE: "Easy. The army." / NARRATOR: "He's sure. Let's check the file." | GUESS cloud: The army. Easy. | Curl as mood meter; Proof's side-eye | – |
 | 3 | 5-10 | Push into the wall screen: a sepia title card "W. AUSTRALIA, 1932" dissolves to a farmer in overalls with war medals pinned on, leaning on a hoe in a sea of wheat. A poster flaps onto the fence: GROW MORE WHEAT | NARRATOR: "Western Australia, 1932. Ex-soldiers had been given land to farm. The government told them: grow more wheat." | Ex-soldiers. Wheat farms. | Medals on overalls; the poster slaps the farmer in the face as it lands | S13, S14, S15 |
 | 4 | 10-13 | The farmer proudly stacks sacks, then checks his letterbox: empty. A single moth flies out | NARRATOR: "They did. The promised help never came." | The help never came. | The moth from the empty letterbox | S15 |
 | 5 | 13-18 | Wide horizon. One emu head pops over the hill. Then ten. Then hundreds, marching in, deadpan, in a dry dusty haze. The farmer's tea cup trembles | NARRATOR: "Then, in a dry spell, about twenty thousand emus arrived." | About 20,000 emus | The tea-cup ripple (classic giant-approaching gag) | S4, S16 |
@@ -22,7 +22,10 @@ Facts: S-IDs from sources.md and story-research.md. "Reported" items are spoken 
 | 14 | 55-57 | OFFICE interruption #2: Mr. Sure counting on his fingers, curl wilting | MR. SURE: "Ten bullets... per emu?" | 10 bullets per emu? | The curl slowly wilts | S7 |
 | 15 | 57-61 | Parliament: a tiny official at a lectern is asked; behind him through the window, emus stroll past | NARRATOR: "Asked in Parliament if it was an expensive failure, the government said..." / (beat) "No." | Expensive failure? "No." | The emus passing the window at the word "No." | S35 |
 | 16 | 61-63 | PUNCHLINE (protected 36-frame hold, silent): the field; the truck is gone; every emu pops back up in its old spot, one still chewing, slow blink | (silence) | (none) | The pop-back | S10 |
-| 17 | 63-66 | OFFICE: Mr. Sure caught out, curl droops; Proof sits on the case file; folder CASE #001 / "Why no brown?"; push back to the standoff screen (loop) | MR. SURE: "Huh." | (none) | Proof's slow blink, tail flick, chirp | – |
+| 17 | 63-67 | OFFICE: his GUESS cloud from scene 2 ("The army. Easy.") floats back over his head and POPS like a balloon (sad deflating squeak). Mr. Sure caught out, curl droops. Proof hops up and chalks one tick on the wall tally: SURE 0 - PROOF 1, then sits on the case file; folder CASE #001 / "Why no brown?"; push back to the standoff screen (loop) | MR. SURE: "Huh." | (none) | The guess balloon popping; Proof scoring the point; chirp on the tick | – |
+
+## Channel rule introduced here
+Mr. Sure's guesses ALWAYS appear in the wobbly thought-cloud caption tagged GUESS; facts ALWAYS appear in the solid paper pill or as stamps. At the end of every reel the guess cloud returns and pops, and Proof scores the tally.
 
 ## Why this works
 - A viewer who knows nothing follows the chain: who the farmers were, why they were desperate, why machine guns, what went wrong (three times, each funnier), how it ended, and the government's "No."
