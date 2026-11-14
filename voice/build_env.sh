@@ -13,7 +13,7 @@
 set -euo pipefail
 REPO=/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel
 CV=/data/gpfs/projects/punim0406/cartoon_voice
-UV=/home/gsharma/.local/bin/uv
+UV="${UV:-$HOME/.local/bin/uv}"
 # Build in node-local /tmp at the exact path the jobs unpack to (/tmp/cvenv): venvs are not relocatable.
 export UV_CACHE_DIR=${UV_CACHE_DIR:-/tmp/cvenv_uvcache} UV_PYTHON_INSTALL_DIR=/tmp/cvenv/python UV_LINK_MODE=copy
 rm -rf /tmp/cvenv && mkdir -p /tmp/cvenv
