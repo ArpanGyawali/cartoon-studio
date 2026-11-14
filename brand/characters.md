@@ -1,19 +1,46 @@
-# Character bible (fill in during the first session)
+# Character bible
 
-## The clerk
+Names: the clerk is **Mr. Sure**, the cat is **Proof**. (CLAUDE.md and older notes say "the clerk" and "the cat": same characters.)
+
+## Mr. Sure (the clerk)
 - Job: night clerk at a tiny office that receives odd case files.
 - Core flaw: total confidence, half the facts. Has "read about this somewhere".
 - Wants: to be right once. Never is.
 - Catchphrase (pick one, keep it forever): "Easy." / "Obviously." / "I know this one."
 - Physical tic: adjusts his tie before every wrong guess.
 - Never: mean, crude, or cruel about real people. The joke is on him.
-- Look: TBD (sketch in Gemini, rebuild as SVG parts). Small, side or three-quarter view, readable at phone size.
+- Small, side or three-quarter view, readable at phone size.
 
-## The cat
+### Silhouette spec (he must read as a solid black shape, in greyscale, and at 98 px)
+- Hair: one bold question-mark-shaped curl, clearly visible above the head.
+- Head: slightly bigger relative to the body, about 1 : 2.3 head-to-body.
+- Glasses: tiny, perched low on the face, thick frame so they still read when small.
+- Tie: short but wide and triangular, so it sticks out from the body outline.
+- Eyebrows: thick blocks that sit above the head outline when raised.
+- Pen behind the ear: angled out so it breaks the outline.
+- Key poses that must differ in silhouette: resting, catchphrase, caught out (see rig-builder silhouette test).
+
+## Proof (the cat)
 - Silent. Always knows the answer. Unimpressed.
-- Signature move: pushes the deciding clue off the desk, or sits on it.
-- Owns the final two seconds of every reel.
-- Name: TBD (or deliberately nameless).
+- Owns the final two seconds of every reel, with one reaction from the bank below.
+- Look: pointed ears, long curling tail, one white paw. Ears and tail must read in silhouette (tail curl visible beside the body, ears clear of the head outline).
+
+### Proof's reaction bank (replaces the fixed ending)
+1. Slow unimpressed blink
+2. Yawns mid-reveal
+3. Turns her back on him
+4. Pushes the correct book or photo into frame
+5. Sits on the case file
+6. One paw-tap on the right answer
+7. Stares straight at the camera
+8. Sleeps through the whole thing
+9. A single tail flick
+10. Walks out of the room
+
+Rules:
+- A reaction must not repeat within the last 3 reels. beat-sheet reads the last three `brief.md` files to check.
+- Knocking something off the desk (the old signature move) stays, but at most once every 5 reels. It is not one of the ten; log it as "knock-off" in the "Proof reaction" field.
+- Pick for the joke, not just for variety: the reaction is the last beat of the punchline.
 
 ## The office
 - One desk lamp, an in-tray of case files, a wall of small screens, a rubber stamp, a mug.
@@ -21,4 +48,4 @@
 
 ## Guests
 - Real public figures: flat caricatures with 2-3 signature features (hair, glasses, jacket). Keep a library in remotion/src/rigs/guests/.
-- Objects and animals from the story can talk. Real people get captions, never cloned voices.
+- Objects and animals from the story can talk. Real people get captions, never voices (see the Voice rule in CLAUDE.md).
