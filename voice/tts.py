@@ -1,0 +1,210 @@
+#!/usr/bin/env python
+"""Local voice tool for the cartoon channel: Kokoro reference renders + Chatterbox voice transfer.
+
+Rules this script enforces (see CLAUDE.md, Voice):
+  * Chatterbox only ever conditions on a Kokoro reference clip that THIS script rendered into REFS_DIR
+    (name ref_<role>_<voice>.wav, listed in REFS_DIR/refs_manifest.json with a matching sha256).
+  * There is NO fallback voice: a missing, unknown or edited ref is a hard error (exit 2). The built-in
+    Chatterbox voice is never used (audio_prompt_path is always passed). No real person, no creator voice.
+
+Usage (run with the env from voice/SETUP.md; HF_HOME points at the pre-downloaded weights):
+  python voice/tts.py ref --role sure --voice am_puck --text "..." [--speed 1.0]
+  python voice/tts.py check-ref /path/to/ref.wav
+  python voice/tts.py line --ref REF --text "Easy." --exaggeration 0.7 --cfg 0.3 --temperature 0.8 --seed 101 --out x.wav
+  python voice/tts.py jobs jobs.jsonl          # one JSON object per line, see run_jobs(); resumable (skips existing outs)
+"""
+import argparse, hashlib, json, os, random, re, sys, time
+from pathlib import Path
+
+REFS_DIR = Path(os.environ.get("CV_REFS_DIR", "/data/gpfs/projects/punim0406/cartoon_voice/refs")).resolve()
+MANIFEST = REFS_DIR / "refs_manifest.json"
+SR = 24000
+KOKORO_ENGLISH = ("af_", "am_", "bf_", "bm_")
+
+
+def die(msg, code=2):
+    print(f"FATAL: {msg}", file=sys.stderr, flush=True)
+    sys.exit(code)
+
+
+def sha256(p):
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def load_manifest():
+    if not MANIFEST.exists():
+        return {}
+    return json.loads(MANIFEST.read_text())
+
+
+def verify_ref(ref):
+    """Return the resolved ref path, or exit. Never returns a substitute."""
+    if not ref:
+        die("no reference given (there is no fallback voice)")
+    p = Path(ref).resolve()
+    if p.parent != REFS_DIR:
+        die(f"ref {p} is not inside {REFS_DIR}")
+    if not re.fullmatch(r"ref_(sure|narrator)_(af|am|bf|bm)_[a-z]+\.wav", p.name):
+        die(f"ref name {p.name} is not ref_<role>_<kokoro voice>.wav")
+    if not p.is_file():
+        die(f"ref {p} does not exist")
+    entry = load_manifest().get(p.name)
+    if not entry or entry.get("engine") != "kokoro":
+        die(f"ref {p.name} is not a Kokoro ref recorded in {MANIFEST}")
+    if sha256(p) != entry["sha256"]:
+        die(f"ref {p.name} changed since it was rendered (sha256 mismatch)")
+    return str(p)
+
+
+# ---------------------------------------------------------------- Kokoro reference
+def cmd_ref(a):
+    import numpy as np, soundfile as sf
+    from kokoro import KPipeline
+    if not a.voice.startswith(KOKORO_ENGLISH):
+        die(f"{a.voice} is not a Kokoro English voice")
+    REFS_DIR.mkdir(parents=True, exist_ok=True)
+    out = REFS_DIR / f"ref_{a.role}_{a.voice}.wav"
+    pipe = KPipeline(lang_code=a.voice[0], repo_id="hexgrad/Kokoro-82M", device="cpu")
+    parts = []
+    for _, _, audio in pipe(a.text, voice=a.voice, speed=a.speed):
+        parts += [audio.numpy() if hasattr(audio, "numpy") else np.asarray(audio), np.zeros(int(0.25 * SR), dtype=np.float32)]
+    y = np.concatenate(parts).astype(np.float32)
+    y = 0.89 * y / max(1e-6, float(np.abs(y).max()))
+    sf.write(out, y, SR, subtype="PCM_16")
+    man = load_manifest()
+    man[out.name] = dict(engine="kokoro", model="hexgrad/Kokoro-82M", voice=a.voice, lang=a.voice[0], speed=a.speed,
+                         role=a.role, text=a.text, seconds=round(len(y) / SR, 2), sha256=sha256(out),
+                         created=time.strftime("%Y-%m-%dT%H:%M:%S"))
+    MANIFEST.write_text(json.dumps(man, indent=1))
+    print(f"ref {out} {len(y) / SR:.1f} s")
+
+
+# ---------------------------------------------------------------- Chatterbox
+_MODELS = {}
+
+
+def model(kind):
+    if kind not in _MODELS:
+        import torch
+        dev = "cuda" if torch.cuda.is_available() else "cpu"
+        t = time.time()
+        if kind == "std":
+            from chatterbox.tts import ChatterboxTTS
+            _MODELS[kind] = ChatterboxTTS.from_pretrained(device=dev)
+        elif kind == "turbo":
+            from chatterbox.tts_turbo import ChatterboxTurboTTS
+            _MODELS[kind] = ChatterboxTurboTTS.from_pretrained(device=dev)
+        else:
+            die(f"unknown model {kind}")
+        print(f"loaded chatterbox {kind} on {dev} in {time.time() - t:.0f} s", flush=True)
+    return _MODELS[kind]
+
+
+_ABBR = re.compile(r"\b(Mr|Mrs|Ms|Dr|St)\.")
+
+
+def sentences(text):
+    """One short sentence per generation call. Ellipses and Mr./Dr. do not split."""
+    t = _ABBR.sub(lambda m: m.group(1) + "<DOT>", text.strip())
+    parts = re.split(r"(?<=[^.][.!?])\s+(?=[A-Z\[])", t)
+    return [p.replace("<DOT>", ".") for p in parts if p.strip()]
+
+
+def trim(y, top_db=40, pad=0.04):
+    import librosa, numpy as np
+    if len(y) == 0:
+        return y
+    _, (a, b) = librosa.effects.trim(y, top_db=top_db, frame_length=512, hop_length=128)
+    a, b = max(0, a - int(pad * SR)), min(len(y), b + int(pad * SR))
+    return y[a:b]
+
+
+def synth(text, ref, kind="std", exaggeration=0.5, cfg_weight=0.5, temperature=0.8, seed=0, gap=0.3):
+    import numpy as np, torch
+    ref = verify_ref(ref)
+    m = model(kind)
+    out = []
+    chunks = sentences(text) if kind == "std" else [text]  # Turbo: keep [chuckle]-style tags with their line
+    for i, s in enumerate(chunks):
+        sd = int(seed) + 1000 * i
+        random.seed(sd); np.random.seed(sd); torch.manual_seed(sd)
+        if torch.cuda.is_available():
+            torch.cuda.manual_seed_all(sd)
+        kw = dict(audio_prompt_path=ref, temperature=temperature)
+        if kind == "std":
+            kw.update(exaggeration=exaggeration, cfg_weight=cfg_weight)
+        wav = m.generate(s, **kw)
+        y = trim(wav.squeeze(0).detach().cpu().numpy().astype(np.float32))
+        if out:
+            out.append(np.zeros(int(gap * SR), dtype=np.float32))
+        out.append(y)
+    pad = np.zeros(int(0.12 * SR), dtype=np.float32)
+    return np.concatenate([pad] + out + [pad]), int(m.sr)
+
+
+def write(path, y, sr):
+    import soundfile as sf
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    sf.write(path, y, sr, subtype="PCM_16")
+
+
+def cmd_line(a):
+    y, sr = synth(a.text, a.ref, a.model, a.exaggeration, a.cfg, a.temperature, a.seed, a.gap)
+    write(a.out, y, sr)
+    print(f"{a.out} {len(y) / sr:.2f} s")
+
+
+def run_jobs(path):
+    """jobs.jsonl rows: {id, text, ref, model: std|turbo, exaggeration, cfg_weight, temperature, seed, gap, out}.
+    Every ref is verified up front, so a bad ref stops the job before any GPU work."""
+    jobs = [json.loads(l) for l in open(path) if l.strip()]
+    for r in sorted({j["ref"] for j in jobs}):
+        verify_ref(r)
+    print(f"{len(jobs)} jobs, all refs verified", flush=True)
+    log = open(Path(path).with_suffix(".done.jsonl"), "a")
+    t0, made, audio = time.time(), 0, 0.0
+    for j in jobs:
+        if Path(j["out"]).exists():
+            continue
+        t = time.time()
+        y, sr = synth(j["text"], j["ref"], j.get("model", "std"), j.get("exaggeration", 0.5), j.get("cfg_weight", 0.5),
+                      j.get("temperature", 0.8), j.get("seed", 0), j.get("gap", 0.3))
+        write(j["out"], y, sr)
+        made += 1; audio += len(y) / sr
+        log.write(json.dumps(dict(j, seconds=round(len(y) / sr, 2), gen_s=round(time.time() - t, 2))) + "\n"); log.flush()
+        if made % 20 == 0:
+            print(f"  {made} made, {audio:.0f} s audio in {time.time() - t0:.0f} s", flush=True)
+    print(f"done: {made} clips, {audio:.0f} s audio in {time.time() - t0:.0f} s", flush=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sp = ap.add_subparsers(dest="cmd", required=True)
+    r = sp.add_parser("ref"); r.add_argument("--role", choices=["sure", "narrator"], required=True)
+    r.add_argument("--voice", required=True); r.add_argument("--text", required=True); r.add_argument("--speed", type=float, default=1.0)
+    c = sp.add_parser("check-ref"); c.add_argument("ref")
+    l = sp.add_parser("line")
+    for k, d in [("--ref", None), ("--text", None), ("--out", None)]:
+        l.add_argument(k, required=True)
+    l.add_argument("--model", choices=["std", "turbo"], default="std")
+    l.add_argument("--exaggeration", type=float, default=0.5); l.add_argument("--cfg", type=float, default=0.5)
+    l.add_argument("--temperature", type=float, default=0.8); l.add_argument("--seed", type=int, default=0)
+    l.add_argument("--gap", type=float, default=0.3)
+    j = sp.add_parser("jobs"); j.add_argument("path")
+    a = ap.parse_args()
+    if a.cmd == "ref":
+        cmd_ref(a)
+    elif a.cmd == "check-ref":
+        print("ok", verify_ref(a.ref))
+    elif a.cmd == "line":
+        cmd_line(a)
+    else:
+        run_jobs(a.path)
+
+
+if __name__ == "__main__":
+    main()

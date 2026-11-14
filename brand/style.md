@@ -9,6 +9,9 @@ This channel must not look like the other two channels (both navy).
 | paper | #F7F3E9 | case files, caption pills, character rim |
 | stamp | #E4572E | stamps, emphasis, wrong-answer flash |
 | ink | #1B1B1E | text, outlines |
+| sure-skin | #E8A87C | Mr. Sure's skin (distinct from lamp yellow) |
+| sure-trousers | #7A5236 | Mr. Sure's trousers (4.4:1 against the lamp pool) |
+| proof-fur | #23262B | Proof's fur; needs lamp pool or rim |
 
 ## Contrast (measured, WCAG ratios)
 - ink on night = **1.41:1**: an ink outline vanishes on the bare wall. Characters must never stand on bare night: put them in front of a lamp-pool ellipse or paper-coloured window, or give them a 3-4 px paper (or lamp) rim outside the ink line.

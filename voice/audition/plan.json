@@ -1,0 +1,48 @@
+{
+ "_about": "Voice audition plan (Nov 2026). Chatterbox voice transfer from synthetic Kokoro reference clips ONLY. No real person, no creator voice, no built-in Chatterbox voice. make_jobs.py expands this into jobs.jsonl; voice/tts.py renders it.",
+ "out_root": "/data/gpfs/projects/punim0406/cartoon_voice/audition",
+ "refs_dir": "/data/gpfs/projects/punim0406/cartoon_voice/refs",
+ "ref_text": {
+  "sure": "Right, here's the thing. I have read about this, and I am almost certain. You take the facts, you add a little confidence, and the answer just walks right in. Simple. Next question, please. Honestly, I could do this all night.",
+  "narrator": "It started, as these things usually do, with a simple question. The answer turned out to be a little stranger than anyone expected. Here is what actually happened, and why almost everybody gets it wrong."
+ },
+ "ref_speed": 1.0,
+ "voices": {
+  "sure": ["am_puck", "am_michael", "am_fenrir", "am_liam", "bm_george", "bm_lewis"],
+  "narrator": ["bm_fable", "bm_george", "bf_emma", "af_heart"]
+ },
+ "seeds": [101, 202],
+ "lines": [
+  {"id": "ms01_easy",      "role": "sure",     "kind": "smug",    "text": "Easy."},
+  {"id": "ms02_obviously", "role": "sure",     "kind": "smug",    "text": "Obviously."},
+  {"id": "ms03_iknow",     "role": "sure",     "kind": "smug",    "text": "I know this one."},
+  {"id": "ms04_wrong",     "role": "sure",     "kind": "smug",    "text": "Easy. The Great Wall is visible from space. Everyone knows that.", "gap": 0.45},
+  {"id": "ms05_aside",     "role": "sure",     "kind": "smug",    "text": "Honestly, they should let me run this place."},
+  {"id": "ms06_huh",       "role": "sure",     "kind": "caught",  "text": "Huh."},
+  {"id": "ms07_new",       "role": "sure",     "kind": "caught",  "text": "Okay, that's... new."},
+  {"id": "ms08_setup",     "role": "sure",     "kind": "neutral", "text": "Right. Case fourteen. Let's see what we've got.", "gap": 0.25},
+  {"id": "nr01_setup",     "role": "narrator", "kind": "setup",   "text": "Case fourteen. Can you really see the Great Wall from space?", "gap": 0.3},
+  {"id": "nr02_reveal",    "role": "narrator", "kind": "dry",     "text": "From orbit, the wall is very hard to spot with the naked eye. It's long. It's just not very wide.", "gap": 0.4},
+  {"id": "nr03_tag",       "role": "narrator", "kind": "dry",     "text": "Mr. Sure remains, as ever, completely sure."}
+ ],
+ "presets": {
+  "sure": {
+   "x70c30": {"smug": [0.70, 0.30, 0.80], "caught": [0.40, 0.50, 0.70], "neutral": [0.50, 0.50, 0.80]},
+   "x85c30": {"smug": [0.85, 0.30, 0.80], "caught": [0.40, 0.50, 0.70], "neutral": [0.50, 0.50, 0.80]},
+   "x70c40": {"smug": [0.70, 0.40, 0.80], "caught": [0.40, 0.50, 0.70], "neutral": [0.50, 0.50, 0.80]}
+  },
+  "narrator": {
+   "dry35": {"setup": [0.50, 0.50, 0.80], "dry": [0.35, 0.50, 0.70]},
+   "dry45": {"setup": [0.55, 0.50, 0.80], "dry": [0.45, 0.50, 0.75]}
+  }
+ },
+ "_presets_key": "each kind maps to [exaggeration, cfg_weight, temperature] for the standard Chatterbox model. caught/neutral are identical across Mr. Sure presets, so they render once per seed and are shared.",
+ "turbo_extras": {
+  "seed": 303,
+  "temperature": 0.8,
+  "lines": [
+   {"id": "tx01_easy_chuckle",   "text": "Easy. [chuckle]"},
+   {"id": "tx02_obviously_laugh", "text": "Obviously. [laugh]"}
+  ]
+ }
+}

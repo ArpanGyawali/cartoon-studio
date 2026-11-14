@@ -1,0 +1,156 @@
+{
+ "case": 1,
+ "fps": 30,
+ "hookType": "question",
+ "lengthBand": "full",
+ "totalSeconds": 25.4,
+ "speakingSeconds": 15.0,
+ "wordBudget": 40,
+ "wordsUsed": 38,
+ "beats": [
+  {
+   "id": "question",
+   "start": 0.0,
+   "end": 3.0,
+   "caption": "Machine guns vs. emus. Who won?",
+   "visual": "push into one wall screen: an emu nose to nose with a Lewis gun mounted on a truck (named anchor: the emu); no logo",
+   "speaker": "mrSure",
+   "words": 8,
+   "facts": [
+    "S1"
+   ]
+  },
+  {
+   "id": "setup1",
+   "start": 3.0,
+   "end": 4.8,
+   "caption": "2 guns. 10,000 rounds.",
+   "visual": "the case file on the desk: folder tab 'W. AUSTRALIA 1932'; an ammo crate pops open beside two guns (pop spring)",
+   "speaker": "mrSure",
+   "words": 5,
+   "facts": [
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "id": "setup2",
+   "start": 4.8,
+   "end": 6.5,
+   "caption": "About 20,000 emus.",
+   "visual": "whip pan to the screen wall: a wheat field fills with emus, tile by tile",
+   "speaker": "mrSure",
+   "words": 4,
+   "facts": [
+    "S4"
+   ]
+  },
+  {
+   "id": "guessRing",
+   "start": 6.5,
+   "end": 8.0,
+   "caption": "Your guess?",
+   "visual": "1.5-second ring, text only, before Mr. Sure speaks"
+  },
+  {
+   "id": "wrongGuess",
+   "start": 8.0,
+   "end": 11.0,
+   "caption": "The army wins. Easy.",
+   "captionAlternatives": [
+    "The army wins. Obviously.",
+    "I know this one: army."
+   ],
+   "visual": "8.0-8.6 office: tie-adjust, eyes closed, smug (tie rustle). 8.6-10.4 IMAGINED VERSION in a wobbly thought-bubble frame on the wall screen, drawn shinier/heroic: the army truck charges through golden wheat in slow motion, flag flapping, saluting generic soldiers, emus fleeing in a tidy line, Mr. Sure riding on the truck in a tiny general's hat (his line plays over it). 10.4-11.0 the bubble pops (pop SFX), snap back to smug Mr. Sure; 11.0 WITHDRAWN stamp opens the reveal. The fantasy's 'emus fleeing in a line' is mirrored by the punchline's 'emus pop back in place'. Clearly marked as imagination (bubble frame, glossy style); not a factual claim.",
+   "speaker": "mrSure",
+   "words": 6,
+   "lineAlternatives": [
+    "Easy. Machine guns. The army wins.",
+    "Obviously. Machine guns. The army wins.",
+    "I know this one. The army wins."
+   ],
+   "facts": [],
+   "imagined": true
+  },
+  {
+   "id": "reveal1",
+   "start": 11.0,
+   "end": 14.0,
+   "caption": "Six days in: guns withdrawn.",
+   "visual": "on the screen: emus scatter in small groups out of the gun-sight; the truck turns round and leaves; WITHDRAWN stamp slams onto the file (stamp shake)",
+   "stamps": [
+    "WITHDRAWN"
+   ],
+   "speaker": "mrSure",
+   "words": 4,
+   "facts": [
+    "S5"
+   ]
+  },
+  {
+   "id": "doubleDown",
+   "start": 14.0,
+   "end": 16.6,
+   "caption": "They went back. Round two!",
+   "visual": "second tie-adjust; the truck reverses back into the screen (calendar tile: 13 NOV); Mr. Sure pumps a fist",
+   "speaker": "mrSure",
+   "words": 6,
+   "facts": [
+    "S6"
+   ]
+  },
+  {
+   "id": "reveal2",
+   "start": 16.6,
+   "end": 21.6,
+   "caption": "Army's own count: 10 bullets per emu",
+   "caption2": "December: withdrawn again.",
+   "visual": "calendar flips NOV -> DEC; tally board pops (ARMY'S OWN COUNT) with a small REPORTED stamp; then the second WITHDRAWN stamp lands beside the first. No pause before the punchline",
+   "stamps": [
+    "REPORTED",
+    "WITHDRAWN"
+   ],
+   "speaker": "mrSure",
+   "words": 4,
+   "facts": [
+    "S6",
+    "S7"
+   ]
+  },
+  {
+   "id": "punchline",
+   "type": "punchline",
+   "start": 21.6,
+   "end": 22.8,
+   "holdFrames": 36,
+   "caption": "",
+   "visual": "punch-in on the screen: the truck drives out of frame, dust clears, every emu pops back up out of the wheat in exactly its old spot, one still chewing; no new caption, no cut, no sound over it",
+   "words": 0,
+   "facts": [
+    "S10"
+   ]
+  },
+  {
+   "id": "caughtOut",
+   "type": "reaction",
+   "start": 22.8,
+   "end": 23.4,
+   "holdAfterFrames": 18,
+   "caption": "",
+   "visual": "Mr. Sure caught out: tie droops, brows drop, curl sags; 'Huh.' from the reaction bank",
+   "speaker": "mrSure",
+   "words": 1
+  },
+  {
+   "id": "proofReaction",
+   "start": 23.4,
+   "end": 25.4,
+   "caption": "",
+   "reaction": 5,
+   "reactionName": "Sits on the case file",
+   "visual": "Proof walks in and sits squarely on the case file, unmoved, like the emus; folder tab beside her shows 'CASE #001' and the tease 'Where's the dollar?' (provisional); chirp SFX; slow pull-back to the desk shot with the emu still peering out of a wall screen, which loops into frame 1",
+   "words": 0
+  }
+ ],
+ "nextCaseTease": "Why no brown?"
+}

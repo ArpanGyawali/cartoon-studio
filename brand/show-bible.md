@@ -9,6 +9,13 @@
 ## The lane
 Big Shorts fact channels are narrator-led with no characters; character-comedy history channels are long-form only. Ours is character comedy plus a true fact in under 40 s. The cast is the moat.
 
+## Office and story world
+- The office is home base: the question, Mr. Sure's guess, his caught-out reaction and Proof's reaction happen there.
+- Setup and reveal happen in the story world, the case's own place (a 1932 wheat field, a 1920s Paris street...). We push into a wall screen or the case folder and pull back out. The cast is fixed; the story world changes every reel.
+- Guests per story: animals, objects and generic people as simple SVG rigs, kept in remotion/src/rigs/guests/ and reused. Real public figures are flat caricatures with 2-3 signature features, never voiced. Private or unnamed real people (e.g. a junior officer) are not depicted.
+- Mr. Sure's imagined version: his wrong guess can play as a glossy, heroic fantasy in a wobbly thought bubble that pops before the reveal. Use it in some reels, not all (variety rule), and always mark it clearly as imagination.
+- Recurring guests are allowed as gags (the emu may become Mr. Sure's nemesis). There is no third main character.
+
 ## What the platforms reward
 All three measure: do people stay past the first ~3 s, do they finish or replay, do they send it to someone. Instagram's top signals are watch time, likes and sends; sends matter most for reaching non-followers. Replays count as views on Shorts. So: a strange first frame, a fast guess, a punchline worth sending, and an ending that loops.
 
