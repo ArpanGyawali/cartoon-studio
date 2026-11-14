@@ -9,7 +9,7 @@ One odd question. One wrong guess. One funny true answer.
 
 ## The cast (see brand/characters.md)
 - **The clerk**: over-confident night clerk, always guesses wrong. He is the viewer's own first guess, said out loud.
-- **The cat**: silent, always right, never impressed. Owns the last two seconds.
+- **The cat (Proof)**: always right, never impressed. Speaks only twice per reel (the handover after the guess and the closing fact-check verdict). Owns the last seconds.
 - **Guests**: flat cartoon caricatures of real public figures, objects and animals from the story.
 
 ## Content mix (per 20 reels)
@@ -46,7 +46,7 @@ Every reel carries a case number ("Case #014") and a three-word tease of the nex
 - Keep text inside the safe area: start with 250 px clear at the top, 450 px at the bottom and 120 px on the right, then check in each app's preview.
 - Caption pills, not paragraphs: max 7 words on screen at once.
 - Characters are small rigs built from 5-8 SVG parts. No close-up acting. Expression = eyes, brows, posture.
-- Voice: no ElevenLabs. Local TTS only: Chatterbox voice transfer from a synthetic Kokoro reference voice, using this repo's own `voice/tts.py` (setup and pinned versions in `voice/SETUP.md`; envs and models on punim0406, Slurm gpu-a100). Chatterbox is retired upstream (Aug 2026): keep versions pinned. No real person cloned, never the creator's own voice; the script must fail rather than fall back to any other voice. Proof is silent. Real people get captions, never voices. Any other TTS model needs a licence that allows commercial use (IndexTTS needs bilibili's permission; Higgs Audio is non-commercial). Log the voice config in `brand/sound-credits.md`; disclose AI voices as in brand/show-bible.md.
+- Voice: no ElevenLabs. Local TTS only: Chatterbox voice transfer from a synthetic Kokoro reference voice, using this repo's own `voice/tts.py` (setup and pinned versions in `voice/SETUP.md`; envs and models on punim0406, Slurm gpu-a100). Chatterbox is retired upstream (Aug 2026): keep versions pinned. No real person cloned, never the creator's own voice; the script must fail rather than fall back to any other voice. Three distinct voices: narrator (male British), Mr. Sure (brighter male US), Proof (female; only the handover and the closing fact-check line). Real people get captions, never voices. Any other TTS model needs a licence that allows commercial use (IndexTTS needs bilibili's permission; Higgs Audio is non-commercial). Log the voice config in `brand/sound-credits.md`; disclose AI voices as in brand/show-bible.md.
 - Sound: stamp thud, cat chirp, wrong-answer buzz are the signature three. Only licensed (CC0 or purchased) audio, logged in `brand/sound-credits.md`.
 
 ## Variety rule
