@@ -5,6 +5,8 @@ import { LongTemplate, ReelTemplate } from "./compositions/Templates";
 import { StoryWorldPreview } from "./compositions/StoryWorldPreview";
 import { StoryWorldGallery } from "./compositions/StoryWorldGallery";
 import { Case001 } from "./episodes/E001/Case001";
+import { Case001v2Storyboard, STORYBOARD_FRAMES } from "./episodes/E001v2/Storyboard";
+import { Case001v2, CASE001V2_FRAMES } from "./episodes/E001v2/reel/Case001v2";
 
 // Default format: 1080x1920 at 30 fps (reels). Long videos: 1920x1080 at 30 fps.
 export const RemotionRoot: React.FC = () => {
@@ -48,6 +50,27 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1080}
           height={1920}
+        />
+      </Folder>
+      <Folder name="Case001v2">
+        <Composition
+          id="Case001v2"
+          component={Case001v2}
+          durationInFrames={CASE001V2_FRAMES}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ showSafeZone: false }}
+        />
+        {/* storyboard: frame N = scene N+1, one key frame per scene (render as an image sequence) */}
+        <Composition
+          id="Case001v2Storyboard"
+          component={Case001v2Storyboard}
+          durationInFrames={STORYBOARD_FRAMES}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ showSafeZone: false }}
         />
       </Folder>
       <Folder name="Templates">

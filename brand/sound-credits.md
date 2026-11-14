@@ -17,6 +17,20 @@ Good sources: Freesound filtered to `license:"Creative Commons 0"`, Kenney audio
 | assets/sfx/pen_click.wav | Kenney "RPG Audio" pack, metalClick.ogg, https://kenney.nl/assets/rpg-audio ; edited by make_sfx.py. Fetched 2026-11-15 | CC0 1.0 | as above (License_rpg-audio.txt) |
 | assets/sfx/pop.wav | Kenney "Interface Sounds" pack, drop_001.ogg, https://kenney.nl/assets/interface-sounds ; edited by make_sfx.py. Fetched 2026-11-15 | CC0 1.0 | Pack page states CC0; assets/sfx/_src/kenney/License_interface-sounds.txt; https://creativecommons.org/publicdomain/zero/1.0/ |
 | assets/sfx/tick_soft.wav | Kenney "Interface Sounds" pack, tick_004.ogg, https://kenney.nl/assets/interface-sounds ; edited by make_sfx.py. Fetched 2026-11-15 | CC0 1.0 | as above (License_interface-sounds.txt) |
+| remotion/public/sfx/v2_balloon_pop.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `balloon_pop()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_squeak.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `squeak()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_kazoo.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `kazoo()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_fanfare.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `fanfare()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_rifle_bang.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `rifle_bang()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_rata_clunk.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `rata_clunk()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_cup_rattle.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `cup_rattle()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_wind.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `wind()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_boing.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `boing()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_engine.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `engine()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_slap.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `slap()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_chalk.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `chalk()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_clang.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `clang()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_flutter.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `flutter()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
 
 Kit notes: every file above is 48 kHz mono 24-bit WAV, peak -3.0 dBFS, high-passed (110-300 Hz) for phone speakers. Rebuild with `python3 assets/sfx/make_sfx.py` (deterministic); spectrograms and measurements land in assets/sfx/_qc/. The cat_chirp source is Freesound's 128 kbps preview, not the lossless original (the original needs a Freesound login, which we do not use); it is the same CC0 recording.
 

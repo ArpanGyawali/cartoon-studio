@@ -1,0 +1,24 @@
+{
+  "case": 1,
+  "title": "Case #001 v2: The Great Emu War (storyboard)",
+  "script": "episodes/001-emu-war/script-v2.md",
+  "scenes": [
+    { "n": 1, "time": "0-2.5", "place": "story", "beat": "Hook: emu nose to nose with a Lewis gun", "voice": "(no voice; a single wind whistle)", "caption": { "kind": "question", "text": "Machine guns vs. emus. Who won?" } },
+    { "n": 2, "time": "2.5-6.5", "place": "office", "beat": "Mr. Sure's guess; Proof side-eyes", "voice": "MR. SURE: \"Easy. The army.\" / NARRATOR: \"He's sure. Let's check the file.\"", "caption": { "kind": "guess", "text": "The army. Easy." } },
+    { "n": 3, "time": "5-10", "place": "story", "beat": "Ex-soldier farmer; GROW MORE WHEAT poster flies in", "voice": "NARRATOR: \"Western Australia, 1932. Ex-soldiers had been given land to farm. The government told them: grow more wheat.\"", "caption": { "kind": "fact", "text": "Ex-soldiers. Wheat farms.", "active": "Ex-soldiers." } },
+    { "n": 4, "time": "10-13", "place": "story", "beat": "Sacks stacked; empty letterbox, a moth flies out", "voice": "NARRATOR: \"They did. The promised help never came.\"", "caption": { "kind": "fact", "text": "The help never came.", "active": "never" } },
+    { "n": 5, "time": "13-18", "place": "story", "beat": "Emu horde on the horizon; the tea cup ripples", "voice": "NARRATOR: \"Then, in a dry spell, about twenty thousand emus arrived.\"", "caption": { "kind": "fact", "text": "About 20,000 emus", "active": "20,000" } },
+    { "n": 6, "time": "18-24", "place": "story", "beat": "Emus roll on the wheat; fence topples; rabbit conga", "voice": "NARRATOR: \"They flattened the crops, and knocked down the rabbit fences. So the rabbits came too.\"", "caption": { "kind": "fact", "text": "Crops flattened. Fences down.", "active": "Fences" } },
+    { "n": 7, "time": "24-29", "place": "story", "beat": "Rifle: the flock bursts like a firework / the Minister approves a crayon drawing", "voice": "NARRATOR: \"Rifles were useless: the birds just scattered. So the farmers asked the Minister of Defence for machine guns.\"", "caption": { "kind": "fact", "text": "They asked for machine guns.", "active": "machine" } },
+    { "n": 8, "time": "29-34", "place": "story", "beat": "Grand curtain reveal: 3 soldiers, 2 guns, 1 truck; the invoice", "voice": "NARRATOR: \"He sent two machine guns, ten thousand bullets... and three soldiers. The farmers paid for the bullets.\"", "caption": { "kind": "fact", "text": "3 soldiers. 2 guns. 10,000 rounds.", "active": "3" } },
+    { "n": 9, "time": "34-36", "place": "office", "beat": "Interruption #1: Mr. Sure sips; Proof turns her head", "voice": "MR. SURE: \"Three's plenty.\"", "caption": { "kind": "guess", "text": "Three's plenty." } },
+    { "n": 10, "time": "36-41", "place": "story", "beat": "Day one: emus split up; soldiers end up aiming at each other", "voice": "NARRATOR: \"Day one. The emus split into small groups and ran.\"", "caption": { "kind": "fact", "text": "Day one: they split up.", "active": "split" } },
+    { "n": 11, "time": "41-47", "place": "story", "beat": "Dam ambush: bush with twigs on hats; the gun jams", "voice": "NARRATOR: \"Two days later, about a thousand came to drink. The perfect ambush. Then the gun jammed.\"", "caption": { "kind": "fact", "text": "The gun jammed.", "active": "jammed." } },
+    { "n": 12, "time": "47-51", "place": "story", "beat": "Truck chase: the gunner bounces, an emu overtakes", "voice": "NARRATOR: \"So they put a gun on a truck. Reportedly, the emus were faster.\"", "caption": { "kind": "fact", "text": "The emus were faster.", "active": "faster." } },
+    { "n": 13, "time": "51-55", "place": "story", "beat": "Withdrawn (NOV 8) / back (NOV 13) / withdrawn again (DEC 10)", "voice": "NARRATOR: \"Withdrawn after six days. Sent back. Withdrawn again in December.\"", "caption": { "kind": "fact", "text": "Withdrawn. Back. Withdrawn.", "active": "Back." } },
+    { "n": 14, "time": "55-57", "place": "office", "beat": "Interruption #2: Mr. Sure counts on his fingers; curl wilts", "voice": "MR. SURE: \"Ten bullets... per emu?\"", "caption": { "kind": "fact", "text": "10 bullets per emu?", "active": "10" } },
+    { "n": 15, "time": "57-61", "place": "story", "beat": "Parliament: tiny official says \"No.\"; emus stroll past the window", "voice": "NARRATOR: \"Asked in Parliament if it was an expensive failure, the government said...\" (beat) \"No.\"", "caption": { "kind": "fact", "text": "Expensive failure? \"No.\"", "active": "\"No.\"" } },
+    { "n": 16, "time": "61-63", "place": "story", "beat": "PUNCHLINE (silent hold): truck gone, every emu pops back", "voice": "(silence: protected 36-frame hold)", "caption": { "kind": "none", "text": "" } },
+    { "n": 17, "time": "63-67", "place": "office", "beat": "Guess cloud pops; Proof chalks SURE 0 - PROOF 1; CASE #001 folder", "voice": "MR. SURE: \"Huh.\"", "caption": { "kind": "none", "text": "" } }
+  ]
+}

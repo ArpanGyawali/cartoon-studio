@@ -7,14 +7,14 @@ import React from "react";
 import { interpolatePath } from "@remotion/paths";
 import { noise2D } from "@remotion/noise";
 import { useCurrentFrame, useVideoConfig } from "remotion";
-import { palette } from "../theme";
+import { fonts, palette } from "../theme";
 import { add, ellipsePath, ik2, pt, sub, type Pt } from "../lib/geometry";
 import { blink, follow, keyedBlend, lerp, type Key } from "../lib/springs";
 import type { MouthShape } from "../lib/lipsync";
 import { InkStroke, inked, RigFrame, type RigPlacement } from "./RigFrame";
 import { GeneralHat } from "../props/GeneralHat";
 
-export type SurePoseName = "resting" | "catchphrase" | "caughtOut" | "point" | "shrug" | "tieAdjust" | "count";
+export type SurePoseName = "resting" | "catchphrase" | "caughtOut" | "point" | "shrug" | "tieAdjust" | "count" | "sip";
 export type BrowShape = "neutral" | "raised" | "smug" | "worried" | "sure";
 export type EyeShape = "open" | "half" | "wide" | "closed";
 
@@ -91,6 +91,12 @@ const DEFS: Record<SurePoseName, PoseDef> = {
     frontHand: pt(122, -6), backHand: pt(10, 170), frontBend: 1, backBend: -1,
     frontFinger: 1, backFinger: 0, curlDroop: 20, tieFlip: 0, lid: 0.3, eyeScale: 1.05, brows: "worried", mouth: "A",
   },
+  // unbothered sip from the mug (Case #001 v2 "Three's plenty."): mug at the mouth, eyes shut, chin up
+  sip: {
+    lean: -5, squash: 1.01, headTilt: -8, sink: 0,
+    frontHand: pt(112, -62), backHand: pt(10, 170), frontBend: 1, backBend: -1,
+    frontFinger: 0, backFinger: 0, curlDroop: -4, tieFlip: 0, lid: 0.95, eyeScale: 1, brows: "smug", mouth: "A",
+  },
   // both hands at the knot, ELBOWS WIDE, chin up, eyes shut: the anticipation before a wrong guess
   tieAdjust: {
     lean: -8, squash: 1.01, headTilt: -14, sink: 0,
@@ -124,6 +130,7 @@ export const SURE_POSES: Record<SurePoseName, SurePose> = {
   shrug: resolve(DEFS.shrug),
   tieAdjust: resolve(DEFS.tieAdjust),
   count: resolve(DEFS.count),
+  sip: resolve(DEFS.sip),
 };
 
 const lerpPt = (a: Pt, b: Pt, t: number) => pt(lerp(a.x, b.x, t), lerp(a.y, b.y, t));
@@ -320,6 +327,8 @@ export type MrSureProps = RigPlacement & {
   glint?: number;
   /** Amplitude of a tapping bob on the back hand (counting on fingers). */
   handTap?: number;
+  /** Something in the front hand. "mug" = his #1 mug (pairs with the "sip" pose). */
+  holding?: "mug";
 };
 
 const BOUNDS: [number, number, number, number] = [-320, -820, 640, 850];
@@ -347,6 +356,7 @@ export const MrSure: React.FC<MrSureProps> = ({
   sweatAt,
   glint = 0,
   handTap = 0,
+  holding,
   ...placement
 }) => {
   const frame = useCurrentFrame();
@@ -493,6 +503,18 @@ export const MrSure: React.FC<MrSureProps> = ({
           </g>
 
           <Arm shoulder={FRONT_SHOULDER} elbow={p.frontElbow} hand={pt(p.frontHand.x, p.frontHand.y - Math.abs(Math.sin(frame * 0.45)) * handTap)} finger={p.frontFinger} />
+          {holding === "mug" ? (
+            <g transform={`translate(${FRONT_SHOULDER.x + p.frontHand.x} ${FRONT_SHOULDER.y + p.frontHand.y}) rotate(-14)`}>
+              <path d="M -4 -40 C -40 -40 -40 4 -4 4" fill="none" stroke={palette.ink} strokeWidth={20} />
+              <path d="M -4 -40 C -40 -40 -40 4 -4 4" fill="none" stroke={palette.paper} strokeWidth={10} />
+              <path d="M -6 -66 L 74 -66 L 70 22 Q 34 30 -2 22 Z" {...inked(palette.paper)} />
+              <ellipse cx={34} cy={-66} rx={40} ry={10} {...inked(palette.desk)} />
+              <text x={34} y={-6} textAnchor="middle" fontFamily={fonts.display} fontWeight={800} fontSize={30} fill={palette.stamp}>
+                #1
+              </text>
+              <circle cx={0} cy={-12} r={22} {...inked(palette.skin)} />
+            </g>
+          ) : null}
         </g>
       </g>
     </RigFrame>

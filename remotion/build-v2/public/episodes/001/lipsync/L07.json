@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/episodes/001-emu-war/voice/final/L07.wav",
+    "duration": 2.02
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.04, "value": "X" },
+    { "start": 0.04, "end": 0.09, "value": "B" },
+    { "start": 0.09, "end": 0.28, "value": "C" },
+    { "start": 0.28, "end": 0.36, "value": "A" },
+    { "start": 0.36, "end": 0.52, "value": "F" },
+    { "start": 0.52, "end": 0.66, "value": "C" },
+    { "start": 0.66, "end": 1.01, "value": "B" },
+    { "start": 1.01, "end": 1.09, "value": "A" },
+    { "start": 1.09, "end": 1.35, "value": "E" },
+    { "start": 1.35, "end": 1.49, "value": "B" },
+    { "start": 1.49, "end": 1.57, "value": "A" },
+    { "start": 1.57, "end": 1.86, "value": "F" },
+    { "start": 1.86, "end": 2.02, "value": "X" }
+  ]
+}

@@ -7,7 +7,7 @@ import { colors, fonts } from "../theme";
 import { impactSquash, squash } from "../lib/springs";
 import { stampShake } from "../camera/Camera";
 
-export type StampVariant = "case" | "happened" | "reported" | "alleged" | "withdrawn";
+export type StampVariant = "case" | "happened" | "reported" | "alleged" | "withdrawn" | "approved";
 
 /** Frames between the stamp appearing and the thud. Put the camera shake / thud SFX on `at`. */
 export const STAMP_LEAD = 4;
@@ -17,6 +17,7 @@ const LABEL: Record<Exclude<StampVariant, "case">, string[]> = {
   reported: ["REPORTED"],
   alleged: ["ALLEGED"],
   withdrawn: ["WITHDRAWN"],
+  approved: ["APPROVED"],
 };
 
 export const caseLabel = (n: number) => `CASE #${String(n).padStart(3, "0")}`;

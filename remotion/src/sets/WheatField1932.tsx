@@ -137,9 +137,13 @@ export type WheatField1932Props = {
   overlay?: React.ReactNode;
   /** Height of the foreground stalks along the bottom (0 = none). */
   frontWheat?: number;
+  /** x of the lone gum tree on the horizon (default 230), or false to leave it out. */
+  tree?: number | false;
+  /** false = the far plane (sky, hills) ignores `pan` (for endless wrapped tracking shots). */
+  panFar?: boolean;
 };
 
-export const WheatField1932: React.FC<WheatField1932Props> = ({ variant = "normal", pan = 0, rows = [], overlay, frontWheat = 420 }) => {
+export const WheatField1932: React.FC<WheatField1932Props> = ({ variant = "normal", pan = 0, rows = [], overlay, frontWheat = 420, tree = 230, panFar = true }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
   const pal = PALETTES[variant];
@@ -148,7 +152,7 @@ export const WheatField1932: React.FC<WheatField1932Props> = ({ variant = "norma
   return (
     <AbsoluteFill style={{ backgroundColor: pal.sky, overflow: "hidden" }}>
       {/* ---- far plane: sky, sun, red-earth hills, a lone gum tree (0.2x) ---- */}
-      <PlaneDiv depth={0.2} pan={pan}>
+      <PlaneDiv depth={0.2} pan={panFar ? pan : 0}>
         <Svg>
           <rect x={-400} y={0} width={width + 800} height={H} fill={pal.sky} />
           <rect x={-400} y={H - 260} width={width + 800} height={260} fill={pal.skyLow} />
@@ -169,11 +173,11 @@ export const WheatField1932: React.FC<WheatField1932Props> = ({ variant = "norma
           <path d={`M -400 ${H} C -200 ${H - 70} 60 ${H - 40} 260 ${H - 80} C 460 ${H - 120} 700 ${H - 50} 900 ${H - 90} C 1100 ${H - 120} 1300 ${H - 60} 1480 ${H - 40} L 1480 ${H + 20} L -400 ${H + 20} Z`} fill={pal.hillFar} />
           <path d={`M -400 ${H + 10} C -100 ${H - 30} 200 ${H - 10} 420 ${H - 40} C 640 ${H - 66} 860 ${H - 20} 1480 ${H - 30} L 1480 ${H + 40} L -400 ${H + 40} Z`} fill={pal.hill} />
           {/* lone gum tree */}
-          <g transform={`translate(230 ${H - 40})`}>
+          {tree === false ? null : <g transform={`translate(${tree} ${H - 40})`}>
             <path d="M 0 0 L 4 -70 L -16 -110 M 4 -70 L 26 -104" stroke={pal.tree} strokeWidth={9} strokeLinecap="round" fill="none" />
             <ellipse cx={-18} cy={-122} rx={34} ry={20} fill={pal.tree} />
             <ellipse cx={24} cy={-116} rx={30} ry={18} fill={pal.tree} />
-          </g>
+          </g>}
         </Svg>
       </PlaneDiv>
       {/* ---- mid plane: the field with rows and a fence line (0.5x) ---- */}
@@ -207,7 +211,7 @@ export const WheatField1932: React.FC<WheatField1932Props> = ({ variant = "norma
           <PlaneDiv key={i} depth={depth} pan={pan}>
             <AbsoluteFill>{row.content}</AbsoluteFill>
             <Svg>
-              <WheatStrip y={row.y} h={row.wheat} x0={-300} x1={width + 300} spacing={Math.max(10, row.wheat / 5)} pal={pal} seed={`row${i}`} weight={Math.max(3, row.wheat / 40)} />
+              {row.wheat > 0 ? <WheatStrip y={row.y} h={row.wheat} x0={-300} x1={width + 300} spacing={Math.max(10, row.wheat / 5)} pal={pal} seed={`row${i}`} weight={Math.max(3, row.wheat / 40)} /> : null}
             </Svg>
             {row.over ? <AbsoluteFill>{row.over}</AbsoluteFill> : null}
           </PlaneDiv>
