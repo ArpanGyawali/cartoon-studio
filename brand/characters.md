@@ -13,17 +13,24 @@ Names: the clerk is **Mr. Sure**, the cat is **Proof**. (CLAUDE.md and older not
 
 ### Silhouette spec (he must read as a solid black shape, in greyscale, and at 98 px)
 - Hair: one bold question-mark-shaped curl, clearly visible above the head.
-- Head: slightly bigger relative to the body, about 1 : 2.3 head-to-body.
+- Head: bigger relative to the body, about 1 : 2 head-to-body (carries eye and brow acting at 98 px).
 - Glasses: tiny, perched low on the face, thick frame so they still read when small.
 - Tie: short but wide and triangular, so it sticks out from the body outline.
 - Eyebrows: thick blocks that sit above the head outline when raised.
 - Pen behind the ear: angled out so it breaks the outline.
 - Key poses that must differ in silhouette: resting, catchphrase, caught out (see rig-builder silhouette test).
+- Eyes at least 8% of head height, pupils that clearly travel toward what he looks at. Shape language round and soft.
+
+### Voice
+- Chatterbox (standard model) voice transfer from a synthetic Kokoro reference; final voice chosen by ear from voice/audition/ (see voice/SETUP.md). Smug and warm, slows down when he is sure (~140 wpm on the wrong guess, 160-170 wpm on setup lines), deflates on the caught-out beat.
+- Reaction bank, made once and reused: "huh", gulp, throat clear, tie-adjust. Logged in brand/sound-credits.md.
 
 ## Proof (the cat)
 - Silent. Always knows the answer. Unimpressed.
 - Owns the final two seconds of every reel, with one reaction from the bank below.
-- Look: pointed ears, long curling tail, one white paw. Ears and tail must read in silhouette (tail curl visible beside the body, ears clear of the head outline).
+- Look: pointed ears, long curling tail, one white paw. Ears and tail must read in silhouette (tail curl visible beside the body, ears clear of the head outline). Shape language: triangles.
+- One notched ear (left), so she stays recognisable back-turned or asleep.
+- Voice: none. A chirp SFX only.
 
 ### Proof's reaction bank (replaces the fixed ending)
 1. Slow unimpressed blink
@@ -45,6 +52,8 @@ Rules:
 ## The office
 - One desk lamp, an in-tray of case files, a wall of small screens, a rubber stamp, a mug.
 - Same room every time. Small changes per episode (a prop from the last case stays on the shelf) reward returning viewers.
+- Running-gag ledger (logged in each brief.md): a wall tally "SURE 0 - PROOF N" that ticks up every case, the shelf of props from past cases, and Mr. Sure's small grudges. Gags can be copied; a character people know cannot.
+- Characters always stand in front of the lamp pool or a lighter shape, never bare night wall (see style.md contrast).
 
 ## Guests
 - Real public figures: flat caricatures with 2-3 signature features (hair, glasses, jacket). Keep a library in remotion/src/rigs/guests/.

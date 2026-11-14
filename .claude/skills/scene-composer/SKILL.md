@@ -7,8 +7,11 @@ description: Build the Remotion composition for an approved episode from its bea
 1. Read brief.md and beats.json. Reuse existing sets, props and rigs first; list anything new that must be built and keep it minimal.
 2. One component per beat, timed from beats.json so a pause is a one-number change.
 3. Frame one shows the strangest image with the question card. The reveal is carried by the picture: motion, a stamp, a reaction. Captions support it.
-4. Breathing room (brand/motion.md): honour `holdFrames` on every `"type": "punchline"` beat (no new caption, no cut, no sound over it) and `holdAfterFrames` after the caught-out beat. Never shorten these to fit the length.
-5. Play the Proof reaction named in brief.md.
-6. Put the case number on the file-folder prop and the next-case tease on the end card.
-7. Keep text and faces inside the safe area; toggle the overlay to check.
-8. For realistic AI inserts (rare): note them in the brief so the upload can be labelled.
+4. Motion from brand/motion.md: frame table, spring presets, anticipation before every pose change. Use the `<Camera>` wrapper for punch-in on the reveal, whip pans (motion blur on those frames only), three-plane parallax and stamp shake. In setup beats change the picture every 1.5-3 s, at most ~0.8 changes per second on average.
+5. Characters stand in front of the lamp pool or a lighter shape, never bare night wall (style.md contrast).
+6. Captions with `createTikTokStyleCaptions` (2-4-word pages, active word highlighted, 4-6 frame pop), max 7 words on screen.
+7. Breathing room (brand/motion.md): honour `holdFrames` on every `"type": "punchline"` beat (no new caption, no cut, no sound over it) and `holdAfterFrames` after the caught-out beat. Never shorten these to fit the length.
+8. Play the Proof reaction named in brief.md. Put the case number and next-case tease on the folder during it (vary the card position), and end on a frame that loops into the opening desk shot. No separate end card.
+9. Lip-sync Mr. Sure (and talking objects) from the voice track with Rhubarb mouth shapes A-F. Real people get captions only.
+10. Keep text and faces inside the safe area; toggle the overlay to check.
+11. For realistic AI inserts (rare): note them in the brief so the upload can be labelled.

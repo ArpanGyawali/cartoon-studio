@@ -1,10 +1,17 @@
 # Case #NNN: <title>
 - Pillar / format:
-- Question (first-second hook, max 12 words):
+- Hook type (question / statement / visual-oddity) and named anchor in frame 1:
+- Question (spoken max 12 words; on-screen max 7):
+- Opening device (must differ from the last 3 briefs):
+- Payoff kind (must differ from the last 3 briefs):
 - Reveal sentence (word for word, copied from sources.md, with source IDs, status must be "confirmed"):
-- Mr. Sure's wrong guess:
+- Mr. Sure's wrong guess (lands by 8 s):
+- Double-down beat (y/n, and what):
 - Visual punchline (must work on mute, marked "type": "punchline" in beats.json):
 - Proof reaction (1-10 from brand/characters.md, or "knock-off"; not used in the last 3 reels; knock-off at most once every 5):
-- Next-case tease (3 words):
-- Target length:
+- Send test (who would someone send this to, and why):
+- Loop frame (how the last frame leads back into the first):
+- Next-case tease (3 words, on the folder during Proof's reaction):
+- Running-gag ledger (tally count, shelf prop added, any grudge):
+- Target length and word budget (speaking seconds x 2.7):
 - Real people shown (and their signature features):

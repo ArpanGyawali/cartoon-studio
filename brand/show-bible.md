@@ -1,14 +1,32 @@
 # Show bible (one page; details live in the linked files)
 
 - Promise: One odd question. One wrong guess. One funny true answer. (CLAUDE.md)
-- Cast, silhouette spec and Proof's reaction bank: characters.md.
-- Look and safe zones: style.md. Pacing and breathing room: motion.md.
+- Positioning: hand-animated, every fact sourced. Never claim "no AI" (the voice is synthetic).
+- Cast, silhouette spec, voice and Proof's reaction bank: characters.md.
+- Look, contrast and safe zones: style.md. Frames, springs, camera, cadence, breathing room: motion.md.
+- Research behind these rules, with sources: docs/research-2026-11.md.
+
+## The lane
+Big Shorts fact channels are narrator-led with no characters; character-comedy history channels are long-form only. Ours is character comedy plus a true fact in under 40 s. The cast is the moat.
+
+## What the platforms reward
+All three measure: do people stay past the first ~3 s, do they finish or replay, do they send it to someone. Instagram's top signals are watch time, likes and sends; sends matter most for reaching non-followers. Replays count as views on Shorts. So: a strange first frame, a fast guess, a punchline worth sending, and an ending that loops.
+
+## Retention rules
+- Strangest image + clear gap in frame 1. A named anchor (known person, brand, animal) in frame 1 when the story has one.
+- Spoken question up to 12 words; on-screen text 7 words or fewer.
+- Mr. Sure's wrong guess lands by 8 s. "Your guess?" ring (1.5 s) comes BEFORE his guess, not after.
+- No separate end card. Case number and three-word tease sit on the folder during Proof's reaction; the last frame loops into the opening desk shot.
+- Riddles are single reels (about 20 s) that Mr. Sure botches, never compilations.
+
+## Anti-template (platforms demote "same structure, swapped nouns")
+Each brief records its opening device, payoff kind and Proof reaction. beat-sheet refuses a repeat of any of them within the last 3 reels. The case-number card varies in position.
 
 ## Proof's variety
-Her reaction is one of 10 (characters.md). No repeat within the last 3 reels; knock-off at most once every 5 reels. Recorded in the "Proof reaction" field of each brief.md.
+Her reaction is one of 10 (characters.md). No repeat within the last 3 reels; knock-off at most once every 5 reels.
 
 ## Jokes get room
-Fast setup, slow punchline. Hold 30-45 frames after the reveal, 15-20 after Mr. Sure's caught-out reaction, no caption or sound over the punchline. Marked `"type": "punchline"` in beats.json.
+Fast setup, no pause before the punchline, slow after it: hold 30-45 frames after the reveal, 15-20 after Mr. Sure's caught-out reaction, no caption or sound over the punchline. Marked `"type": "punchline"` in beats.json.
 
 ## Story accuracy
 - fact-check runs before beat-sheet. beat-sheet refuses to start without a READY verdict.
@@ -16,3 +34,10 @@ Fast setup, slow punchline. Hold 30-45 frames after the reveal, 15-20 after Mr. 
 - Numbers: the sources' figure, rounded honestly ("about 20,000"), with the year when it matters. No invented quotes, ever.
 - Every posting caption has a "Sources" line, plus a pinned comment listing the sources (template in episodes/_template/sources.md).
 - render-qa compares every on-screen fact with sources.md and blocks export on any mismatch.
+- Corrections: if an error is found after posting, pin a correction comment and fix the caption within 24 hours; log it in analytics/log.csv notes.
+
+## Participation
+Allowed: a genuine "your guess?", inviting viewers to send odd questions for future cases. Banned: "comment 1 or 2", "tag a friend", any vote/share bait (Meta demotes engagement bait).
+
+## Disclosure
+Synthetic voice in a non-realistic cartoon: turn on the AI-voice / AI-generated toggle on TikTok and Instagram and add "Voices are AI-generated." to descriptions. YouTube "altered or synthetic content" only for realistic scenes of real people or events.

@@ -15,13 +15,20 @@ One odd question. One wrong guess. One funny true answer.
 ## Content mix (per 20 reels)
 7 history · 6 odd true stories · 4 real news · 3 riddles and tales. Never the same format twice in a row.
 
-## Reel structure (default 30-50 s; quick reels 15-25 s)
+## Length: the story sets it
+Make each reel as long as the joke needs and not a second longer. Start from what has to be shown (setup, guess, reveal, hold) and count it with the word budget (speaking seconds x 2.7), then fit it in a band:
+- quick reel 15-25 s: a single twist, riddles (about 20 s);
+- full reel 25-35 s: the default;
+- up to 45 s only when the story has a real escalation (e.g. Mr. Sure doubles down and is wrong twice).
+Never pad to reach a band and never cut a protected punchline hold to fit one. Successful comparable Shorts run 14-35 s (docs/research-2026-11.md). Across the first 20 reels aim for roughly half quick reels, then let weekly-report's length-bucket comparison decide.
+
+## Reel structure
 1. 0-1 s: the question on screen over the strangest image. No logo, no intro.
 2. Setup: two or three beats.
 3. The clerk's wrong guess (the obvious answer).
 4. Reveal: the true answer, delivered VISUALLY. The joke must land on mute.
 5. Cat tag. Cut within two seconds. No outro, no "follow for more" speech.
-Every reel carries a case number ("Case #014") and ends with a three-word tease of the next case.
+Every reel carries a case number ("Case #014") and a three-word tease of the next case, both on the folder during Proof's reaction (no separate end card; the last frame loops into the first). Mr. Sure's guess lands by 8 s. Details: brand/show-bible.md and brand/motion.md.
 
 ## Facts (non-negotiable)
 - Every factual claim needs two independent reputable sources, or one primary document, listed in the episode's `sources.md` with URL and date.
@@ -39,7 +46,7 @@ Every reel carries a case number ("Case #014") and ends with a three-word tease 
 - Keep text inside the safe area: start with 250 px clear at the top, 450 px at the bottom and 120 px on the right, then check in each app's preview.
 - Caption pills, not paragraphs: max 7 words on screen at once.
 - Characters are small rigs built from 5-8 SVG parts. No close-up acting. Expression = eyes, brows, posture.
-- Voice: no ElevenLabs. Local TTS only: Chatterbox voice transfer from a synthetic Kokoro reference voice (same pipeline as decision_altitude: `wap-std/wap-studio/tools/tts.py`, `envs/chatterbox`, Slurm gpu-a100). No real person cloned, never the creator's own voice. The cat is silent. Real people get captions, never voices. Log the voice config in `brand/sound-credits.md`.
+- Voice: no ElevenLabs. Local TTS only: Chatterbox voice transfer from a synthetic Kokoro reference voice, using this repo's own `voice/tts.py` (setup and pinned versions in `voice/SETUP.md`; envs and models on punim0406, Slurm gpu-a100). Chatterbox is retired upstream (Aug 2026): keep versions pinned. No real person cloned, never the creator's own voice; the script must fail rather than fall back to any other voice. Proof is silent. Real people get captions, never voices. Any other TTS model needs a licence that allows commercial use (IndexTTS needs bilibili's permission; Higgs Audio is non-commercial). Log the voice config in `brand/sound-credits.md`; disclose AI voices as in brand/show-bible.md.
 - Sound: stamp thud, cat chirp, wrong-answer buzz are the signature three. Only licensed (CC0 or purchased) audio, logged in `brand/sound-credits.md`.
 
 ## Variety rule

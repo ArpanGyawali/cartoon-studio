@@ -1,10 +1,18 @@
 ---
 name: sound-pass
-description: Add sound effects and music to a composed episode from the licensed kit, with comedic timing. Use after scene-composer.
+description: Generate the voice lines and add sound effects and music to a composed episode from the licensed kit, with comedic timing and phone-speaker mix targets. Use after scene-composer.
 ---
 
 # Sound pass
-1. Use only files listed in brand/sound-credits.md. If a new sound is needed, propose a CC0 source and add it to the credits first.
-2. Place the signature three every time: stamp thud on stamps, wrong-answer buzz after the clerk's guess, cat chirp on the tag.
-3. Leave a half-second of near-silence before the reveal.
-4. Music bed low and optional; never fight the timing. Normalise to about -14 LUFS.
+1. Voice (see voice/SETUP.md and the chosen config in brand/sound-credits.md). One short sentence per generation call; spell out numbers ("Case fourteen"). Chatterbox standard model for acted lines; Turbo only for tagged reaction clips ("[chuckle]"), since Turbo ignores exaggeration and cfg_weight. Starting grid:
+   | Line type | exaggeration | cfg_weight | temperature | takes |
+   | --- | --- | --- | --- | --- |
+   | neutral setup | 0.5 | 0.5 | 0.8 | 3 |
+   | smug guess / catchphrase | 0.7-0.85 | 0.3-0.4 | 0.8 | 6 |
+   | caught out | 0.4 | 0.5 | 0.7 | 4 |
+   | dry narrator | 0.35 | 0.5 | 0.7 | 3 |
+   If speech rushes, lower cfg_weight before lowering exaggeration. Reject takes with ASR word error above ~5%, duration more than 25% off target, clipping or noisy tails. The creator picks from the top 2 by ear; log seed and settings.
+2. Use only files listed in brand/sound-credits.md. If a new sound is needed, propose a CC0 source and add it to the credits first.
+3. Place the signature three every time, identical in every reel: stamp thud on stamps, wrong-answer buzz 0.3-0.6 s after Mr. Sure's guess, cat chirp on Proof's reaction. One cartoon foley hit per visible action (tie adjust, paper, pen).
+4. Timing: the music bed stops dead before the reveal; leave about half a second of near-silence there. No caption or sound over the punchline itself; hold at least 0.7 s after it before Proof.
+5. Mix: -14 LUFS integrated, true peak -1 dBTP. Music bed 18-22 dB under dialogue, ducked a further 6 dB under speech. Voice: high-pass 100 Hz, cut 250-400 Hz mud, lift 2-4 kHz presence. Stamp thud needs 150-250 Hz body plus a click (phones have no sub-bass). Check every mix on a phone speaker.
