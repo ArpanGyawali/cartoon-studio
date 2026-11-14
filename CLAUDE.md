@@ -54,7 +54,7 @@ A fixed cast and look is the brand. A fixed script with swapped nouns is a templ
 
 ## Workflow per reel
 story-scout -> fact-check -> beat-sheet (story script) -> (creator approves the script) -> storyboard stills -> (creator approves the storyboard) -> scene-composer -> sound-pass -> render-qa -> post -> log numbers
-Skills live in `.claude/skills/`. They are first drafts: improve one only after the same step has been painful three times.
+Before any reel, read `docs/production-playbook.md` (what made Case #001 work). Skills live in `.claude/skills/`. They are first drafts: improve one only after the same step has been painful three times.
 
 ## Commands the creator may say
 - "Set up this channel": run the setup-channel skill.

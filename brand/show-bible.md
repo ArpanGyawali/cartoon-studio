@@ -16,6 +16,8 @@ The viewer must understand what happened. The narrator tells the true story and 
 - Mr. Sure's guesses always appear in a wobbly thought-cloud caption with a small GUESS tag. Facts always appear in the solid paper pill or as stamps. Proof answers a guess with a short handover in her own voice ("He's sure. Let's check the file." or a variant), side-eyeing him.
 - Ending: the guess cloud floats back and pops like a balloon, Mr. Sure deflates ("Huh."), Proof gives the fact-check verdict in one line ("Fact check: ...", confirmed facts only) and chalks a tick on the wall tally (SURE 0 - PROOF N).
 
+- Mr. Sure wears a MR. SURE name badge ("never wrong*", footnote "*so far") so new viewers know who he is.
+
 ## Office and story world
 - The office is home base: the question, Mr. Sure's guess, his caught-out reaction and Proof's reaction happen there.
 - Setup and reveal happen in the story world, the case's own place (a 1932 wheat field, a 1920s Paris street...). We push into a wall screen or the case folder and pull back out. The cast is fixed; the story world changes every reel.

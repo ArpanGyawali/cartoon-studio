@@ -13,9 +13,10 @@ One odd question. One wrong guess. One funny true answer.
    - answer five questions about Mr. Sure and Proof,
    - approve the kit preview in Remotion Studio.
 
-## Your first reel
-Say: **"Make case R01."** (the missing dollar riddle)
-1. Claude writes the beat sheet and stops. You approve or change the joke.
+## Making a reel
+Case #001 (the Great Emu War) is done; read `docs/production-playbook.md` for what made it work.
+Say: **"Make the next reel"** or **"Make case O07."** (Case #002: Van Halen's brown M&Ms)
+1. Claude researches the full story, writes a story-first script (narrator + Mr. Sure + two Proof lines) and stops. You approve or change it.
 2. It builds the scenes, adds sound, renders and runs the checks.
 3. You watch it on your phone, finish in CapCut if you want, and upload natively to Instagram, Facebook, YouTube Shorts and TikTok.
 4. At 72 hours and 7 days, paste the numbers and say "add this to the log".

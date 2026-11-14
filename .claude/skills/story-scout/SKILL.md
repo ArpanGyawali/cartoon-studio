@@ -10,3 +10,8 @@ description: Find and rank story candidates for the week across the four pillars
 4. Add rows to backlog/stories.csv with id, pillar, format, hook, payoff and what needs verifying; note the hook type (question / statement / visual-oddity) in the hook so weekly-report can compare them.
 5. Reply with the top 5 for the week, keeping the mix: mostly history and odd stories, one news slot, at least one viewer request when there is one. Riddles are single reels, never compilations.
 Never invent a story or a detail. If a feed is unreachable, say so.
+
+## Lessons from Case #001 (see docs/production-playbook.md)
+- Prefer stories with a real middle: at least 6 showable beats (attempts, complications) with their own visual gags. A single-twist fact is a quick reel, not a full reel.
+- Prefer stories with a readable primary source (Hansard, archives, court records): it gives a reveal moment and a solid pinned comment.
+- Score "who-to-send-it-to" and "funniest true middle beat" alongside hook and payoff.

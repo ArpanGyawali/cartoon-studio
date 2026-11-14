@@ -16,3 +16,11 @@ description: Build the Remotion composition for an approved episode from its bea
 9. Lip-sync Mr. Sure (and talking objects) from the voice track with Rhubarb mouth shapes A-F. Real people get captions only.
 10. Keep text and faces inside the safe area; toggle the overlay to check.
 11. For realistic AI inserts (rare): note them in the brief so the upload can be labelled.
+
+## Lessons from Case #001 (see docs/production-playbook.md sections 5-7)
+- Storyboard as full frames (no stacked panels), plus a contact sheet with the line under each thumbnail; name your 3 weakest scenes.
+- Comedy pass on every scene before the final render: a clear subject, one readable gag, something every 1.5-3 s, anticipation/squash/secondary motion, a deadpan guest, Mr. Sure's curl as mood meter, the badge swinging on hits.
+- Office about 16-20% of the reel; the story world carries the rest. Push in and out through the wall screen.
+- Fix still-shot failures with slow punch-ins. Never show an animal hurt.
+- Timing lives in one table (timing.ts) driven by the voice manifest; guard against placeholder audio in QA.
+- Reuse the library listed in the playbook (section 12) before building new assets.

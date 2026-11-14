@@ -13,3 +13,10 @@ description: Verify every factual claim in an episode against two independent re
 7. For history: flag exaggerated popular versions and suggest hedged wording ("the story goes").
 8. Fill the "Sources" caption line and the pinned-comment template in sources.md.
 9. Write the verdict line in sources.md: `Fact-check verdict: READY`, or `BLOCKED` with the list of [VERIFY] items. READY requires a confirmed reveal sentence and no [VERIFY]. For news, re-run on posting day and note anything that changed.
+
+## Lessons from Case #001 (see docs/production-playbook.md section 3)
+- Research the whole 10-14 beat story spine, not just the reveal; write it to episodes/NNN/story-research.md with claim IDs.
+- Primary sources first (historichansard.net is readable; Trove is blocked from Spartan, so ask the creator to spot-check by hand). WebFetch truncates long pages: verify quotes with curl + grep.
+- Before calling dates a conflict, check whether the sources describe different events (approval vs action).
+- Keep three lists: myths to avoid, unverified quotes (never on screen), cruelty beats (never on screen).
+- Proof's closing verdict line must be built from confirmed claims only.

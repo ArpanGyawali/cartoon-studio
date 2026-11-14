@@ -13,3 +13,8 @@ description: Render an episode and check it before posting: safe zones, caption 
 7. Mute test: describe what a viewer with sound off would understand. If the joke does not land, send it back.
 8. Export clean files (no watermarks). Write the posting caption with a "Sources:" line from sources.md and a plain question, never "comment A or B". Prepare the pinned comment from the template in sources.md. Block if either is missing.
 9. Remind the creator: upload natively to each platform; turn on the AI-voice / AI-generated toggle on TikTok and Instagram and keep "Voices are AI-generated." in the description; tick YouTube "altered or synthetic content" only if a realistic scene of a real person or event is included.
+
+## Lessons from Case #001 (see docs/production-playbook.md section 10)
+- Copy remotion/scripts/qa_case001v2.py as the per-episode QA script; it already checks captions, frame-0 question, holds, safe area, still-shot, loudness/peak/linear mode, placeholder audio and office share.
+- Also check voice distinctness (median pitch per speaker) and that Proof's verdict matches confirmed claims.
+- The human review always includes every on-screen string with timestamps against sources.md, plus stills of each scene start.

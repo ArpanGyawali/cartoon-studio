@@ -16,3 +16,10 @@ description: Generate the voice lines and add sound effects and music to a compo
 3. Place the signature three every time, identical in every reel: stamp thud on stamps, wrong-answer buzz 0.3-0.6 s after Mr. Sure's guess, cat chirp on Proof's reaction. One cartoon foley hit per visible action (tie adjust, paper, pen).
 4. Timing: the music bed stops dead before the reveal; leave about half a second of near-silence there. No caption or sound over the punchline itself; hold at least 0.7 s after it before Proof.
 5. Mix: -14 LUFS integrated, true peak -1 dBTP. Music bed 18-22 dB under dialogue, ducked a further 6 dB under speech. Voice: high-pass 100 Hz, cut 250-400 Hz mud, lift 2-4 kHz presence. Stamp thud needs 150-250 Hz body plus a click (phones have no sub-bass). Check every mix on a phone speaker.
+
+## Lessons from Case #001 (see docs/production-playbook.md sections 8-9)
+- Three distinct voices: narrator bm_fable (-1.5 st), Mr. Sure am_puck (+5 st, formants half-shifted), Proof af_heart. Measure the median pitch of every final line; there must be clear gaps (about 95-120 / 145 / 190 Hz).
+- Render extra seeds for fragile lines (short catchphrases, "No.", "Twice."). Use Turbo "Huh... [sigh]" for the deflated huh.
+- Rhubarb lip-sync for Mr. Sure and Proof only.
+- Master with limit_audio.py, then linear two-pass loudnorm (-14 LUFS, ≤ -1 dBTP); fail on dynamic mode. Silence under the punchline hold.
+- New SFX: synthesise in remotion/scripts/make_sfx_v2.py and log them in brand/sound-credits.md.

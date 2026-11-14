@@ -17,3 +17,8 @@ Render every key pose as: (a) a solid black shape, (b) greyscale, (c) 98 px tall
 Check: Mr. Sure is recognisable as himself (question-mark curl, low tiny glasses, wide triangular tie, block brows, angled pen); no two poses can be confused with each other at 98 px.
 If two poses cannot be told apart, change the pose (arms, lean, prop, tail), not the colours.
 Keep a `Silhouette` composition in remotion/src/ that shows all of this as a grid, and ask the creator to check it in Remotion Studio.
+
+## Lessons from Case #001
+- Any character who speaks on screen needs a Rhubarb-driven mouth (A-F/X folded to at least 3 shapes) that works in front and profile views (Proof has one).
+- Mr. Sure carries the MR. SURE badge ("never wrong*" / "*so far"); keep it readable at phone size and outside his silhouette-defining shapes.
+- New guests go in rigs/guests/ with poses named for the story beats, and a deadpan face that can slow-blink.

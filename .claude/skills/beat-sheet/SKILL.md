@@ -21,3 +21,9 @@ description: Turn a fact-checked story into a timed beat sheet (episodes/NNN/bri
 7. Send test: name who a viewer would send this to and why. If you cannot, the joke is not strong enough yet; say so.
 8. Fill the running-gag ledger line (tally, shelf prop, grudge).
 9. Stop and ask the creator to approve the script. After approval, scene-composer renders a storyboard (one still per scene) for a second approval before any animation.
+
+## Lessons from Case #001 (see docs/production-playbook.md sections 2, 4, 5)
+- Structure: hook over the strangest story-world image → Mr. Sure's GUESS cloud → Proof's handover line ("He's sure. Let's check the file." or a fresh variant) → narrated story (≤ 2 Mr. Sure interruptions) → reveal → silent punchline hold → guess cloud pops, "Huh.", Proof's verdict ("Fact check: ...") and the tally tick → CASE folder + tease → loop.
+- Word budget from real pace: about 166 wpm narrator → seconds ≈ words ÷ 2.75, plus about 10% for gaps. Count words; don't estimate.
+- Write the scene table with columns: # | time | SEE + gag | speaker + line | caption | facts. Speakers: NARRATOR, MR. SURE, PROOF (two lines only).
+- Vary Proof's handover and verdict wording between reels (variety rule); keep the structure.
