@@ -1,14 +1,16 @@
-# Cartoon channel starter
+# Ask Mr. Sure (@AskMrSure): cartoon channel
+
+He's sure. He's just not right.
 
 One odd question. One wrong guess. One funny true answer.
 
 ## Setup
 1. Unzip, open a terminal in this folder and start Claude Code: `claude`
 2. Say: **"Set up this channel."**
-   Claude Code runs the setup-channel skill: checks Node 22+, runs `git init`, installs the Remotion skills, creates the Remotion project and builds the minimum kit (clerk, cat, office, captions, stamps).
+   Claude Code runs the setup-channel skill: checks Node 22+, runs `git init`, installs the Remotion skills, creates the Remotion project and builds the minimum kit (Mr. Sure, Proof the cat, office, captions, stamps).
 3. It will ask you to do three things it cannot do itself:
    - type two plugin commands (`/plugin install skill-creator@claude-plugins-official` and `frontend-design`),
-   - answer five questions about the clerk and the cat,
+   - answer five questions about Mr. Sure and Proof,
    - approve the kit preview in Remotion Studio.
 
 ## Your first reel

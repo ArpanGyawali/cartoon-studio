@@ -2,7 +2,7 @@
 
 A 2D cartoon channel for Reels, Shorts and TikTok, plus YouTube long videos. English, global audience with a US/UK lean. The creator lives in Kathmandu and has a full-time job, so every step must stay simple.
 
-Channel name: TBD (placeholder "The Wrong Desk"). Do not hard-code the name in assets; read it from `brand/brand.json`.
+Channel name: "Ask Mr. Sure", handle @AskMrSure, tagline "He's sure. He's just not right." Do not hard-code the name in assets; read it from `brand/brand.json`.
 
 ## The promise
 One odd question. One wrong guess. One funny true answer.
@@ -39,6 +39,7 @@ Every reel carries a case number ("Case #014") and ends with a three-word tease 
 - Keep text inside the safe area: start with 250 px clear at the top, 450 px at the bottom and 120 px on the right, then check in each app's preview.
 - Caption pills, not paragraphs: max 7 words on screen at once.
 - Characters are small rigs built from 5-8 SVG parts. No close-up acting. Expression = eyes, brows, posture.
+- Voice: no ElevenLabs. Local TTS only: Chatterbox voice transfer from a synthetic Kokoro reference voice (same pipeline as decision_altitude: `wap-std/wap-studio/tools/tts.py`, `envs/chatterbox`, Slurm gpu-a100). No real person cloned, never the creator's own voice. The cat is silent. Real people get captions, never voices. Log the voice config in `brand/sound-credits.md`.
 - Sound: stamp thud, cat chirp, wrong-answer buzz are the signature three. Only licensed (CC0 or purchased) audio, logged in `brand/sound-credits.md`.
 
 ## Variety rule
