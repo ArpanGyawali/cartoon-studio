@@ -45,7 +45,19 @@ export const EmuStandoff: React.FC<{ tag?: boolean }> = ({ tag = false }) => {
         {
           y: 1800,
           wheat: 260,
-          content: <Emu x={318} y={1800} scale={0.95} facing={1} action="look" lookAt={{ x: 1, y: 0.1 + Math.sin(frame / 20) * 0.05 }} seed="standoff" lid={0.55} />,
+          content: (
+            <Emu
+              x={318}
+              y={1800}
+              scale={0.95}
+              facing={1}
+              action="chew"
+              lookAt={{ x: -0.1, y: 0.15 + Math.sin(frame / 20) * 0.03 }}
+              seed="standoff"
+              lid={0.55}
+              slowBlinks={[52]}
+            />
+          ),
         },
       ]}
       overlay={tag ? <MapTag x={60} y={300} at={0} /> : null}
@@ -64,12 +76,16 @@ export type FieldProps = {
   chewer?: string;
   /** Override all idle actions (e.g. "walk"). */
   action?: EmuAction;
+  /** Slow blinks for the chewer (relative frames). */
+  chewerBlinks?: number[];
   showTag?: boolean;
   tagAt?: number;
+  /** Nose direction of the truck (reversing = facing against the direction of travel). */
+  truckFacing?: 1 | -1;
 };
 
 /** The field with the flock in its home spots, an optional truck, ducking and popping. */
-export const EmuField: React.FC<FieldProps> = ({ truck, duckAt, popAt, chewer = "e7", action, showTag = false, tagAt = 0 }) => {
+export const EmuField: React.FC<FieldProps> = ({ truck, duckAt, popAt, chewer = "e7", action, showTag = false, tagAt = 0, truckFacing, chewerBlinks = [] }) => {
   const rowY = FIELD.rows;
   const emusIn = (row: "far" | "mid" | "near") =>
     EMU_SPOTS.filter((e) => e.row === row).map((e, i) => {
@@ -87,7 +103,8 @@ export const EmuField: React.FC<FieldProps> = ({ truck, duckAt, popAt, chewer = 
           seed={e.id}
           popDown={duckAt !== undefined ? duckAt + stagger : undefined}
           popUp={popAt !== undefined ? popAt + (i * 3 + k) % 9 : undefined}
-          lookAt={{ x: 0.6, y: 0 }}
+          lookAt={popped && e.id === chewer ? { x: -0.1, y: 0.15 } : { x: 0.6, y: 0 }}
+          slowBlinks={popped && e.id === chewer ? chewerBlinks : []}
         />
       );
     });
@@ -101,8 +118,8 @@ export const EmuField: React.FC<FieldProps> = ({ truck, duckAt, popAt, chewer = 
               {
                 y: TRUCK_ROW,
                 wheat: 70,
-                content: <TruckDrive keys={truck} y={TRUCK_ROW} scale={0.62} dust={false} crew={2} />,
-                over: <TruckDrive keys={truck} y={TRUCK_ROW} scale={0.62} layer="dust" />,
+                content: <TruckDrive keys={truck} y={TRUCK_ROW} scale={0.62} dust={false} crew={2} facing={truckFacing} />,
+                over: <TruckDrive keys={truck} y={TRUCK_ROW} scale={0.62} layer="dust" facing={truckFacing} />,
               },
             ]
           : []),
@@ -117,13 +134,13 @@ export const EmuField: React.FC<FieldProps> = ({ truck, duckAt, popAt, chewer = 
 export const HeroicFantasy: React.FC = () => {
   const frame = useCurrentFrame();
   const keys: DriveKey[] = [
-    { at: 0, x: 160 },
-    { at: 150, x: 640 },
+    { at: 0, x: 330 },
+    { at: 150, x: 700 },
   ];
   const { x: tx } = driveAt(frame, keys);
   const s = 0.7;
   const fleeing = [0, 1, 2, 3, 4].map((i) => (
-    <Emu key={i} x={tx + 300 + i * 150} y={1150} scale={0.34} facing={1} action="run" seed={`flee${i}`} />
+    <Emu key={i} x={tx + 260 + i * 110} y={1150} scale={0.3} facing={1} action="run" seed="ducklings" />
   ));
   return (
     <AbsoluteFill>
@@ -146,6 +163,8 @@ export const HeroicFantasy: React.FC = () => {
                   pose="catchphrase"
                   hat="general"
                   rim
+                  curlProud={1}
+                  glint={Math.max(0, Math.sin(frame / 9))}
                   blinkSeed="heroic"
                 />
               </>

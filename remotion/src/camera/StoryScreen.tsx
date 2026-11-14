@@ -30,17 +30,19 @@ export type StoryScreenProps = {
   pulls?: Transition[];
   /** Show the story live on the screen while in the office. */
   live?: boolean;
+  /** Start inside the story (frame 0 = full-frame story), e.g. to open on the hook image. */
+  startIn?: boolean;
 };
 
 const ease = Easing.bezier(0.7, 0, 0.25, 1);
 
 /** 0 = office, 1 = story. */
-const progressAt = (frame: number, pushes: Transition[], pulls: Transition[]) => {
+const progressAt = (frame: number, pushes: Transition[], pulls: Transition[], startIn = false) => {
   const events = [
     ...pushes.map((p) => ({ ...p, dir: 1 })),
     ...pulls.map((p) => ({ ...p, dir: -1 })),
   ].sort((a, b) => a.at - b.at);
-  let v = 0;
+  let v = startIn ? 1 : 0;
   for (const e of events) {
     const n = e.frames ?? 14;
     const k = interpolate(frame, [e.at, e.at + n], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: ease });
@@ -49,11 +51,11 @@ const progressAt = (frame: number, pushes: Transition[], pulls: Transition[]) =>
   return v;
 };
 
-export const StoryScreen: React.FC<StoryScreenProps> = ({ office, story, screen, pushes = [], pulls = [], live = true }) => {
+export const StoryScreen: React.FC<StoryScreenProps> = ({ office, story, screen, pushes = [], pulls = [], live = true, startIn = false }) => {
   const frame = useCurrentFrame();
   const { width: W, height: H } = useVideoConfig();
   const s = screen ?? defaultStoryScreenRect();
-  const p = progressAt(frame, pushes, pulls);
+  const p = progressAt(frame, pushes, pulls, startIn);
   const cx = s.x + s.w / 2;
   const cy = s.y + s.h / 2;
   // office zooms towards the screen until the screen is bigger than the frame

@@ -26,8 +26,9 @@ export const CaptionPill: React.FC<{
     extrapolateRight: "clamp",
     easing: Easing.bezier(0.2, 1.6, 0.4, 1),
   });
-  // default: over the desk band, just above the bottom safe line, not over the characters' bodies
-  const cy = y ?? r.bottom - 58;
+  // default: over the desk band, bottom edge just above the bottom safe line (grows upwards)
+  const anchorBottom = y === undefined;
+  const cy = y ?? r.bottom - 14;
   return (
     <div
       style={{
@@ -37,7 +38,7 @@ export const CaptionPill: React.FC<{
         top: cy,
         display: "flex",
         justifyContent: "center",
-        translate: "0px -50%",
+        translate: anchorBottom ? "0px -100%" : "0px -50%",
         opacity: frame < at ? 0 : 1,
       }}
     >

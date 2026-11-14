@@ -4,6 +4,7 @@ import { Silhouette } from "./compositions/Silhouette";
 import { LongTemplate, ReelTemplate } from "./compositions/Templates";
 import { StoryWorldPreview } from "./compositions/StoryWorldPreview";
 import { StoryWorldGallery } from "./compositions/StoryWorldGallery";
+import { Case001 } from "./episodes/E001/Case001";
 
 // Default format: 1080x1920 at 30 fps (reels). Long videos: 1920x1080 at 30 fps.
 export const RemotionRoot: React.FC = () => {
@@ -22,6 +23,15 @@ export const RemotionRoot: React.FC = () => {
         <Still id="Silhouette" component={Silhouette} width={3400} height={2480} />
       </Folder>
       <Folder name="Case001">
+        <Composition
+          id="Case001"
+          component={Case001}
+          durationInFrames={788}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ showSafeZone: false }}
+        />
         <Composition
           id="StoryWorldPreview"
           component={StoryWorldPreview}

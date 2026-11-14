@@ -14,7 +14,7 @@ import type { MouthShape } from "../lib/lipsync";
 import { InkStroke, inked, RigFrame, type RigPlacement } from "./RigFrame";
 import { GeneralHat } from "../props/GeneralHat";
 
-export type SurePoseName = "resting" | "catchphrase" | "caughtOut" | "point" | "shrug" | "tieAdjust";
+export type SurePoseName = "resting" | "catchphrase" | "caughtOut" | "point" | "shrug" | "tieAdjust" | "count";
 export type BrowShape = "neutral" | "raised" | "smug" | "worried" | "sure";
 export type EyeShape = "open" | "half" | "wide" | "closed";
 
@@ -85,6 +85,12 @@ const DEFS: Record<SurePoseName, PoseDef> = {
     frontHand: pt(-130, 20), backHand: pt(126, 16), frontBend: -1, backBend: 1,
     frontFinger: 0, backFinger: 0, curlDroop: 18, tieFlip: 0, lid: 0.25, eyeScale: 1, brows: "raised", mouth: "A",
   },
+  // counting on his fingers ("Ten bullets... per emu?"): one finger up, the other hand taps it
+  count: {
+    lean: 3, squash: 0.98, headTilt: 9, sink: 6,
+    frontHand: pt(122, -6), backHand: pt(10, 170), frontBend: 1, backBend: -1,
+    frontFinger: 1, backFinger: 0, curlDroop: 20, tieFlip: 0, lid: 0.3, eyeScale: 1.05, brows: "worried", mouth: "A",
+  },
   // both hands at the knot, ELBOWS WIDE, chin up, eyes shut: the anticipation before a wrong guess
   tieAdjust: {
     lean: -8, squash: 1.01, headTilt: -14, sink: 0,
@@ -117,6 +123,7 @@ export const SURE_POSES: Record<SurePoseName, SurePose> = {
   point: resolve(DEFS.point),
   shrug: resolve(DEFS.shrug),
   tieAdjust: resolve(DEFS.tieAdjust),
+  count: resolve(DEFS.count),
 };
 
 const lerpPt = (a: Pt, b: Pt, t: number) => pt(lerp(a.x, b.x, t), lerp(a.y, b.y, t));
@@ -296,6 +303,23 @@ export type MrSureProps = RigPlacement & {
   breathe?: boolean;
   /** Headwear. "general" = the tiny general's cap from his imagined version (Case #001). */
   hat?: "general";
+  // ---- comedy controls (frames are relative to the enclosing Sequence) ----
+  /** Impacts (stamp thuds): the curl boings, the body squashes. */
+  hits?: number[];
+  /** 0..1: the curl springs up tall and proud (on the catchphrase). */
+  curlProud?: number;
+  /** Extra curl droop in degrees (slow wilt). */
+  curlWilt?: number;
+  /** Windows in which the tie is flung up over his shoulder (e.g. by a stamp), until `to`. */
+  tieDrape?: { from: number; to?: number }[];
+  /** How far the glasses have slid down the nose, rig units (0-16). */
+  glassesDrop?: number;
+  /** Frame a sweat drop appears at the temple. */
+  sweatAt?: number;
+  /** 0..1: lens-flare sparkle on the glasses (heroic version). */
+  glint?: number;
+  /** Amplitude of a tapping bob on the back hand (counting on fingers). */
+  handTap?: number;
 };
 
 const BOUNDS: [number, number, number, number] = [-320, -820, 640, 850];
@@ -315,6 +339,14 @@ export const MrSure: React.FC<MrSureProps> = ({
   blinkSeed = "mr-sure",
   breathe = true,
   hat,
+  hits = [],
+  curlProud = 0,
+  curlWilt = 0,
+  tieDrape = [],
+  glassesDrop = 0,
+  sweatAt,
+  glint = 0,
+  handTap = 0,
   ...placement
 }) => {
   const frame = useCurrentFrame();
@@ -337,8 +369,25 @@ export const MrSure: React.FC<MrSureProps> = ({
     return q.lean + q.headTilt + q.sink * 0.6 + q.squash * 40;
   };
   const { lag } = follow(frame, fps, headDrive, "jiggle", 60);
-  const curlAngle = p.curlDroop - lag * 1.6 + noise2D(`${blinkSeed}-curl`, frame / 45, 0) * 4;
-  const tieAngle = p.tieFlip + lag * 0.8 + noise2D(`${blinkSeed}-tie`, frame / 50, 0) * 1.5;
+  let boing = 0;
+  let hitSquash = 1;
+  for (const h of hits) {
+    const t = frame - h;
+    if (t >= 0 && t < 40) boing += 26 * Math.exp(-t / 7) * Math.sin(t * 1.15);
+    if (t >= 0 && t < 3) hitSquash *= 1 - 0.07 * (1 - t / 3);
+    else if (t >= 3 && t < 9) hitSquash *= 1 + 0.03 * Math.sin(((t - 3) / 6) * Math.PI);
+  }
+  const curlAngle = p.curlDroop - lag * 1.6 + noise2D(`${blinkSeed}-curl`, frame / 45, 0) * 4 + boing - curlProud * 14 + curlWilt;
+  const curlScale = 1 + curlProud * 0.16;
+  let drape = 0;
+  for (const d of tieDrape) {
+    const a = frame - d.from;
+    if (a < 0) continue;
+    const up = Math.min(1, a / 3) + Math.sin(Math.min(1, a / 10) * Math.PI) * 0.12;
+    const down = d.to !== undefined && frame >= d.to ? Math.min(1, (frame - d.to) / 6) : 0;
+    drape = Math.max(drape, up * (1 - down));
+  }
+  const tieAngle = (p.tieFlip + lag * 0.8 + noise2D(`${blinkSeed}-tie`, frame / 50, 0) * 1.5) * (1 - Math.min(1, drape)) + 94 * drape;
 
   const blinkAmt = blink(frame, fps, blinkSeed);
   const eyeLid =
@@ -364,7 +413,7 @@ export const MrSure: React.FC<MrSureProps> = ({
 
   return (
     <RigFrame {...placement} bounds={BOUNDS} name="MrSure">
-      <g transform={`scale(${1 / s} ${s})`}>
+      <g transform={`scale(${1 / (s * hitSquash)} ${s * hitSquash})`}>
         <g transform={`rotate(${lean} ${HIP.x} ${HIP.y})`}>
           <Arm shoulder={BACK_SHOULDER} elbow={p.backElbow} hand={p.backHand} finger={p.backFinger} />
         </g>
@@ -398,7 +447,7 @@ export const MrSure: React.FC<MrSureProps> = ({
           {/* head group */}
           <g transform={`translate(0 ${headY}) rotate(${p.headTilt} ${NECK.x} ${NECK.y})`}>
             {/* the question-mark curl (the head is the dot) */}
-            <g transform={`rotate(${curlAngle} 4 -626)`}>
+            <g transform={`rotate(${curlAngle} 4 -626) translate(4 -626) scale(${curlScale}) translate(-4 626)`}>
               <InkStroke d={CURL} width={26} color={palette.hair} />
             </g>
             <path d={HEAD} {...inked(palette.skin)} />
@@ -418,19 +467,32 @@ export const MrSure: React.FC<MrSureProps> = ({
             <Eye cx={102} cy={-534} rx={16} ry={22} lid={lid} look={lookAt} scale={eyeScale} />
             {/* nose, round, breaks the face outline */}
             <ellipse cx={126} cy={-478} rx={22} ry={19} {...inked(palette.skinShade)} />
-            {/* glasses: tiny, round, THICK frame, low on the nose */}
-            <path d="M 28 -484 L -96 -500" stroke={palette.ink} strokeWidth={7} strokeLinecap="round" />
-            <circle cx={46} cy={-484} r={17} fill={palette.lens} stroke={palette.ink} strokeWidth={9} />
-            <circle cx={100} cy={-485} r={15} fill={palette.lens} stroke={palette.ink} strokeWidth={9} />
-            <path d="M 63 -487 Q 74 -493 85 -487" fill="none" stroke={palette.ink} strokeWidth={7} />
+            {/* glasses: tiny, round, THICK frame, low on the nose (and sliding further on a stamp) */}
+            <g transform={`translate(${glassesDrop * 0.35} ${glassesDrop}) rotate(${glassesDrop * 0.4} 74 -485)`}>
+              <path d="M 28 -484 L -96 -500" stroke={palette.ink} strokeWidth={7} strokeLinecap="round" />
+              <circle cx={46} cy={-484} r={17} fill={palette.lens} stroke={palette.ink} strokeWidth={9} />
+              <circle cx={100} cy={-485} r={15} fill={palette.lens} stroke={palette.ink} strokeWidth={9} />
+              <path d="M 63 -487 Q 74 -493 85 -487" fill="none" stroke={palette.ink} strokeWidth={7} />
+              {glint > 0.02 ? (
+                <g transform={`translate(52 -492) rotate(${frame * 6}) scale(${glint * (0.8 + 0.3 * Math.sin(frame / 2))})`}>
+                  <path d="M 0 -34 L 6 -6 L 34 0 L 6 6 L 0 34 L -6 6 L -34 0 L -6 -6 Z" fill="#FFFFFF" stroke={palette.ink} strokeWidth={2.5} />
+                </g>
+              ) : null}
+            </g>
             <Mouth shape={mouth ?? p.mouth} />
             {/* brows: thick blocks that rise past the head outline */}
             <path d={near} {...inked(palette.hair)} />
             <path d={far} {...inked(palette.hair)} />
             {hat === "general" ? <GeneralHat /> : null}
+            {sweatAt !== undefined && frame >= sweatAt ? (
+              <g transform={`translate(${-36 + Math.min(1, (frame - sweatAt) / 30) * 4} ${-588 + Math.min(1, (frame - sweatAt) / 30) * 34}) scale(${Math.min(1, (frame - sweatAt) / 4)})`}>
+                <path d="M 0 -22 C 10 -6 14 4 0 14 C -14 4 -10 -6 0 -22 Z" fill="#BFE3F2" stroke={palette.ink} strokeWidth={4} strokeLinejoin="round" />
+                <circle cx={-3} cy={2} r={3} fill="#FFFFFF" />
+              </g>
+            ) : null}
           </g>
 
-          <Arm shoulder={FRONT_SHOULDER} elbow={p.frontElbow} hand={p.frontHand} finger={p.frontFinger} />
+          <Arm shoulder={FRONT_SHOULDER} elbow={p.frontElbow} hand={pt(p.frontHand.x, p.frontHand.y - Math.abs(Math.sin(frame * 0.45)) * handTap)} finger={p.frontFinger} />
         </g>
       </g>
     </RigFrame>

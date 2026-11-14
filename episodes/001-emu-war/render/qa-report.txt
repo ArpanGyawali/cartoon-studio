@@ -1,0 +1,19 @@
+  iteration 1: ceiling -5.21 -> I=-17.75 TP=-5.21; projected TP after gain overshoot 0.24 dB
+  iteration 2: ceiling -5.5 -> I=-17.85 TP=-5.50; projected TP after gain overshoot 0.05 dB
+  iteration 3: ceiling -5.6 -> I=-17.88 TP=-5.60; projected TP after gain overshoot -0.02 dB
+pass2 normalization_type: linear
+	"input_i" : "-14.01",
+	"input_tp" : "-1.66",
+	"input_lra" : "5.20",
+PASS  captions <= 7 words                                            '2 guns. 10,000 rounds.'=4; 'About 20,000 emus.'=3; 'The army wins. Easy.'=4; 'Six days in: guns withdrawn.'=5; 'They went back. Round two!'=5; "Army's own count: 10 bullets per emu"=7; 'December: withdrawn again.'=3; 'Machine guns vs. emus. Who won?'=6
+PASS  question visible in first second                               question card frames 0-92
+PASS  guess lands by ~8 s                                            "Easy." starts at 8.23 s (L04 file at 8.13 s)
+PASS  punchline hold 30-45 frames                                    36 frames (658-694)
+PASS  hold after caught out 15-20 frames                             pose settles ~f708, Proof enters f726 -> 18 frames
+PASS  no caption over the punchline hold                             captions overlapping hold: []
+PASS  still-shot rule (<= 2.5 s without change, punchline excepted)  longest low-change run 55 frames; runs > 75: []; frames decoded 788
+PASS  no sound over the punchline hold                               hold 21.93-23.13 s: silence (< -50 dB) from [21.933333] to [23.133333]
+PASS  integrated loudness -14 LUFS (+/-1)                            I = -14.01 LUFS, LRA = 5.20 LU
+PASS  true peak <= -1 dBTP                                           true peak = -1.66 dBTP
+PASS  loudnorm ran in linear mode (no dynamic compression)           normalization_type = linear
+PASS  format h264 1080x1920 30fps + AAC 48 kHz, 26-28 s              duration 26.28 s; video {'codec_name': 'h264', 'width': 1080, 'height': 1920, 'r_frame_rate': '30/1', 'side_data_list': [{}]}; audio {'codec_name': 'aac', 'sample_rate': '48000', 'r_frame_rate': '0/0'}

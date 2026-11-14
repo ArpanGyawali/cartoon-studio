@@ -387,6 +387,10 @@ export type ProofProps = RigPlacement & {
   squash?: number;
   blinkSeed?: string | number;
   breathe?: boolean;
+  /** Legs cycle while standing (walkOut). Set false to stop in place. */
+  walking?: boolean;
+  /** Frame (relative) of one small satisfied tail flick. */
+  tailFlickAt?: number;
 };
 
 const BOUNDS: [number, number, number, number] = [-320, -520, 640, 550];
@@ -402,6 +406,8 @@ export const Proof: React.FC<ProofProps> = ({
   squash: extraSquash = 1,
   blinkSeed = "proof",
   breathe = true,
+  walking: walkingProp = true,
+  tailFlickAt,
   ...placement
 }) => {
   const frame = useCurrentFrame();
@@ -431,7 +437,9 @@ export const Proof: React.FC<ProofProps> = ({
   const t = p.tail;
   const isFlick = (poseKeys ? keyedBlend(frame, fps, poseKeys).to : pose) === "tailFlick";
   const flickPhase = (frame % Math.round(fps * 1.4)) / fps;
-  const flick = isFlick ? Math.sin(flickPhase * 22) * Math.exp(-flickPhase * 5) * 30 : 0;
+  const oneFlickT = tailFlickAt !== undefined ? (frame - tailFlickAt) / fps : -1;
+  const oneFlick = oneFlickT >= 0 && oneFlickT < 0.8 ? Math.sin(oneFlickT * 20) * Math.exp(-oneFlickT * 6) * 34 : 0;
+  const flick = (isFlick ? Math.sin(flickPhase * 22) * Math.exp(-flickPhase * 5) * 30 : 0) + oneFlick;
   const bends: number[] = [];
   for (let i = 0; i < N; i++) {
     const u = i / (N - 1);
@@ -446,7 +454,7 @@ export const Proof: React.FC<ProofProps> = ({
 
   // walk cycle (standing only): four-beat gait (hind-far, front-far, hind-near, front-near).
   // Each foot slides back flat on the ground (stance, 62%) then lifts and swings forward.
-  const walking = p.hind > 0.5;
+  const walking = p.hind > 0.5 && walkingProp;
   const cycle = (frame / fps) * 1.5; // strides per second
   const STRIDE = 74;
   const gait = (offset: number) => {

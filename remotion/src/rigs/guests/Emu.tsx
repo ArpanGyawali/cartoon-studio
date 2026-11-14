@@ -45,6 +45,8 @@ export type EmuProps = RigPlacement & {
   seed?: string | number;
   /** Eyelid 0 (wide) .. 1 (shut). Deadpan default 0.5. */
   lid?: number;
+  /** Frames (relative) of slow, unbothered blinks (6 down, 5 shut, 7 up). */
+  slowBlinks?: number[];
 };
 
 const springAtF = (f: number, fps: number, cfg: keyof typeof SPRINGS) =>
@@ -98,6 +100,7 @@ export const Emu: React.FC<EmuProps> = ({
   stalk,
   seed = "emu",
   lid = 0.5,
+  slowBlinks = [],
   ...placement
 }) => {
   const frame = useCurrentFrame();
@@ -195,7 +198,14 @@ export const Emu: React.FC<EmuProps> = ({
   }
 
   const blinkF = (frame + Math.floor(ph0 * 97)) % 110;
-  const lidNow = blinkF < 4 ? 1 : lid;
+  let slow = 0;
+  for (const b of slowBlinks) {
+    const t = frame - b;
+    if (t >= 0 && t < 6) slow = Math.max(slow, t / 6);
+    else if (t >= 6 && t < 11) slow = 1;
+    else if (t >= 11 && t < 18) slow = Math.max(slow, 1 - (t - 11) / 7);
+  }
+  const lidNow = Math.max(slowBlinks.length ? lid : blinkF < 4 ? 1 : lid, lid + (1 - lid) * slow);
 
   const body = bodyPath(frame, seed, fluff);
 
@@ -225,7 +235,17 @@ export const Emu: React.FC<EmuProps> = ({
               <g transform={`rotate(${Math.sin(t * 9) * 6 + 8} 40 8)`}>
                 <path d="M 40 8 L 118 -6" stroke={palette.ink} strokeWidth={7} strokeLinecap="round" />
                 <path d="M 40 8 L 118 -6" stroke="#E3B54F" strokeWidth={3.5} strokeLinecap="round" />
-                <ellipse cx={124} cy={-8} rx={14} ry={6} transform="rotate(-10 124 -8)" {...inked("#D9A33A", 3)} />
+                {/* wheat ear: slim head with paired grains and a few awns */}
+                <g transform="translate(116 -6) rotate(-10)">
+                  {[0, 1, 2, 3].map((k) => (
+                    <g key={k}>
+                      <ellipse cx={6 + k * 9} cy={-4} rx={6} ry={3.6} transform={`rotate(-28 ${6 + k * 9} -4)`} {...inked("#E3B54F", 2.5)} />
+                      <ellipse cx={6 + k * 9} cy={4} rx={6} ry={3.6} transform={`rotate(28 ${6 + k * 9} 4)`} {...inked("#D9A33A", 2.5)} />
+                      <path d={`M ${9 + k * 9} -6 L ${17 + k * 9} -16`} stroke={palette.ink} strokeWidth={2} strokeLinecap="round" />
+                    </g>
+                  ))}
+                  <path d="M 40 0 L 52 -6" stroke={palette.ink} strokeWidth={2} strokeLinecap="round" />
+                </g>
               </g>
             ) : null}
             <path d="M -30 0 C -32 -30 -10 -38 8 -36 C 30 -34 40 -18 38 2 C 34 22 6 30 -12 26 C -28 22 -30 12 -30 0 Z" {...inked(C.head)} />

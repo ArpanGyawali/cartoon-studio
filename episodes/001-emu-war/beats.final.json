@@ -1,0 +1,293 @@
+{
+ "case": 1,
+ "fps": 30,
+ "derivedFrom": "beats.json (approved draft), retimed to the real voice files; source: remotion/src/episodes/E001/timing.ts",
+ "totalFrames": 788,
+ "totalSeconds": 26.267,
+ "questionCard": {
+  "text": "Machine guns vs. emus. Who won?",
+  "fromFrame": 0,
+  "toFrame": 92
+ },
+ "guessLandsAt": 8.233,
+ "punchlineHold": {
+  "fromFrame": 658,
+  "toFrame": 694,
+  "frames": 36
+ },
+ "stampsAt": {
+  "WITHDRAWN_1": 336,
+  "REPORTED": 540,
+  "WITHDRAWN_2": 595
+ },
+ "buzzAt": 347,
+ "chirpSyncAt": 768,
+ "nextCaseTease": "Why no brown?",
+ "beats": [
+  {
+   "id": "question",
+   "start": 0.0,
+   "end": 3.1,
+   "startFrame": 0,
+   "endFrame": 93,
+   "staging": "frame 0: the standoff full frame (emu nose to nose with the gun, chewing, staring at camera) with the question card over it; pull out to the office at f90",
+   "facts": [
+    "S1"
+   ],
+   "speaker": "mrSure",
+   "captions": [],
+   "voice": {
+    "line": "L01",
+    "file": "remotion/public/episodes/001/voice/L01.wav",
+    "startFrame": 0,
+    "start": 0.0,
+    "end": 3.22
+   }
+  },
+  {
+   "id": "setup1",
+   "start": 3.1,
+   "end": 5.3,
+   "startFrame": 93,
+   "endFrame": 159,
+   "staging": "pull to office; crate pops open beside two guns; W. AUSTRALIA 1932 tab",
+   "facts": [
+    "S1",
+    "S2"
+   ],
+   "speaker": "mrSure",
+   "captions": [
+    {
+     "text": "2 guns. 10,000 rounds.",
+     "fromFrame": 96,
+     "toFrame": 158,
+     "from": 3.2,
+     "to": 5.267
+    }
+   ],
+   "voice": {
+    "line": "L02",
+    "file": "remotion/public/episodes/001/voice/L02.wav",
+    "startFrame": 93,
+    "start": 3.1,
+    "end": 5.4
+   }
+  },
+  {
+   "id": "setup2",
+   "start": 5.3,
+   "end": 6.733,
+   "startFrame": 159,
+   "endFrame": 202,
+   "staging": "push in; the field fills with emus",
+   "facts": [
+    "S4"
+   ],
+   "speaker": "mrSure",
+   "captions": [
+    {
+     "text": "About 20,000 emus.",
+     "fromFrame": 162,
+     "toFrame": 201,
+     "from": 5.4,
+     "to": 6.7
+    }
+   ],
+   "voice": {
+    "line": "L03",
+    "file": "remotion/public/episodes/001/voice/L03.wav",
+    "startFrame": 159,
+    "start": 5.3,
+    "end": 6.98
+   }
+  },
+  {
+   "id": "guessRing",
+   "start": 6.733,
+   "end": 8.233,
+   "startFrame": 202,
+   "endFrame": 247,
+   "staging": "1.5 s ring; pull back to the office under it",
+   "captions": []
+  },
+  {
+   "id": "wrongGuess",
+   "start": 7.867,
+   "end": 11.067,
+   "startFrame": 236,
+   "endFrame": 332,
+   "staging": "tie-adjust f236, L04 f244, heroic bubble f258-f330 (imagined)",
+   "facts": [],
+   "imagined": true,
+   "speaker": "mrSure",
+   "captions": [
+    {
+     "text": "The army wins. Easy.",
+     "fromFrame": 250,
+     "toFrame": 332,
+     "from": 8.333,
+     "to": 11.067
+    }
+   ],
+   "voice": {
+    "line": "L04",
+    "file": "remotion/public/episodes/001/voice/L04.wav",
+    "startFrame": 244,
+    "start": 8.133,
+    "end": 11.083
+   }
+  },
+  {
+   "id": "reveal1",
+   "start": 11.067,
+   "end": 14.533,
+   "startFrame": 332,
+   "endFrame": 436,
+   "staging": "WITHDRAWN f336, buzz f347, push in: truck leaves, emus scatter",
+   "stamps": [
+    "WITHDRAWN"
+   ],
+   "facts": [
+    "S5"
+   ],
+   "speaker": "mrSure",
+   "captions": [
+    {
+     "text": "Six days in: guns withdrawn.",
+     "fromFrame": 338,
+     "toFrame": 430,
+     "from": 11.267,
+     "to": 14.333
+    }
+   ],
+   "voice": {
+    "line": "L05",
+    "file": "remotion/public/episodes/001/voice/L05.wav",
+    "startFrame": 362,
+    "start": 12.067,
+    "end": 14.537
+   }
+  },
+  {
+   "id": "doubleDown",
+   "start": 14.533,
+   "end": 17.4,
+   "startFrame": 436,
+   "endFrame": 522,
+   "staging": "tie-adjust, calendar NOV 13 on Round two!, truck reverses back on the screen",
+   "facts": [
+    "S6"
+   ],
+   "speaker": "mrSure",
+   "captions": [
+    {
+     "text": "They went back. Round two!",
+     "fromFrame": 442,
+     "toFrame": 518,
+     "from": 14.733,
+     "to": 17.267
+    }
+   ],
+   "voice": {
+    "line": "L06",
+    "file": "remotion/public/episodes/001/voice/L06.wav",
+    "startFrame": 440,
+    "start": 14.667,
+    "end": 17.307
+   }
+  },
+  {
+   "id": "reveal2",
+   "start": 17.4,
+   "end": 20.133,
+   "startFrame": 522,
+   "endFrame": 604,
+   "staging": "counts on fingers, curl wilts; ARMY'S OWN COUNT + REPORTED; calendar DEC 10 + WITHDRAWN #2 beside #1 (tie flips, sweat drop)",
+   "stamps": [
+    "REPORTED",
+    "WITHDRAWN"
+   ],
+   "facts": [
+    "S6",
+    "S7"
+   ],
+   "speaker": "mrSure",
+   "captions": [
+    {
+     "text": "Army's own count: 10 bullets per emu",
+     "fromFrame": 524,
+     "toFrame": 592,
+     "from": 17.467,
+     "to": 19.733
+    },
+    {
+     "text": "December: withdrawn again.",
+     "fromFrame": 594,
+     "toFrame": 634,
+     "from": 19.8,
+     "to": 21.133
+    }
+   ],
+   "voice": {
+    "line": "L07",
+    "file": "remotion/public/episodes/001/voice/L07.wav",
+    "startFrame": 530,
+    "start": 17.667,
+    "end": 19.687
+   }
+  },
+  {
+   "id": "punchlineSetup",
+   "start": 20.133,
+   "end": 21.933,
+   "startFrame": 604,
+   "endFrame": 658,
+   "staging": "push in (no pause): truck drives out, dust, punch-in, emus pop back",
+   "captions": []
+  },
+  {
+   "id": "punchline",
+   "start": 21.933,
+   "end": 23.133,
+   "startFrame": 658,
+   "endFrame": 694,
+   "staging": "36-frame hold, the chewer slow-blinks; no caption, no cut, no sound",
+   "type": "punchline",
+   "holdFrames": 36,
+   "facts": [
+    "S10"
+   ],
+   "captions": []
+  },
+  {
+   "id": "caughtOut",
+   "start": 23.133,
+   "end": 24.2,
+   "startFrame": 694,
+   "endFrame": 726,
+   "staging": "pull out; caught out f696 (curl droops to a limp hook); Huh. f700; 18-frame hold to f726",
+   "type": "reaction",
+   "holdAfterFrames": 18,
+   "speaker": "mrSure",
+   "captions": [],
+   "voice": {
+    "line": "L08",
+    "file": "remotion/public/episodes/001/voice/L08.wav",
+    "startFrame": 700,
+    "start": 23.333,
+    "end": 24.163
+   }
+  },
+  {
+   "id": "proofReaction",
+   "start": 24.2,
+   "end": 26.267,
+   "startFrame": 726,
+   "endFrame": 788,
+   "staging": "#5: walks in, slow blink at him, sits on the case file, tail flick + chirp; CASE #001 + Why no brown?; f774 push toward the standoff tile (loops to f0)",
+   "reaction": 5,
+   "reactionName": "Sits on the case file",
+   "captions": []
+  }
+ ]
+}

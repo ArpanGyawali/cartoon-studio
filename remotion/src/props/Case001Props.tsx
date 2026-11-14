@@ -2,7 +2,7 @@
 // - Crate1932: 1932 ammunition crate stencilled with the round count; lid pops open; optional guns.
 // - RoundsCounter: the "10,000 rounds" graphic (counter ticks up, cartridges pop in rows).
 // - MapTag: folder tab "W. AUSTRALIA 1932" (a tab, not a map; never present a drawing as a real map).
-// - CalendarTile: tear-off date tile that flips (13 NOV -> DEC).
+// - CalendarTile: tear-off date tile that flips between pages (Case #001: NOV 13 -> DEC 10).
 import React from "react";
 import { interpolate, useCurrentFrame, useVideoConfig, Easing } from "remotion";
 import { colors, fonts, palette } from "../theme";
@@ -58,7 +58,7 @@ export const Crate1932: React.FC<{
           {`${fmt(rounds)} RDS`}
         </text>
         <text x={0} y={-H + 160} textAnchor="middle" fontFamily={fonts.mono} fontWeight={800} fontSize={22} fill={STENCIL} letterSpacing={3}>
-          .303 · 1932
+          1932
         </text>
         {/* lid, hinged at the back edge */}
         <g transform={`translate(${-150 - 20 * open} ${-H - 70 * open}) rotate(${-14 * open} 0 0)`}>
@@ -234,7 +234,7 @@ export const CalendarTile: React.FC<{
         <div style={{ background: colors.stamp, color: colors.paper, fontFamily: fonts.mono, fontWeight: 800, fontSize: 40 * scale, padding: `${4 * scale}px 0`, borderBottom: `${5 * scale}px solid ${colors.ink}` }}>
           {cur.top}
         </div>
-        <div style={{ fontFamily: fonts.display, fontWeight: 800, fontSize: 104 * scale, lineHeight: 1.2, color: colors.ink }}>{cur.big}</div>
+        <div style={{ fontFamily: fonts.display, fontWeight: 800, fontSize: (cur.big.length > 2 ? 78 : 104) * scale, lineHeight: 1.55, color: colors.ink }}>{cur.big}</div>
       </div>
     </div>
   );
