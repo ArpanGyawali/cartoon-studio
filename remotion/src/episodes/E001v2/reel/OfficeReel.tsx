@@ -130,7 +130,7 @@ const Sure: React.FC = () => {
       poseKeys={keys}
       mouth={mouthAt(f, fps)}
       brows={f >= M.s14 && f < M.s15 ? "worried" : undefined}
-      hits={[G.buzz, G.cloudPop]}
+      hits={[G.buzz, G.withdrawn1, G.withdrawn2, L.S03.start + 28, G.cloudPop]}
       curlProud={proud}
       curlWilt={wilt}
       glassesDrop={f >= M.s14 && f < M.s15 ? 8 : f >= G.caughtOut ? 12 * sp(f, G.caughtOut, "pop") : 0}

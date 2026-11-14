@@ -47,11 +47,14 @@ type PoseDef = {
   eyeScale: number;
   brows: BrowShape;
   mouth: MouthShape;
+  /** Extra tilt of the name badge (caught out: it hangs crooked). */
+  badgeTilt?: number;
 };
 
-type SurePose = Omit<PoseDef, "frontBend" | "backBend" | "frontElbow" | "backElbow"> & {
+type SurePose = Omit<PoseDef, "frontBend" | "backBend" | "frontElbow" | "backElbow" | "badgeTilt"> & {
   frontElbow: Pt;
   backElbow: Pt;
+  badgeTilt: number;
 };
 
 const DEFS: Record<SurePoseName, PoseDef> = {
@@ -71,7 +74,7 @@ const DEFS: Record<SurePoseName, PoseDef> = {
   caughtOut: {
     lean: 6, squash: 0.9, headTilt: 6, sink: 18,
     frontHand: pt(82, -50), backHand: pt(46, -64), frontBend: 1, backBend: 1,
-    frontFinger: 0, backFinger: 0, curlDroop: 78, tieFlip: -72, lid: 0, eyeScale: 1.18, brows: "worried", mouth: "F",
+    frontFinger: 0, backFinger: 0, curlDroop: 78, tieFlip: -72, lid: 0, eyeScale: 1.18, brows: "worried", mouth: "F", badgeTilt: 16,
   },
   // back arm straight out to the right, front hand on hip, leans in
   point: {
@@ -109,12 +112,13 @@ const DEFS: Record<SurePoseName, PoseDef> = {
 };
 
 const resolve = (d: PoseDef): SurePose => {
-  const { frontBend = 1, backBend = 1, frontElbow, backElbow, ...rest } = d;
+  const { frontBend = 1, backBend = 1, frontElbow, backElbow, badgeTilt = 0, ...rest } = d;
   const o = pt(0, 0);
   const fik = ik2(o, d.frontHand, UPPER, FORE, frontBend);
   const bik = ik2(o, d.backHand, UPPER, FORE, backBend);
   return {
     ...rest,
+    badgeTilt,
     frontHand: frontElbow ? d.frontHand : fik.hand,
     backHand: backElbow ? d.backHand : bik.hand,
     frontElbow: frontElbow ?? fik.elbow,
@@ -151,6 +155,7 @@ const blendPose = (a: SurePose, b: SurePose, t: number): SurePose => ({
   tieFlip: lerp(a.tieFlip, b.tieFlip, t),
   lid: clamp01(lerp(a.lid, b.lid, t)),
   eyeScale: lerp(a.eyeScale, b.eyeScale, t),
+  badgeTilt: lerp(a.badgeTilt, b.badgeTilt, t),
   brows: t < 0.5 ? a.brows : b.brows,
   mouth: t < 0.5 ? a.mouth : b.mouth,
 });
@@ -329,7 +334,34 @@ export type MrSureProps = RigPlacement & {
   handTap?: number;
   /** Something in the front hand. "mug" = his #1 mug (pairs with the "sip" pose). */
   holding?: "mug";
+  /** The clip-on name badge on his chest ("MR. SURE / never wrong* / *so far"). On by default. */
+  badge?: boolean;
 };
+
+/**
+ * His name badge, in torso space: clipped to the shirt on the chest, left of the tie. The text is
+ * big enough to read at phone size in the medium office shots. Swings from the clip on impacts.
+ */
+const NameBadge: React.FC<{ angle: number }> = ({ angle }) => (
+  <g transform={`translate(-38 -362) rotate(${angle})`}>
+    {/* red clip at the top, the pivot */}
+    <rect x={-13} y={-12} width={26} height={18} rx={4} {...inked(palette.stamp, 3.5)} />
+    <rect x={-6} y={-6} width={12} height={5} rx={2} fill={palette.paper} />
+    <g transform="translate(0 6)">
+      <rect x={-72} y={0} width={144} height={76} rx={10} {...inked(palette.paper, 4.5)} />
+      <text x={0} y={30} textAnchor="middle" fontFamily={fonts.display} fontWeight={800} fontSize={30} fill={palette.ink} letterSpacing={-0.5}>
+        MR. SURE
+      </text>
+      <path d="M -56 38 L 56 38" stroke={palette.stamp} strokeWidth={3} strokeLinecap="round" />
+      <text x={0} y={57} textAnchor="middle" fontFamily={fonts.display} fontWeight={800} fontSize={16} fill={palette.ink}>
+        never wrong*
+      </text>
+      <text x={0} y={71} textAnchor="middle" fontFamily={fonts.display} fontWeight={600} fontSize={8.5} fill={palette.ink} opacity={0.8}>
+        *so far
+      </text>
+    </g>
+  </g>
+);
 
 const BOUNDS: [number, number, number, number] = [-320, -820, 640, 850];
 /** Height of Mr. Sure in rig units (ground to top of curl), for sizing. */
@@ -357,6 +389,7 @@ export const MrSure: React.FC<MrSureProps> = ({
   glint = 0,
   handTap = 0,
   holding,
+  badge = true,
   ...placement
 }) => {
   const frame = useCurrentFrame();
@@ -503,6 +536,8 @@ export const MrSure: React.FC<MrSureProps> = ({
           </g>
 
           <Arm shoulder={FRONT_SHOULDER} elbow={p.frontElbow} hand={pt(p.frontHand.x, p.frontHand.y - Math.abs(Math.sin(frame * 0.45)) * handTap)} finger={p.frontFinger} />
+          {/* name badge: over the arm so it always reads; swings from its clip with the tie and curl */}
+          {badge ? <NameBadge angle={-6 + p.badgeTilt + boing * 0.55 + lag * 0.5} /> : null}
           {holding === "mug" ? (
             <g transform={`translate(${FRONT_SHOULDER.x + p.frontHand.x} ${FRONT_SHOULDER.y + p.frontHand.y}) rotate(-14)`}>
               <path d="M -4 -40 C -40 -40 -40 4 -4 4" fill="none" stroke={palette.ink} strokeWidth={20} />

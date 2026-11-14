@@ -9,7 +9,7 @@ import { MrSure, MR_SURE_HEIGHT, type SurePoseName } from "../rigs/MrSure";
 import { Proof, PROOF_HEIGHT, PROOF_POSE_NAMES, type ProofPoseName } from "../rigs/Proof";
 import type { RenderMode } from "../rigs/RigFrame";
 
-const SURE_POSES: SurePoseName[] = ["resting", "catchphrase", "caughtOut", "point", "shrug", "tieAdjust"];
+const SURE_POSES: SurePoseName[] = ["resting", "catchphrase", "caughtOut", "point", "shrug", "tieAdjust", "count", "sip"];
 
 type Row = { key: string; label: string; mode: RenderMode; rim: boolean; bg: string; h: number; px98?: boolean };
 
