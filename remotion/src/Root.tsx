@@ -7,6 +7,7 @@ import { StoryWorldGallery } from "./compositions/StoryWorldGallery";
 import { Case001 } from "./episodes/E001/Case001";
 import { Case001v2Storyboard, STORYBOARD_FRAMES } from "./episodes/E001v2/Storyboard";
 import { Case001v2, CASE001V2_FRAMES } from "./episodes/E001v2/reel/Case001v2";
+import { Case001v2Cover } from "./episodes/E001v2/Cover";
 
 // Default format: 1080x1920 at 30 fps (reels). Long videos: 1920x1080 at 30 fps.
 export const RemotionRoot: React.FC = () => {
@@ -53,6 +54,7 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
       <Folder name="Case001v2">
+        <Still id="Case001v2Cover" component={Case001v2Cover} width={1080} height={1920} defaultProps={{ guides: false }} />
         <Composition
           id="Case001v2"
           component={Case001v2}

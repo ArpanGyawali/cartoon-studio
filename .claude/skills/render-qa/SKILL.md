@@ -18,3 +18,6 @@ description: Render an episode and check it before posting: safe zones, caption 
 - Copy remotion/scripts/qa_case001v2.py as the per-episode QA script; it already checks captions, frame-0 question, holds, safe area, still-shot, loudness/peak/linear mode, placeholder audio and office share.
 - Also check voice distinctness (median pitch per speaker) and that Proof's verdict matches confirmed claims.
 - The human review always includes every on-screen string with timestamps against sources.md, plus stills of each scene start.
+- Cover: render a cover per reel with the reusable ReelCover component (remotion/src/compositions/ReelCover.tsx; example episodes/E001v2/Cover.tsx; script scripts/render-cover-v2.sh). Title is 2 lines max with a short subtitle question, a place/date archive stamp, a CASE #NNN stamp and Mr. Sure peeking in with a GUESS cloud. Check the 3:4 grid crop, a 270 px thumbnail, and no text in the bottom 300 px or right 120 px.
+- Write episodes/NNN/PUBLISH.md from the Case #001 template (per-platform title, caption, cover, settings, AI labels, alt text, pinned comment, first-hour and logging steps).
+

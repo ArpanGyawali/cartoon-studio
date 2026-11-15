@@ -74,6 +74,11 @@ Case #001 (the Great Emu War) took three versions. This file records what made t
 - Mechanical script (template: `remotion/scripts/qa_case001v2.py`): captions ≤ 7 words; question on frame 0; punchline hold 30-45 frames, no caption, silent; caught-out hold 15-20 frames; safe area; still-shot ≤ 75 frames; loudness/peak/linear; every voice line present (no placeholders); office share.
 - Human review: every on-screen string with timestamps, checked against sources.md; stills of each scene start; a final look for clarity and funniness.
 
+## 10b. Cover and publishing
+- Every reel gets a designed cover (ReelCover): the hero image from the hook framed bigger, a 2-line title plus a "Who won?"-style subtitle, a place/date archive stamp, a CASE #NNN stamp, and Mr. Sure peeking in with his badge and a GUESS cloud. It must read at 270 px wide and survive Instagram's 3:4 grid crop.
+- The hook frame carries the same place/date stamp, so apps that only let you pick a frame still get a good cover.
+- PUBLISH.md (template: episodes/001-emu-war/PUBLISH.md) covers all four platforms: posting time, titles, captions, settings, AI labels, alt text, pinned comment, first hour, logging.
+
 ## 11. Infrastructure that bites
 - Everything runs as Slurm jobs. This shell already sits inside an interactive allocation, so `srun` queues behind it: use `sbatch` after clearing the `SLURM_*` variables (`remotion/scripts/slurm.sh` does this).
 - Set `OMP_NUM_THREADS=$SLURM_CPUS_PER_TASK` or Remotion sees 1 CPU.

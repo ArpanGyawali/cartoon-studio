@@ -9,7 +9,7 @@ Everything needed to post on all four platforms. Copy-paste blocks are in code b
 - [ ] Accounts exist with the handle **@AskMrSure** (Instagram, Facebook Page, YouTube, TikTok), each with a profile picture and the bio below.
 - [ ] Files ready on your phone:
   - video `renders/case001v2/case001v2.mp4`
-  - cover `renders/case001v2/cover/cover.jpg`
+  - cover `renders/case001v2/cover/case001v2-cover.jpg`
 
 **Bio (all platforms):**
 ```
@@ -23,7 +23,7 @@ Odd true stories, hand-animated. Every fact sourced.
 
 ## 1. YouTube Shorts
 - **Upload:** YouTube app → + → Short → select the video. It's 81 s, which is fine (Shorts allow up to 3 min).
-- **Cover:** in the app choose a frame. The first frame (question card + "W. AUSTRALIA · 1932") is the best one. If your app offers a custom thumbnail, upload `cover.jpg`.
+- **Cover:** in the app choose a frame. The first frame (question card + "W. AUSTRALIA · 1932") is the best one. If your app offers a custom thumbnail, upload `case001v2-cover.jpg`.
 - **Title:**
 ```
 Australia Sent Machine Guns After Emus. Who Won? | Case #001
@@ -50,7 +50,7 @@ Voices are AI-generated. Animation hand-built.
 - **Pinned comment:** post the block in section 5 and pin it.
 
 ## 2. Instagram Reels
-- **Upload:** + → Reel → select the video. Edit cover → Add from camera roll → `cover.jpg`. Check the profile-grid preview: the title and the emu face must sit inside the crop.
+- **Upload:** + → Reel → select the video. Edit cover → Add from camera roll → `case001v2-cover.jpg`. Check the profile-grid preview: the title and the emu face must sit inside the crop.
 - **Caption:**
 ```
 In 1932, Australia sent machine guns after 20,000 emus. Mr. Sure is sure he knows who won. 🪖🐦
@@ -73,14 +73,14 @@ Cartoon: an emu stares down a 1932 machine gun in a wheat field. A clerk named M
 - **First comment:** post the section 5 block and pin it.
 
 ## 3. Facebook Reels (the Page, not your personal profile)
-- **Upload:** Page → Reel → video → cover `cover.jpg`.
+- **Upload:** Page → Reel → video → cover `case001v2-cover.jpg`.
 - **Caption:** the same as Instagram.
 - **AI label:** on, if offered.
 - **Pinned comment:** section 5.
 
 ## 4. TikTok
 - **Upload:** + → Upload → video.
-- **Cover:** "Select cover" → upload `cover.jpg`, or pick frame 0 and add no extra text.
+- **Cover:** "Select cover" → upload `case001v2-cover.jpg`, or pick frame 0 and add no extra text.
 - **Caption** (keywords help TikTok search):
 ```
 The Great Emu War, 1932: Australia sent machine guns after 20,000 emus. Mr. Sure is sure he knows who won. Sources in comments. Voices are AI-generated. #emuwar #history #australia #animation #learnontiktok

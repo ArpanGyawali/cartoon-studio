@@ -14,6 +14,7 @@ import { QuestionCard } from "../../../text/QuestionCard";
 import { CaptionPill, type CaptionWord } from "../../../text/CaptionPill";
 import { GuessCloud } from "../../../text/GuessCloud";
 import { Stamp } from "../../../text/Stamp";
+import { ArchiveStamp } from "../../../text/ArchiveStamp";
 import { PaperGrain } from "../../../text/PaperGrain";
 import { SafeZone } from "../../../lib/SafeZone";
 import { colors, fonts } from "../../../theme";
@@ -218,6 +219,10 @@ export const Case001v2: React.FC<Case001v2Props> = ({ showSafeZone }) => {
     <AbsoluteFill style={{ backgroundColor: colors.night }}>
       <StoryScreen office={<Office />} story={<Story />} pushes={PUSHES} pulls={PULLS} screen={screenRectAt(frame)} startIn />
       <Captions />
+      {/* hook: place/date archive tag under the question card (not a caption) */}
+      <Sequence durationInFrames={M.s2} layout="none" name="hook stamp tag">
+        <ArchiveStamp text="W. AUSTRALIA · 1932" x={310} y={600} size={28} rotate={-4} />
+      </Sequence>
       <Sequence from={G.cloudBack} durationInFrames={TOTAL - G.cloudBack} layout="none" name="guess cloud returns and pops">
         <CloudReturn />
       </Sequence>
