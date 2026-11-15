@@ -42,6 +42,11 @@ Scientific American: https://www.scientificamerican.com/blog/running-ponies/the-
 Voices are AI-generated. Animation hand-built.
 #shorts #history #emuwar
 ```
+- **Tags** (YouTube Studio → Details → Show more → Tags; the phone app may not show this field). YouTube says tags play only a minimal role except for misspellings, so keep them short and on-topic:
+```
+emu war, great emu war, the emu war, emu war 1932, emus, emu wars, australia emu war, australian history, history facts, funny history, animated history, cartoon, ask mr sure
+```
+- **Hashtags:** these matter more than tags. Keep the three already at the end of the description (#shorts #history #emuwar); don't add a long hashtag list.
 - **Settings:**
   - Altered or synthetic content: **No**. It's a cartoon; nothing realistic.
   - Made for kids: **No**.
@@ -62,6 +67,7 @@ Voices are AI-generated.
 
 #history #emuwar #australia #animation #funfacts
 ```
+- Instagram has no tag field: 3-5 relevant hashtags in the caption (as above) are enough. Keyword-rich caption text helps Instagram search more than piles of hashtags.
 - **Audio name:** rename "Original audio" to `Ask Mr. Sure · Case #001`.
 - **Alt text** (Advanced settings → Accessibility):
 ```
@@ -85,6 +91,7 @@ Cartoon: an emu stares down a 1932 machine gun in a wheat field. A clerk named M
 ```
 The Great Emu War, 1932: Australia sent machine guns after 20,000 emus. Mr. Sure is sure he knows who won. Sources in comments. Voices are AI-generated. #emuwar #history #australia #animation #learnontiktok
 ```
+- TikTok has no tag field: the caption words and hashtags do that job. "emu war", "1932" and "Australia" are already in the caption, which helps TikTok search.
 - **Settings:**
   - Content disclosure → **AI-generated content: on**.
   - Comments: on. Duet/Stitch: on (stitches bring reach).
