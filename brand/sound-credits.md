@@ -32,6 +32,7 @@ Good sources: Freesound filtered to `license:"Creative Commons 0"`, Kenney audio
 | remotion/public/sfx/v2_clang.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `clang()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
 | remotion/public/sfx/v2_flutter.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `flutter()`); Case #001 v2 | ours | n/a (synthesised, no third-party audio) |
 | remotion/public/sfx/v2_gun_cock.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `gun_cock()`); Case #001 v2 hook | ours | n/a (synthesised, no third-party audio) |
+| remotion/public/sfx/v2_plink.wav | original, made with numpy/scipy (script remotion/scripts/make_sfx_v2.py, `plink()`); Case #001 v2 hook | ours | n/a (synthesised, no third-party audio) |
 
 Kit notes: every file above is 48 kHz mono 24-bit WAV, peak -3.0 dBFS, high-passed (110-300 Hz) for phone speakers. Rebuild with `python3 assets/sfx/make_sfx.py` (deterministic); spectrograms and measurements land in assets/sfx/_qc/. The cat_chirp source is Freesound's 128 kbps preview, not the lossless original (the original needs a Freesound login, which we do not use); it is the same CC0 recording.
 

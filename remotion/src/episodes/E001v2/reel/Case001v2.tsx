@@ -151,6 +151,7 @@ const VOICE: LineId[] = ["N00", "S01", "P01", "N03", "N04", "N05", "N07", "N08",
 type Sfx = { at: number; src: string; v: number };
 export const SFX: Sfx[] = [
   { at: G.cock, src: "v2_gun_cock", v: 0.75 },
+  { at: G.droop, src: "v2_plink", v: 0.55 }, // the stalk plugs the muzzle
   { at: 0, src: "v2_wind", v: 0.1 }, // very low under the voice
   { at: G.sniff, src: "tick_soft", v: 0.35 },
   { at: G.sniff + 5, src: "tick_soft", v: 0.35 },
@@ -221,7 +222,7 @@ export const Case001v2: React.FC<Case001v2Props> = ({ showSafeZone }) => {
       <StoryScreen office={<Office />} story={<Story />} pushes={PUSHES} pulls={PULLS} screen={screenRectAt(frame)} startIn />
       <Captions />
       {/* hook: place/date archive tag under the question card (not a caption) */}
-      <Sequence durationInFrames={M.s2} layout="none" name="hook stamp tag">
+      <Sequence durationInFrames={PULLS[0].at} layout="none" name="hook stamp tag">
         <ArchiveStamp text="W. AUSTRALIA · 1932" x={330} y={608} size={39} rotate={-4} />
       </Sequence>
       <Sequence from={G.cloudBack} durationInFrames={TOTAL - G.cloudBack} layout="none" name="guess cloud returns and pops">

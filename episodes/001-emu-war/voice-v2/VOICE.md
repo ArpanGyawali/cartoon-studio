@@ -242,15 +242,29 @@ the 6 listed in `proof_picks.json`). `python3 proof_sure.py finalize proof_picks
 re-runs the shifts from `final/orig/` (idempotent) and re-masters the takes.
 
 ## N00: the spoken hook (15 Nov 2026)
-Script: `n00.py` (render / score / finalize). **Nobody has listened yet**: the pick is from ASR plus acoustic features.
+Script: `n00.py` (render / score / finalize / adopt_b). **The final is N00_b, chosen by the creator after listening:** it
+says "emus" correctly (EE-myooz). The ASR-ranked first pick (seed 808, two calls) said "emus" wrong. It shipped briefly
+and is kept as `final/orig/N00_v1_badpron.wav`.
 Scene 1, "Machine guns... versus emus. Who won?". Same narrator chain as N03-N26: Chatterbox standard model from
 `ref_narrator_bm_fable.wav` through `tts.py`'s `synth()` (ref guard unchanged), mastered with `voice_pipeline.master()`,
 then `proof_sure.pitch_shift()` at -1.5 st, alpha 0.5 (formants -0.75 st).
 
 | File | Take | Settings | WER | Speech | File | Beat after "guns" | "won" vs "who" |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| N00 | two calls "Machine guns." + 0.10 s + "Versus emus, who won?", seed 808 | lively 0.60 / 0.45 / 0.80 | 0 | 2.36 s | 2.50 s | 0.42 s | +5.5 st |
-| N00_b (alternate) | one call "Machine guns... versus emus, who won?", seed 606 | lively 0.60 / 0.45 / 0.80 | 0 | 2.62 s | 3.17 s | none | about flat (pitch estimate noisy) |
+| **N00 (final) = takes/N00_b** | one call "Machine guns... versus emus, who won?", seed 606 | lively 0.60 / 0.45 / 0.80 | 0 (see below) | 2.61 s | 3.17 s | none | falls (pitch estimate noisy) |
+| N00_v1_badpron = takes/N00_a | two calls "Machine guns." + 0.10 s + "Versus emus, who won?", seed 808 | lively 0.60 / 0.45 / 0.80 | 0 | 2.36 s | 2.50 s | 0.42 s | +5.5 st; **"emus" mispronounced** (creator) |
+
+- **The final N00.** `takes/N00_b.wav` is the unshifted master. It is copied to `final/orig/N00.wav`, and the narrator shift
+  (-1.5 st, alpha 0.5, `proof_sure.pitch_shift`) gives `final/N00.wav` (measured -1.2 st; 126 -> 117 Hz). About 0.5 s
+  of the 3.17 s file is a quiet decay after "won", which the editor can overlap. It has no beat after "Machine guns"
+  and no rise on "won": the creator chose it for the pronunciation.
+- **WER after the shift is borderline on "versus".** Decoded in memory (soxr to 16 kHz, as in round 3's shift trials),
+  the shipped audio gives "machine guns versus emus who won" (WER 0). Decoded from the WAV, faster-whisper writes "vs"
+  for the same audio. The unshifted file and the other shift settings (alpha 1 / 0, -1.0 st) also give "versus". It is
+  the same kind of borderline call as N09's "rabid/rabbit". The standard narrator shift was kept so N00 matches N03-N26.
+- **A respelling round was stopped** when the creator chose N00_b: "ee-mews", "ee-myooz" and "eemews", 12 CPU renders
+  (job 35106706, scoring 35106707). None was clean (Whisper wrote "vs" every time), and the takes are deleted.
+  The respelling rule for future TTS text is in `voice/SETUP.md`.
 
 - 54 renders: round 1 had 24 (setup 0.50 / 0.50 / 0.80 and lively, seeds 101-606, one call or two calls with a 0.20 s
   gap; GPU job). Round 2 had 30 (the 0.10 s gap with "Machine guns..." or "Machine guns.", plus a comma variant, at
@@ -258,14 +272,12 @@ then `proof_sure.pitch_shift()` at -1.5 st, alpha 0.5 (formants -0.75 st).
 - **"versus" was the blocker.** Whisper wrote "vs" in most takes, and also "verses", "presses" and "Bryce's". Those
   takes were all rejected. As before, the ellipsis in a single call gives no pause. A bare "Machine guns..." call
   sometimes added "Heh" or "Her".
-- **Needs ears:** the beat is 0.40-0.44 s, longer than the 0.15-0.25 s that was asked for. The trim margins and the decay
-  after "guns." add to the 0.10 s gap. Check whether it sounds punchy or halting. N00_b is the smooth fallback with
-  no beat. Also check that "versus" is clearly "versus". The shifted file's median f0 is 93 Hz, which matches the
-  narrator's 95 Hz.
+- **Needs ears:** check that "versus" is clearly "versus" in the shifted final.
 - Files: `final/N00.wav` (shifted), `final/orig/N00.wav`, `takes/N00_{a,b}.wav`, a copy in
   `remotion/public/episodes/001v2/voice/`, and both manifests (order 1, so the later lines moved down one).
   Two raw takes are kept in `$CV/ep001v2/n00/` (52 pruned). The scores for all 54 are in `$CV/ep001v2/n00/scores.json`.
 - Slurm: 35105700 round 1 renders (gpu-a100-short, 1 min 25 s); 35105874 round 1 scoring (sapphire, 1 min 59 s);
   35105894 / 35105895 round 2 on GPU (cancelled while queued); 35105903 round 2 renders on CPU (sapphire, 32 CPUs,
   4 min 53 s); 35105904 scoring (sapphire, 3 min 19 s); 35106046 finalise, shift, manifests, ASR check, prune
-  (sapphire, 1 min 13 s).
+  (sapphire, 1 min 13 s); 35106706 / 35106707 respelling renders and scoring (stopped round, deleted);
+  35106749 adopt N00_b: shift, manifests (sapphire, 29 s); 35106780 shift-setting ASR check (sapphire, 1 min 03 s).

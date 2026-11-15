@@ -1581,7 +1581,8 @@
   "rise_all": 5.4,
   "f0": 106.9,
   "flat_hi": -17.0,
-  "pen": 0.24
+  "pen": 0.24,
+  "rejected": "creator: 'emus' mispronounced; shipped briefly, kept as final/orig/N00_v1_badpron.wav"
  },
  "N00_b": {
   "source": "N00__one__lively__s606.wav",
@@ -1610,6 +1611,7 @@
   "rise_all": 1.75,
   "f0": 125.7,
   "flat_hi": -17.34,
-  "pen": 0.516
+  "pen": 0.516,
+  "chosen": "final N00 (creator, pronunciation of 'emus')"
  }
 }

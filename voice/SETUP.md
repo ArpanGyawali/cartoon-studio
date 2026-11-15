@@ -87,3 +87,19 @@ Results: `voice/audition/RESULTS.md`.
   (uv fetched setuptools from PyPI there), so the offline fallback is not needed today.
 - `gpu-a100` had a queue estimate of more than a day, so the audition job was submitted to
   `gpu-a100,gpu-a100-short` (same A100 nodes class, 4 h limit), whichever starts first.
+
+## Respelling tricky words in TTS text
+Chatterbox takes plain text only, with no phoneme or SSML input. It guesses how to say rare words, and sometimes guesses
+wrong. In Case #001 v2 it said "emus" wrong. Write the respelled form in the text sent to `tts.py`, and keep the real
+spelling in the script, captions and manifests (`text`). Record the respelled form as `tts_text` in the manifest entry.
+
+**Rule:** always write "emu" as **"ee-mew"** and "emus" as **"ee-mews"** in TTS text.
+
+| Word | Say | TTS text | Notes |
+| --- | --- | --- | --- |
+| emu | /ˈiː.mjuː/ EE-myoo | ee-mew | |
+| emus | /ˈiː.mjuːz/ EE-myooz | ee-mews | Case #001 N00: the seed-808 take said it wrong. A respelling round was stopped untested by ear (see `episodes/001-emu-war/voice-v2/VOICE.md`, N00) |
+
+Add a row whenever a word needs a respelling. Whisper usually writes the real spelling back, so the ASR scoring should
+treat the respelled forms as correct (as `n00.py`'s `norm_asr` does). ASR can't tell you whether the vowel is right: no
+phoneme recogniser is cached offline (`$HF_HOME` has only Kokoro, Chatterbox and faster-whisper), so a person has to listen.

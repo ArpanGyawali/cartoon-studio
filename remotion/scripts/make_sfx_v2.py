@@ -193,6 +193,14 @@ def gun_cock():
     return out
 
 
+def plink():
+    """A tiny pitched pluck with a sagging bend: the wheat stalk plugging the muzzle and drooping."""
+    n = t(0.35)
+    f = 1700 * (0.72 ** (n / 0.35))
+    x = (sine(f) + 0.4 * sine(2.01 * f)) * np.exp(-n / 0.07) * np.minimum(1, n / 0.002)
+    return x
+
+
 def flutter():
     n = t(0.9)
     am = 0.5 + 0.5 * np.sin(2 * np.pi * 16 * n)
@@ -216,3 +224,4 @@ if __name__ == "__main__":
     write("clang", clang(), 300)
     write("flutter", flutter(), 800)
     write("gun_cock", gun_cock(), 400)
+    write("plink", plink(), 600)

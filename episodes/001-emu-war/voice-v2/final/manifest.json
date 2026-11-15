@@ -10,11 +10,11 @@
    "scene": 1,
    "speaker": "narrator",
    "text": "Machine guns... versus emus. Who won?",
-   "duration": 2.5,
-   "speech": 2.36,
+   "duration": 3.17,
+   "speech": 2.61,
    "pitch_shift_st": -1.5,
    "formant_shift_st": -0.75,
-   "note": "spoken hook; pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
+   "note": "spoken hook; take N00_b (one call, lively, seed 606), chosen by the creator for the 'emus' pronunciation; pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in final/orig/N00.wav, the mispronounced v1 pick in final/orig/N00_v1_badpron.wav"
   },
   {
    "order": 2,

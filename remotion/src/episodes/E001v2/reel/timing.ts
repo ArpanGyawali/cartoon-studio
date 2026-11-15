@@ -43,7 +43,7 @@ type SceneMark = `s${number}` | "s7b" | "s13b" | "s13c" | "end";
 const STEPS: Step[] = [
   { mark: "s1" }, // hook: gun-cock click on frame 0, the standoff, question card
   { line: "N00", gap: 3 }, // NARRATOR: "Machine guns... versus emus. Who won?" (after the click)
-  { wait: 5 }, // ~0.15 s: the plug lands just after "Who won?"
+  { wait: -4 }, // +6 frames full-frame hold on the plug before the pull. N00_b ends on ~0.45 s of near-silent tail: scene 2 overlaps it (speech ends 2.70 s into the file)
   { mark: "s2" }, // pull out to the office
   { line: "S01", gap: 3 }, // "Easy. The army."  (tie adjust starts at s2 = anticipation)
   { line: "P01", gap: 8 }, // PROOF: "He's sure. Let's check the file." (wrong buzz sits in this gap)
@@ -167,8 +167,8 @@ export const G = {
   // 1 hook: click + barrel jiggle on f0; the emu leans in, sniffs the barrel under the voice,
   // and the stalk droops into the muzzle just after "Who won?"
   cock: 0,
-  sniff: L.N00.start + Math.round(L.N00.frames * 0.45),
-  droop: L.N00.end - 2,
+  sniff: at("N00", 1.1), // the small dip mid-line (waveform 0.95-1.15 s)
+  droop: at("N00", 2.72), // just after "won" (speech offset 2.70 s)
   // 2 guess
   tieAdjust: M.s2 + 2,
   easy: L.S01.start + 3,
@@ -256,7 +256,7 @@ export const G = {
 // ---------------------------------------------------------------- captions (shown while their line plays)
 export type Caption = { from: number; to: number; text: string; kind: "fact" | "guess" | "question"; active?: string; /** pill centre y (default: bottom of the safe area) */ y?: number };
 export const CAPTIONS: Caption[] = [
-  { from: 0, to: M.s2 + 2, text: "Machine guns vs. emus. Who won?", kind: "question" },
+  { from: 0, to: M.s2 - 4, text: "Machine guns vs. emus. Who won?", kind: "question" }, // until the pull starts
   { from: G.cloudIn, to: G.proofToCamera, text: "The army. Easy.", kind: "guess" },
   { from: L.N04.start, to: L.N05.end, text: "Ex-soldiers. Wheat farms.", kind: "fact", active: "Ex-soldiers." },
   { from: L.N07.start, to: L.N07.end + 2, text: "The help never came.", kind: "fact", active: "never" },
