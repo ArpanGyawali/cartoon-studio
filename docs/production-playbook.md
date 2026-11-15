@@ -11,7 +11,7 @@ Case #001 (the Great Emu War) took three versions. This file records what made t
 | v2 final (81 s) | Proof speaks the handover and the verdict; pitch-separated voices; MR. SURE name badge | Approved |
 
 ## 2. The format that works
-1. **Hook (0-1.5 s):** question card (≤ 7 words) over the strangest story-world image, with one tiny gag (the emu plugs the gun barrel with its stalk).
+1. **Hook (0-2.5 s):** question card (≤ 7 words) over the strangest story-world image, plus a place/date stamp, **and the narrator speaks the question** ("Machine guns... versus emus. Who won?"). Silent hooks lose sound-on viewers. Add one tiny gag under it (the emu plugs the gun barrel with its stalk).
 2. **Guess (about 2-4 s):** Mr. Sure's confident wrong answer in a **GUESS thought cloud**, then **Proof's handover** in her own voice ("He's sure. Let's check the file."), side-eyeing him.
 3. **Story (most of the reel):** the narrator tells the true chain (context → problem → attempt → complications → outcome), each step a full-frame story-world scene with its own gag. Mr. Sure interrupts at most twice (office cut, about 2 s each).
 4. **Reveal:** a primary-source moment if there is one (the Hansard "No.").
