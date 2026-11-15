@@ -9,3 +9,4 @@ description: Read analytics/log.csv and the numbers the creator provides, then r
 3. Compare against the account's own median, by pillar, format, hook type, opening device, anchor type and length bucket. Do not use other channels as benchmarks.
 4. Report: the best and worst reel and why (hook, payoff, length, topic), which pillar is winning on follows, and three concrete changes for next week.
 5. Never invent a number. Missing data is reported as missing.
+6. Posting slot test: compare the US/UK/CA/AU share and the 72 h views between slot A (22:45 Kathmandu, UK evening / US lunch) and slot B (about 06:00 Kathmandu, US evening) from the analytics notes. Once each slot has 3 or more reels, or the platforms show audience active times, recommend one slot.

@@ -17,7 +17,11 @@ He's sure. He's just not right. 🐈
 Odd true stories, hand-animated. Every fact sourced.
 ```
 
-**When to post (starting guess; weekly-report will refine it from your numbers):** the target is UK evening / US lunchtime, i.e. **17:00-18:00 UK = 12:00-13:00 US Eastern = 22:45-23:45 Kathmandu**. Post all four within the same hour.
+**When to post (US/UK focus; times in Kathmandu, Nov-Mar):**
+- **A (recommended): 22:45-23:45**, which is UK 17:00-18:00 and US 12:00-13:00 ET.
+- **B: 05:45-07:45 next morning**, which is US 19:00-21:00 ET prime time. Schedule it the night before (YouTube Studio Schedule; Meta Business Suite for Instagram/Facebook; TikTok desktop scheduler).
+- Avoid 19:00-22:00 Kathmandu (India prime time): the first wave of viewers would skew Indian.
+- Alternate A and B over the first 6 reels and log the slot in analytics notes. weekly-report compares the US/UK/CA/AU share by slot. When the US and UK move their clocks forward (late March), both slots move 1 h earlier.
 
 ---
 
