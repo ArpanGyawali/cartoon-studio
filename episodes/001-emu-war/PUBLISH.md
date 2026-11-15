@@ -22,7 +22,7 @@ Odd true stories, hand-animated. Every fact sourced.
 ---
 
 ## 1. YouTube Shorts
-- **Upload:** YouTube app → + → Short → select the video. It's 81 s, which is fine (Shorts allow up to 3 min).
+- **Upload:** YouTube app → + → Short → select the video. It's 82 s, which is fine (Shorts allow up to 3 min).
 - **Cover:** in the app choose a frame. The first frame (question card + "W. AUSTRALIA · 1932") is the best one. If your app offers a custom thumbnail, upload `case001v2-cover.jpg`.
 - **Title:**
 ```
@@ -109,7 +109,7 @@ Links aren't clickable in Instagram and TikTok comments. That's fine: they show 
 
 ## 7. Log the numbers (72 h and 7 days)
 Add one row per platform to `analytics/log.csv`, or paste the numbers to Claude and say "add this to the log":
-- case 1, title "The Great Emu War", pillar history, format case-file, hook_type question, opening_device standoff, payoff_kind visual pop-back, anchor_type animal, proof_reaction verdict+tally, length_s 81
+- case 1, title "The Great Emu War", pillar history, format case-file, hook_type question, opening_device standoff, payoff_kind visual pop-back, anchor_type animal, proof_reaction verdict+tally, length_s 82
 - plus views, the 3-second hold (YouTube "Stayed to watch" / Instagram skip rate), average % viewed, reach, sends/shares, likes, follows, the US/UK/CA/AU share, and hours to make.
 
 ## 8. Next case tease

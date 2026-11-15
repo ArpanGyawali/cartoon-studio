@@ -1547,5 +1547,69 @@
    0.38,
    0.41
   ]
+ },
+ "N00_a": {
+  "source": "N00__two10s__lively__s808.wav",
+  "seconds": 2.5,
+  "gain_db": -0.5,
+  "text": "Machine guns... versus emus. Who won?",
+  "var": "two10s",
+  "segments": [
+   [
+    "Machine guns.",
+    0.1
+   ],
+   [
+    "Versus emus, who won?",
+    0
+   ]
+  ],
+  "setting": "lively",
+  "exaggeration": 0.6,
+  "cfg_weight": 0.45,
+  "temperature": 0.8,
+  "seed": 808,
+  "model": "std",
+  "asr": "machine guns, versus emus who won",
+  "wer": 0.0,
+  "dur": 2.34,
+  "beat_asr": 0.44,
+  "pauses": [
+   0.4
+  ],
+  "rise_who": 5.6,
+  "rise_all": 5.4,
+  "f0": 106.9,
+  "flat_hi": -17.0,
+  "pen": 0.24
+ },
+ "N00_b": {
+  "source": "N00__one__lively__s606.wav",
+  "seconds": 3.17,
+  "gain_db": 0.9,
+  "text": "Machine guns... versus emus. Who won?",
+  "var": "one",
+  "segments": [
+   [
+    "Machine guns... versus emus, who won?",
+    0
+   ]
+  ],
+  "setting": "lively",
+  "exaggeration": 0.6,
+  "cfg_weight": 0.45,
+  "temperature": 0.8,
+  "seed": 606,
+  "model": "std",
+  "asr": "Machine guns versus emus who won",
+  "wer": 0.0,
+  "dur": 2.62,
+  "beat_asr": 0.0,
+  "pauses": [],
+  "rise_who": 1.7,
+  "rise_all": 1.75,
+  "f0": 125.7,
+  "flat_hi": -17.34,
+  "pen": 0.516
  }
 }

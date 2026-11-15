@@ -8,7 +8,7 @@ import { R01Hook } from "./reel/StoryReelA";
 
 /** Emu face ~ (350, 1175) and muzzle ~ (486, 1163) in the hook frame: scale about them, move up-centre. */
 const CloseStandoff: React.FC = () => (
-  <AbsoluteFill style={{ transformOrigin: "420px 1170px", scale: "1.9", translate: "60px -150px" }}>
+  <AbsoluteFill style={{ transformOrigin: "420px 1170px", scale: "1.9", translate: "60px 40px" }}>
     {/* frame 62 of the hook: the stalk is plugged in the muzzle and drooping (Freeze does not apply in a Still) */}
     <Sequence from={-62} layout="none">
       <R01Hook />

@@ -2,7 +2,7 @@
 // Every component runs on its own Sequence-local frame; gag frames come from timing.ts (G, M).
 // Honesty: no emu is shot or hurt (the rifle shot only scatters them); the Minister is generic.
 import React from "react";
-import { AbsoluteFill, Easing, random, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, random, Sequence, useCurrentFrame } from "remotion";
 import { colors, palette } from "../../../theme";
 import { WheatField1932 } from "../../../sets/WheatField1932";
 import { MinistryOffice } from "../../../sets/Interior1932";
@@ -36,13 +36,25 @@ export const R01Hook: React.FC = () => {
     <WheatField1932
       frontWheat={300}
       rows={[
-        { y: 1760, wheat: 150, content: <TruckDrive keys={[{ at: 0, x: 1180 }]} y={1760} scale={2.4} facing={1} dust={false} crew={1} gunReverse /> },
+        {
+          y: 1760,
+          wheat: 150,
+          content: (
+            // recoil-jiggle on the gun-cock click (f0-8)
+            <AbsoluteFill style={{ translate: `${f < 9 ? Math.sin(f * 2.4) * 9 * (1 - f / 9) : 0}px ${f < 9 ? -Math.abs(Math.sin(f * 2.4)) * 4 * (1 - f / 9) : 0}px` }}>
+              <TruckDrive keys={[{ at: 0, x: 1180 }]} y={1760} scale={2.4} facing={1} dust={false} crew={1} gunReverse />
+            </AbsoluteFill>
+          ),
+        },
         {
           y: 1800,
           wheat: 260,
           content: (
             <AbsoluteFill style={{ translate: `${dx}px 0px`, rotate: `${5 * lean}deg`, transformOrigin: "214px 1800px" }}>
-              <Emu x={214} y={1800} scale={1.05} facing={1} action="chew" stalk={!plugged} lookAt={plugged ? { x: -0.2, y: 0.25 } : { x: 0.9, y: 0.1 }} seed="standoff" lid={0.55} slowBlinks={[G.droop + 10]} />
+              {/* offset 7 frames into its own clock: frame 0 is already mid-chew and starting a slow blink */}
+              <Sequence from={-7} layout="none">
+                <Emu x={214} y={1800} scale={1.05} facing={1} action="chew" stalk={!plugged} lookAt={plugged ? { x: -0.2, y: 0.25 } : { x: 0.9, y: 0.1 }} seed="standoff" lid={0.55} slowBlinks={[5, G.droop + 17]} />
+              </Sequence>
             </AbsoluteFill>
           ),
         },

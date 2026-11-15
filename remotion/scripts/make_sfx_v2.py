@@ -180,6 +180,19 @@ def clang():
     return sum(a * np.sin(2 * np.pi * f * n) * np.exp(-n / d) for f, a, d in [(523, 1, 0.25), (1381, 0.6, 0.15), (2741, 0.35, 0.08), (3920, 0.2, 0.05)])
 
 
+def gun_cock():
+    """Lewis bolt pulled back: a metallic two-stage clack (pull, then catch), body 1-3 kHz for phones."""
+    out = np.zeros(int(0.25 * SR))
+    for start, amp, f0 in [(0.0, 0.8, 1450), (0.09, 1.0, 2250)]:
+        n = t(0.12)
+        ring = sum(a * np.sin(2 * np.pi * f * n) * np.exp(-n / d) for f, a, d in [(f0, 1, 0.022), (f0 * 1.63, 0.6, 0.015), (f0 * 2.71, 0.35, 0.008)])
+        click = bp(rng.standard_normal(len(n)), 1000, 3200) * np.exp(-n / 0.006) * 1.4
+        thunk = np.sin(2 * np.pi * 260 * n) * np.exp(-n / 0.018) * 0.4
+        i = int(start * SR)
+        out[i:i + len(n)] += amp * (ring + click + thunk)
+    return out
+
+
 def flutter():
     n = t(0.9)
     am = 0.5 + 0.5 * np.sin(2 * np.pi * 16 * n)
@@ -202,3 +215,4 @@ if __name__ == "__main__":
     write("chalk", chalk(), 1500)
     write("clang", clang(), 300)
     write("flutter", flutter(), 800)
+    write("gun_cock", gun_cock(), 400)

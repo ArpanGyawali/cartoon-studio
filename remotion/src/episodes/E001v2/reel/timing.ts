@@ -11,7 +11,7 @@ import manifest from "../../../../public/episodes/001v2/voice/manifest.json";
 export const FPS = 30;
 
 export type LineId =
-  | "S01" | "P01" | "N01" | "N02" | "N03" | "N04" | "N05" | "N07" | "N08" | "N09" | "N10" | "N11" | "N12" | "N13"
+  | "N00" | "S01" | "P01" | "N01" | "N02" | "N03" | "N04" | "N05" | "N07" | "N08" | "N09" | "N10" | "N11" | "N12" | "N13"
   | "N14" | "S02" | "N15" | "N16" | "N17" | "N18" | "N19" | "N20" | "N21" | "N22" | "N23" | "N24" | "S03"
   | "N25" | "N26" | "S04" | "P02";
 
@@ -20,7 +20,8 @@ export type LineId =
  * estimates hold their place (no audio plays, the mouth chatters on a placeholder rhythm). When the
  * files land, the manifest durations take over automatically: the retime is this one table.
  */
-const PENDING: Partial<Record<LineId, { duration: number; text: string }>> = {
+const PENDING: Partial<Record<LineId, { duration: number; text: string; speaker?: string }>> = {
+  N00: { duration: 2.2, text: "Machine guns... versus emus. Who won?", speaker: "narrator" },
   P01: { duration: 2.3, text: "He's sure. Let's check the file." },
   P02: { duration: 3.6, text: "Fact check: the army left. Twice. The emus stayed." },
 };
@@ -30,7 +31,7 @@ const durOf = (id: LineId) => {
   if (!l) {
     const p = PENDING[id];
     if (!p) throw new Error(`voice manifest has no ${id}.wav`);
-    return { frames: Math.ceil(p.duration * FPS), text: p.text, speaker: "proof", speech: p.duration, hasFile: false };
+    return { frames: Math.ceil(p.duration * FPS), text: p.text, speaker: p.speaker ?? "proof", speech: p.duration, hasFile: false };
   }
   return { frames: Math.ceil(l.duration * FPS), text: l.text, speaker: l.speaker, speech: l.speech, hasFile: true };
 };
@@ -40,8 +41,9 @@ type SceneMark = `s${number}` | "s7b" | "s13b" | "s13c" | "end";
 
 /** The table. Read top to bottom: it is the reel. */
 const STEPS: Step[] = [
-  { mark: "s1" }, // hook: the standoff, question card, no voice
-  { wait: 46 },
+  { mark: "s1" }, // hook: gun-cock click on frame 0, the standoff, question card
+  { line: "N00", gap: 3 }, // NARRATOR: "Machine guns... versus emus. Who won?" (after the click)
+  { wait: 5 }, // ~0.15 s: the plug lands just after "Who won?"
   { mark: "s2" }, // pull out to the office
   { line: "S01", gap: 3 }, // "Easy. The army."  (tie adjust starts at s2 = anticipation)
   { line: "P01", gap: 8 }, // PROOF: "He's sure. Let's check the file." (wrong buzz sits in this gap)
@@ -162,9 +164,11 @@ export const WHIP = 7;
 // ---------------------------------------------------------------- gag frames (absolute)
 const at = (id: LineId, sec: number) => L[id].start + Math.round(sec * FPS);
 export const G = {
-  // 1 hook: the emu leans in, sniffs the barrel, the stalk droops into the muzzle
-  sniff: 14,
-  droop: 34,
+  // 1 hook: click + barrel jiggle on f0; the emu leans in, sniffs the barrel under the voice,
+  // and the stalk droops into the muzzle just after "Who won?"
+  cock: 0,
+  sniff: L.N00.start + Math.round(L.N00.frames * 0.45),
+  droop: L.N00.end - 2,
   // 2 guess
   tieAdjust: M.s2 + 2,
   easy: L.S01.start + 3,

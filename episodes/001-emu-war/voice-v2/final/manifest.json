@@ -6,6 +6,18 @@
  "lines": [
   {
    "order": 1,
+   "file": "N00.wav",
+   "scene": 1,
+   "speaker": "narrator",
+   "text": "Machine guns... versus emus. Who won?",
+   "duration": 2.5,
+   "speech": 2.36,
+   "pitch_shift_st": -1.5,
+   "formant_shift_st": -0.75,
+   "note": "spoken hook; pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
+  },
+  {
+   "order": 2,
    "file": "S01.wav",
    "scene": 2,
    "speaker": "mr_sure",
@@ -17,7 +29,7 @@
    "note": "pitch-shifted +5.0 st (formants +2.50 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 2,
+   "order": 3,
    "file": "N01.wav",
    "scene": 2,
    "speaker": "narrator",
@@ -28,7 +40,7 @@
    "note": "replaced by P01 (Proof's handover); file kept, not placed in the reel"
   },
   {
-   "order": 3,
+   "order": 4,
    "file": "N02.wav",
    "scene": 2,
    "speaker": "narrator",
@@ -39,7 +51,7 @@
    "note": "replaced by P01 (Proof's handover); file kept, not placed in the reel"
   },
   {
-   "order": 4,
+   "order": 5,
    "file": "P01.wav",
    "scene": 2,
    "speaker": "proof",
@@ -48,7 +60,7 @@
    "speech": 1.83
   },
   {
-   "order": 5,
+   "order": 6,
    "file": "N03.wav",
    "scene": 3,
    "speaker": "narrator",
@@ -60,7 +72,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 6,
+   "order": 7,
    "file": "N04.wav",
    "scene": 3,
    "speaker": "narrator",
@@ -72,7 +84,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 7,
+   "order": 8,
    "file": "N05.wav",
    "scene": 3,
    "speaker": "narrator",
@@ -84,7 +96,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 8,
+   "order": 9,
    "file": "N06.wav",
    "scene": 4,
    "speaker": "narrator",
@@ -96,7 +108,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 9,
+   "order": 10,
    "file": "N07.wav",
    "scene": 4,
    "speaker": "narrator",
@@ -108,7 +120,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 10,
+   "order": 11,
    "file": "N08.wav",
    "scene": 5,
    "speaker": "narrator",
@@ -120,7 +132,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 11,
+   "order": 12,
    "file": "N09.wav",
    "scene": 6,
    "speaker": "narrator",
@@ -132,7 +144,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; borderline ASR: the first check heard 'rabid fences', a re-check of the same setting heard 'rabbit' (listen); original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 12,
+   "order": 13,
    "file": "N10.wav",
    "scene": 6,
    "speaker": "narrator",
@@ -144,7 +156,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 13,
+   "order": 14,
    "file": "N11.wav",
    "scene": 7,
    "speaker": "narrator",
@@ -156,7 +168,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 14,
+   "order": 15,
    "file": "N12.wav",
    "scene": 7,
    "speaker": "narrator",
@@ -168,7 +180,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 15,
+   "order": 16,
    "file": "N13.wav",
    "scene": 8,
    "speaker": "narrator",
@@ -180,7 +192,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 16,
+   "order": 17,
    "file": "N14.wav",
    "scene": 8,
    "speaker": "narrator",
@@ -192,7 +204,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 17,
+   "order": 18,
    "file": "S02.wav",
    "scene": 9,
    "speaker": "mr_sure",
@@ -204,7 +216,7 @@
    "note": "pitch-shifted +5.0 st (formants +2.50 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 18,
+   "order": 19,
    "file": "N15.wav",
    "scene": 10,
    "speaker": "narrator",
@@ -216,7 +228,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 19,
+   "order": 20,
    "file": "N16.wav",
    "scene": 10,
    "speaker": "narrator",
@@ -228,7 +240,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 20,
+   "order": 21,
    "file": "N17.wav",
    "scene": 11,
    "speaker": "narrator",
@@ -240,7 +252,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 21,
+   "order": 22,
    "file": "N18.wav",
    "scene": 11,
    "speaker": "narrator",
@@ -252,7 +264,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 22,
+   "order": 23,
    "file": "N19.wav",
    "scene": 11,
    "speaker": "narrator",
@@ -264,7 +276,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 23,
+   "order": 24,
    "file": "N20.wav",
    "scene": 12,
    "speaker": "narrator",
@@ -276,7 +288,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 24,
+   "order": 25,
    "file": "N21.wav",
    "scene": 12,
    "speaker": "narrator",
@@ -288,7 +300,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 25,
+   "order": 26,
    "file": "N22.wav",
    "scene": 13,
    "speaker": "narrator",
@@ -300,7 +312,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 26,
+   "order": 27,
    "file": "N23.wav",
    "scene": 13,
    "speaker": "narrator",
@@ -312,7 +324,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 27,
+   "order": 28,
    "file": "N24.wav",
    "scene": 13,
    "speaker": "narrator",
@@ -324,7 +336,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 28,
+   "order": 29,
    "file": "S03.wav",
    "scene": 14,
    "speaker": "mr_sure",
@@ -336,7 +348,7 @@
    "note": "pitch-shifted +5.0 st (formants +2.50 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 29,
+   "order": 30,
    "file": "N25.wav",
    "scene": 15,
    "speaker": "narrator",
@@ -348,7 +360,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 30,
+   "order": 31,
    "file": "N26.wav",
    "scene": 15,
    "speaker": "narrator",
@@ -360,7 +372,7 @@
    "note": "pitch-shifted -1.5 st (formants -0.75 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 31,
+   "order": 32,
    "file": "S04.wav",
    "scene": 17,
    "speaker": "mr_sure",
@@ -372,7 +384,7 @@
    "note": "pitch-shifted +5.0 st (formants +2.50 st), duration unchanged; original in episodes/001-emu-war/voice-v2/final/orig/"
   },
   {
-   "order": 32,
+   "order": 33,
    "file": "P02.wav",
    "scene": 17,
    "speaker": "proof",
@@ -382,7 +394,7 @@
   }
  ],
  "voices": {
-  "narrator": "bm_fable, N03-N26 -1.5 st in post",
+  "narrator": "bm_fable, N00 and N03-N26 -1.5 st in post",
   "mr_sure": "am_puck, +5.0 st in post",
   "proof": "af_heart"
  }

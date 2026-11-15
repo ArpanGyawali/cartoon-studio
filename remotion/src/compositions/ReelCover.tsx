@@ -36,7 +36,7 @@ export const ReelCover: React.FC<ReelCoverProps> = ({ title, subtitle, stamp, ca
     <AbsoluteFill style={{ backgroundColor: colors.night, overflow: "hidden" }}>
       <AbsoluteFill>{background}</AbsoluteFill>
       {/* the question card: top of the 3:4 area */}
-      <div style={{ position: "absolute", left: 50, top: 268, width: 860, display: "flex", justifyContent: "center", rotate: "-2deg" }}>
+      <div style={{ position: "absolute", left: 50, top: 392, width: 860, display: "flex", justifyContent: "center", rotate: "-2deg" }}>
         <div
           style={{
             background: colors.lamp,
@@ -57,8 +57,9 @@ export const ReelCover: React.FC<ReelCoverProps> = ({ title, subtitle, stamp, ca
           {subtitle ? <div style={{ fontWeight: 800, fontSize: 64, lineHeight: 1.1, marginTop: 8 }}>{subtitle}</div> : null}
         </div>
       </div>
-      {stamp ? <ArchiveStamp text={stamp} x={330} y={760} size={40} rotate={-6} /> : null}
-      <Stamp variant="case" caseNumber={caseNumber} at={0} x={690} y={1470} rotate={8} size={0.68} />
+      {stamp ? <ArchiveStamp text={stamp} x={455} y={878} size={64} rotate={-3} /> : null}
+      {/* case mark: a tidy small stamp in the clear sky above the title card (inside the 3:4 crop) */}
+      <Stamp variant="case" caseNumber={caseNumber} at={0} x={480} y={316} rotate={-2} size={0.58} />
       {/* Mr. Sure peeking in from the bottom-left corner, waist-up (his legs fall below the frame edge) */}
       <MrSure x={190} y={1870} scale={0.86} pose="catchphrase" curlProud={1} lookAt={{ x: 0.9, y: -0.5 }} breathe={false} blinkSeed="cover-sure" />
       {peekCover ? <AbsoluteFill>{peekCover}</AbsoluteFill> : null}

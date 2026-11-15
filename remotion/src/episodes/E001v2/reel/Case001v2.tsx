@@ -147,10 +147,11 @@ const CountLabel: React.FC = () => (
 );
 
 // ---------------------------------------------------------------- sound
-const VOICE: LineId[] = ["S01", "P01", "N03", "N04", "N05", "N07", "N08", "N09", "N10", "N11", "N12", "N13", "N14", "S02", "N15", "N16", "N17", "N18", "N19", "N20", "N21", "N22", "N23", "N24", "S03", "N25", "N26", "S04", "P02"];
+const VOICE: LineId[] = ["N00", "S01", "P01", "N03", "N04", "N05", "N07", "N08", "N09", "N10", "N11", "N12", "N13", "N14", "S02", "N15", "N16", "N17", "N18", "N19", "N20", "N21", "N22", "N23", "N24", "S03", "N25", "N26", "S04", "P02"];
 type Sfx = { at: number; src: string; v: number };
 export const SFX: Sfx[] = [
-  { at: 0, src: "v2_wind", v: 0.3 },
+  { at: G.cock, src: "v2_gun_cock", v: 0.75 },
+  { at: 0, src: "v2_wind", v: 0.1 }, // very low under the voice
   { at: G.sniff, src: "tick_soft", v: 0.35 },
   { at: G.sniff + 5, src: "tick_soft", v: 0.35 },
   { at: G.droop, src: "pop", v: 0.45 },
@@ -221,7 +222,7 @@ export const Case001v2: React.FC<Case001v2Props> = ({ showSafeZone }) => {
       <Captions />
       {/* hook: place/date archive tag under the question card (not a caption) */}
       <Sequence durationInFrames={M.s2} layout="none" name="hook stamp tag">
-        <ArchiveStamp text="W. AUSTRALIA · 1932" x={310} y={600} size={28} rotate={-4} />
+        <ArchiveStamp text="W. AUSTRALIA · 1932" x={330} y={608} size={39} rotate={-4} />
       </Sequence>
       <Sequence from={G.cloudBack} durationInFrames={TOTAL - G.cloudBack} layout="none" name="guess cloud returns and pops">
         <CloudReturn />
