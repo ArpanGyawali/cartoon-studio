@@ -1,0 +1,1539 @@
+{
+ "case": 3,
+ "fps": 30,
+ "total": 1791,
+ "seconds": 59.7,
+ "version": "v2 (script-v2.2.md)",
+ "note": "frames are global, 30 fps; beats = one full-frame shot each; cues: file = path under public/, level = linear gain before the ~9 dB duck under speech; voice WAVs in public/episodes/003/voice_v2/",
+ "hold": {
+  "from": 1357,
+  "to": 1387
+ },
+ "caught": {
+  "settle": 1744,
+  "next": 1762,
+  "frames": 18
+ },
+ "beats": [
+  {
+   "id": "b01",
+   "scene": 1,
+   "place": "story",
+   "name": "hook: WANTED poster, the convoy, she peeks",
+   "from": 0,
+   "to": 160
+  },
+  {
+   "id": "b02",
+   "scene": 2,
+   "place": "story",
+   "name": "Mr. Sure lunges, hugs the pole (JUST GRAB IT)",
+   "from": 160,
+   "to": 233
+  },
+  {
+   "id": "b03a",
+   "scene": 3,
+   "place": "story",
+   "name": "the yard: a goat? eating the flowers",
+   "from": 233,
+   "to": 322
+  },
+  {
+   "id": "b03b",
+   "scene": 3,
+   "place": "story",
+   "name": "the volunteer checks the photo: SHEEP!",
+   "from": 322,
+   "to": 389
+  },
+  {
+   "id": "b03c",
+   "scene": 3,
+   "place": "story",
+   "name": "Blackbelly close-up, since SEPTEMBER",
+   "from": 389,
+   "to": 495
+  },
+  {
+   "id": "b04",
+   "scene": 4,
+   "place": "story",
+   "name": "Mr. Sure on the fence: SHE'LL COME HOME",
+   "from": 495,
+   "to": 570
+  },
+  {
+   "id": "b05a",
+   "scene": 5,
+   "place": "story",
+   "name": "food bowl: dust cloud (FOOD: FAILED)",
+   "from": 570,
+   "to": 625
+  },
+  {
+   "id": "b05b",
+   "scene": 5,
+   "place": "story",
+   "name": "decoy sheep and a goat as BAIT (BAIT: FAILED)",
+   "from": 625,
+   "to": 716
+  },
+  {
+   "id": "b05c",
+   "scene": 5,
+   "place": "story",
+   "name": "the deputy and the bush (SHERIFF: NO-GO)",
+   "from": 716,
+   "to": 793
+  },
+  {
+   "id": "b06a",
+   "scene": 6,
+   "place": "story",
+   "name": "the event card; her own face pops in",
+   "from": 793,
+   "to": 886
+  },
+  {
+   "id": "b06b",
+   "scene": 6,
+   "place": "story",
+   "name": "by the chicken shop (REPORTED)",
+   "from": 886,
+   "to": 961
+  },
+  {
+   "id": "b06c",
+   "scene": 6,
+   "place": "story",
+   "name": "the drone chases her back",
+   "from": 961,
+   "to": 1020
+  },
+  {
+   "id": "b07a",
+   "scene": 7,
+   "place": "story",
+   "name": "NEED A ROPER!",
+   "from": 1020,
+   "to": 1125
+  },
+  {
+   "id": "b07b",
+   "scene": 7,
+   "place": "story",
+   "name": "the teen roper and her horse, CAT",
+   "from": 1125,
+   "to": 1209
+  },
+  {
+   "id": "b08a",
+   "scene": 8,
+   "place": "story",
+   "name": "the chase: MISS! MISS!",
+   "from": 1209,
+   "to": 1301
+  },
+  {
+   "id": "b08b",
+   "scene": 8,
+   "place": "story",
+   "name": "HOURS LATER: the rope lands",
+   "from": 1301,
+   "to": 1357
+  },
+  {
+   "id": "b09",
+   "scene": 9,
+   "place": "story",
+   "name": "punchline: silent hold (search party flat, Proof on the saddle)",
+   "from": 1357,
+   "to": 1387
+  },
+  {
+   "id": "b10",
+   "scene": 10,
+   "place": "story",
+   "name": "the princess palace",
+   "from": 1387,
+   "to": 1568
+  },
+  {
+   "id": "b11",
+   "scene": 11,
+   "place": "office",
+   "name": "office: cloud, photo, verdict, lasso, tally",
+   "from": 1568,
+   "to": 1782
+  },
+  {
+   "id": "b12",
+   "scene": 11,
+   "place": "story",
+   "name": "loop frame: the WANTED poster, now with a crown",
+   "from": 1782,
+   "to": 1791
+  }
+ ],
+ "marks": {
+  "b01": {
+   "len": 160,
+   "convoy": 83,
+   "peek": 140
+  },
+  "b02": {
+   "len": 73,
+   "s01": 2,
+   "say": 6,
+   "lunge": 42,
+   "hug": 50,
+   "flap": 55,
+   "cloud": 8,
+   "pawIn": 55,
+   "tap": 65
+  },
+  "b03a": {
+   "len": 89,
+   "goat": 64,
+   "stamp": 3
+  },
+  "b03b": {
+   "len": 67,
+   "flip": 52
+  },
+  "b03c": {
+   "len": 106,
+   "sept": 83
+  },
+  "b04": {
+   "len": 75,
+   "s02": 2,
+   "say": 4,
+   "wave": 31,
+   "cloud": 6
+  },
+  "b05a": {
+   "len": 55,
+   "bolt": 34,
+   "fail": 41
+  },
+  "b05b": {
+   "len": 91,
+   "decoys": 19,
+   "goat": 52,
+   "bait": 58,
+   "fail": 76
+  },
+  "b05c": {
+   "len": 77,
+   "pop": 16,
+   "turn": 39,
+   "nogo": 57
+  },
+  "b06a": {
+   "len": 93,
+   "avatars": [
+    18,
+    26,
+    33,
+    48
+   ],
+   "sheep": 72
+  },
+  "b06b": {
+   "len": 75,
+   "reported": 46
+  },
+  "b06c": {
+   "len": 59,
+   "drone": 15,
+   "chase": 34
+  },
+  "b07a": {
+   "len": 105,
+   "post": 29,
+   "rope": 82
+  },
+  "b07b": {
+   "len": 84,
+   "mount": 16,
+   "cat": 71
+  },
+  "b08a": {
+   "len": 92,
+   "miss": [
+    46,
+    68
+   ]
+  },
+  "b08b": {
+   "len": 56,
+   "swing": 7,
+   "throw": 32,
+   "land": 39
+  },
+  "b09": {
+   "len": 30
+  },
+  "b10": {
+   "len": 181,
+   "leaf": 49,
+   "tag": 100
+  },
+  "b11": {
+   "len": 214,
+   "cloud": 0,
+   "s03": 12,
+   "say": 14,
+   "photo": 59,
+   "reach": 71,
+   "p01": 68,
+   "p01say": 71,
+   "p01end": 157,
+   "pill": 84,
+   "flick": 159,
+   "drop": 164,
+   "snap": 170,
+   "settle": 176,
+   "chalk": 194
+  },
+  "b12": {
+   "len": 9
+  }
+ },
+ "voice": [
+  {
+   "id": "N01",
+   "beat": "b01",
+   "file": "N01.wav",
+   "speaker": "narrator",
+   "text": "How on EARTH did it take forty-five days and an entire search operation... to catch ONE sheep?",
+   "start": 0,
+   "end": 166,
+   "frames": 166,
+   "speechFrom": 6,
+   "speechTo": 162
+  },
+  {
+   "id": "S01",
+   "beat": "b02",
+   "file": "S01.wav",
+   "speaker": "mr_sure",
+   "text": "It's a sheep. Just grab it!",
+   "start": 162,
+   "end": 225,
+   "frames": 63,
+   "speechFrom": 166,
+   "speechTo": 222
+  },
+  {
+   "id": "N02",
+   "beat": "b03a",
+   "file": "N02.wav",
+   "speaker": "narrator",
+   "text": "Wadsworth, Ohio. A homeowner spots a goat in her yard. A sanctuary checks the photo: not a goat. An American Blackbelly sheep... on the loose since September.",
+   "start": 232,
+   "end": 502,
+   "frames": 270,
+   "speechFrom": 236,
+   "speechTo": 492
+  },
+  {
+   "id": "S02",
+   "beat": "b04",
+   "file": "S02.wav",
+   "speaker": "mr_sure",
+   "text": "Pfft. She'll come home when she's hungry.",
+   "start": 497,
+   "end": 571,
+   "frames": 74,
+   "speechFrom": 499,
+   "speechTo": 567
+  },
+  {
+   "id": "N03",
+   "beat": "b05a",
+   "file": "N03.wav",
+   "speaker": "narrator",
+   "text": "They tried food. She bolted. They brought another sheep and a goat... as bait. Nothing. Even the sheriff's attempt was a 'no-go'.",
+   "start": 565,
+   "end": 793,
+   "frames": 228,
+   "speechFrom": 572,
+   "speechTo": 790
+  },
+  {
+   "id": "N04",
+   "beat": "b06a",
+   "file": "N04.wav",
+   "speaker": "narrator",
+   "text": "Volunteers made an event: 'Catching the Wadsworth Sheep'. Then locals spotted her... by the KFC. Out came a drone, to chase her back.",
+   "start": 791,
+   "end": 1017,
+   "frames": 226,
+   "speechFrom": 796,
+   "speechTo": 1014
+  },
+  {
+   "id": "N05",
+   "beat": "b07a",
+   "file": "N05.wav",
+   "speaker": "narrator",
+   "text": "Finally, a call for someone who can actually use a rope. Enter a teenage roper... and her horse, Cat.",
+   "start": 1017,
+   "end": 1207,
+   "frames": 190,
+   "speechFrom": 1023,
+   "speechTo": 1204
+  },
+  {
+   "id": "N06",
+   "beat": "b08a",
+   "file": "N06.wav",
+   "speaker": "narrator",
+   "text": "For hours, every time they got close, the sheep turned. Until finally... SHE GOT HER!",
+   "start": 1208,
+   "end": 1358,
+   "frames": 149,
+   "speechFrom": 1211,
+   "speechTo": 1354
+  },
+  {
+   "id": "N07",
+   "beat": "b10",
+   "file": "N07.wav",
+   "speaker": "narrator",
+   "text": "Now she's getting the princess treatment at the sanctuary... with a new name, honoring the girl who caught her.",
+   "start": 1387,
+   "end": 1575,
+   "frames": 188,
+   "speechFrom": 1391,
+   "speechTo": 1565
+  },
+  {
+   "id": "S03",
+   "beat": "b11",
+   "file": "S03.wav",
+   "speaker": "mr_sure",
+   "text": "See? I said grab it!",
+   "start": 1580,
+   "end": 1634,
+   "frames": 54,
+   "speechFrom": 1582,
+   "speechTo": 1631
+  },
+  {
+   "id": "P01",
+   "beat": "b11",
+   "file": "P01.wav",
+   "speaker": "proof",
+   "text": "But it took forty-five days... and a teenager.",
+   "start": 1636,
+   "end": 1727,
+   "frames": 91,
+   "speechFrom": 1639,
+   "speechTo": 1725
+  }
+ ],
+ "cues": [
+  {
+   "frame": 0,
+   "beat": "b01",
+   "scene": 1,
+   "cue": "WANTED poster slaps onto the pole on frame 0",
+   "file": "episodes/003/sfx/poster_slap.wav",
+   "level": 0.7,
+   "maxFrames": 1357
+  },
+  {
+   "frame": 0,
+   "beat": "b01",
+   "scene": 1,
+   "cue": "voice:N01",
+   "file": "episodes/003/voice_v2/N01.wav",
+   "note": "narrator: How on EARTH did it take forty-five days and an entire search operation... to catch ONE sheep? (speech 6-162)"
+  },
+  {
+   "frame": 77,
+   "beat": "b01",
+   "scene": 1,
+   "cue": "the search convoy rolls past (siren chirps, drone buzz)",
+   "file": "episodes/003/sfx/convoy_pass.wav",
+   "level": 0.45,
+   "maxFrames": 1280
+  },
+  {
+   "frame": 140,
+   "beat": "b01",
+   "scene": 1,
+   "cue": "she peeks out from behind the pole",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.45,
+   "maxFrames": 1217
+  },
+  {
+   "frame": 160,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "Mr. Sure pops in",
+   "file": "sfx/whoosh.wav",
+   "level": 0.4,
+   "maxFrames": 1197
+  },
+  {
+   "frame": 162,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "voice:S01",
+   "file": "episodes/003/voice_v2/S01.wav",
+   "note": "mr_sure: It's a sheep. Just grab it! (speech 166-222)"
+  },
+  {
+   "frame": 168,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "GUESS cloud pops",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.35,
+   "maxFrames": 1189
+  },
+  {
+   "frame": 202,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "the lunge",
+   "file": "sfx/whoosh.wav",
+   "level": 0.55,
+   "maxFrames": 1155
+  },
+  {
+   "frame": 210,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "he hugs the pole (bonk)",
+   "file": "episodes/003/sfx/pole_bonk.wav",
+   "level": 0.75,
+   "maxFrames": 1147
+  },
+  {
+   "frame": 215,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "the poster flaps onto his face",
+   "file": "episodes/003/sfx/paper_flap.wav",
+   "level": 0.6,
+   "maxFrames": 1142
+  },
+  {
+   "frame": 218,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "wrong-answer buzz (signature)",
+   "file": "sfx/wrong_buzz.wav",
+   "level": 0.6,
+   "maxFrames": 1139
+  },
+  {
+   "frame": 225,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "Proof's paw taps the poster",
+   "file": "episodes/003/sfx/paw_tap.wav",
+   "level": 0.6,
+   "maxFrames": 1132
+  },
+  {
+   "frame": 228,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "cat chirp (signature)",
+   "file": "sfx/cat_chirp.wav",
+   "level": 0.8,
+   "maxFrames": 1129
+  },
+  {
+   "frame": 232,
+   "beat": "b03a",
+   "scene": 3,
+   "cue": "voice:N02",
+   "file": "episodes/003/voice_v2/N02.wav",
+   "note": "narrator: Wadsworth, Ohio. A homeowner spots a goat in her yard. A sanctuary checks the photo: not a goat. An American Blackbelly sheep... on the loose since September. (speech 236-492)"
+  },
+  {
+   "frame": 239,
+   "beat": "b03a",
+   "scene": 3,
+   "cue": "munching flowers",
+   "file": "episodes/003/sfx/munch.wav",
+   "level": 0.5,
+   "maxFrames": 1118
+  },
+  {
+   "frame": 297,
+   "beat": "b03a",
+   "scene": 3,
+   "cue": "label GOAT? pops",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.4,
+   "maxFrames": 1060
+  },
+  {
+   "frame": 372,
+   "beat": "b03b",
+   "scene": 3,
+   "cue": "record scratch: GOAT? flips to SHEEP!",
+   "file": "episodes/002/sfx/record_scratch.wav",
+   "level": 0.6,
+   "maxFrames": 985
+  },
+  {
+   "frame": 393,
+   "beat": "b03c",
+   "scene": 3,
+   "cue": "a smug little bleat",
+   "file": "episodes/003/sfx/bleat.wav",
+   "level": 0.45,
+   "maxFrames": 964
+  },
+  {
+   "frame": 468,
+   "beat": "b03c",
+   "scene": 3,
+   "cue": "calendar flips back to SEPTEMBER",
+   "file": "episodes/003/sfx/page_flip.wav",
+   "level": 0.55,
+   "maxFrames": 889
+  },
+  {
+   "frame": 495,
+   "beat": "b04",
+   "scene": 4,
+   "cue": "Mr. Sure pops onto the fence",
+   "file": "sfx/whoosh.wav",
+   "level": 0.35,
+   "maxFrames": 862
+  },
+  {
+   "frame": 497,
+   "beat": "b04",
+   "scene": 4,
+   "cue": "voice:S02",
+   "file": "episodes/003/voice_v2/S02.wav",
+   "note": "mr_sure: Pfft. She'll come home when she's hungry. (speech 499-567)"
+  },
+  {
+   "frame": 501,
+   "beat": "b04",
+   "scene": 4,
+   "cue": "GUESS cloud pops",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.35,
+   "maxFrames": 856
+  },
+  {
+   "frame": 565,
+   "beat": "b05a",
+   "scene": 5,
+   "cue": "voice:N03",
+   "file": "episodes/003/voice_v2/N03.wav",
+   "note": "narrator: They tried food. She bolted. They brought another sheep and a goat... as bait. Nothing. Even the sheriff's attempt was a 'no-go'. (speech 572-790)"
+  },
+  {
+   "frame": 567,
+   "beat": "b05a",
+   "scene": 5,
+   "cue": "record scratch on the HARD CUT: the next shot proves him wrong",
+   "file": "episodes/002/sfx/record_scratch.wav",
+   "level": 0.6,
+   "maxFrames": 14
+  },
+  {
+   "frame": 574,
+   "beat": "b05a",
+   "scene": 5,
+   "cue": "bowl set down",
+   "file": "episodes/003/sfx/bowl_clunk.wav",
+   "level": 0.5,
+   "maxFrames": 783
+  },
+  {
+   "frame": 604,
+   "beat": "b05a",
+   "scene": 5,
+   "cue": "she bolts: dust poof, bowl spins",
+   "file": "episodes/003/sfx/dust_poof.wav",
+   "level": 0.7,
+   "maxFrames": 753
+  },
+  {
+   "frame": 611,
+   "beat": "b05a",
+   "scene": 5,
+   "cue": "FOOD: FAILED (stamp thud)",
+   "file": "sfx/stamp_thud.wav",
+   "level": 0.75,
+   "maxFrames": 746
+  },
+  {
+   "frame": 644,
+   "beat": "b05b",
+   "scene": 5,
+   "cue": "the decoy sheep bleats hello",
+   "file": "episodes/003/sfx/bleat.wav",
+   "level": 0.35,
+   "maxFrames": 713
+  },
+  {
+   "frame": 683,
+   "beat": "b05b",
+   "scene": 5,
+   "cue": "BAIT sign pops, arrows to both decoys",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.45,
+   "maxFrames": 674
+  },
+  {
+   "frame": 701,
+   "beat": "b05b",
+   "scene": 5,
+   "cue": "BAIT: FAILED (stamp thud)",
+   "file": "sfx/stamp_thud.wav",
+   "level": 0.75,
+   "maxFrames": 656
+  },
+  {
+   "frame": 732,
+   "beat": "b05c",
+   "scene": 5,
+   "cue": "she pops up behind the deputy",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.45,
+   "maxFrames": 625
+  },
+  {
+   "frame": 755,
+   "beat": "b05c",
+   "scene": 5,
+   "cue": "he spins round: nothing",
+   "file": "sfx/whoosh.wav",
+   "level": 0.35,
+   "maxFrames": 602
+  },
+  {
+   "frame": 773,
+   "beat": "b05c",
+   "scene": 5,
+   "cue": "SHERIFF: NO-GO (stamp thud)",
+   "file": "sfx/stamp_thud.wav",
+   "level": 0.8,
+   "maxFrames": 584
+  },
+  {
+   "frame": 791,
+   "beat": "b06a",
+   "scene": 6,
+   "cue": "voice:N04",
+   "file": "episodes/003/voice_v2/N04.wav",
+   "note": "narrator: Volunteers made an event: 'Catching the Wadsworth Sheep'. Then locals spotted her... by the KFC. Out came a drone, to chase her back. (speech 796-1014)"
+  },
+  {
+   "frame": 811,
+   "beat": "b06a",
+   "scene": 6,
+   "cue": "an avatar pops into Going",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.3,
+   "maxFrames": 546
+  },
+  {
+   "frame": 819,
+   "beat": "b06a",
+   "scene": 6,
+   "cue": "an avatar pops into Going",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.3,
+   "maxFrames": 538
+  },
+  {
+   "frame": 826,
+   "beat": "b06a",
+   "scene": 6,
+   "cue": "an avatar pops into Going",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.3,
+   "maxFrames": 531
+  },
+  {
+   "frame": 841,
+   "beat": "b06a",
+   "scene": 6,
+   "cue": "an avatar pops into Going",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.3,
+   "maxFrames": 516
+  },
+  {
+   "frame": 865,
+   "beat": "b06a",
+   "scene": 6,
+   "cue": "her own face pops into Going (bleat)",
+   "file": "episodes/003/sfx/bleat.wav",
+   "level": 0.55,
+   "maxFrames": 492
+  },
+  {
+   "frame": 932,
+   "beat": "b06b",
+   "scene": 6,
+   "cue": "REPORTED (stamp thud)",
+   "file": "sfx/stamp_thud.wav",
+   "level": 0.75,
+   "maxFrames": 425
+  },
+  {
+   "frame": 970,
+   "beat": "b06c",
+   "scene": 6,
+   "cue": "drone buzz",
+   "file": "episodes/003/sfx/drone_buzz.wav",
+   "level": 0.5,
+   "maxFrames": 50
+  },
+  {
+   "frame": 995,
+   "beat": "b06c",
+   "scene": 6,
+   "cue": "she bolts back across the field",
+   "file": "sfx/whoosh.wav",
+   "level": 0.45,
+   "maxFrames": 362
+  },
+  {
+   "frame": 1017,
+   "beat": "b07a",
+   "scene": 7,
+   "cue": "voice:N05",
+   "file": "episodes/003/voice_v2/N05.wav",
+   "note": "narrator: Finally, a call for someone who can actually use a rope. Enter a teenage roper... and her horse, Cat. (speech 1023-1204)"
+  },
+  {
+   "frame": 1049,
+   "beat": "b07a",
+   "scene": 7,
+   "cue": "the post pops up",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.4,
+   "maxFrames": 308
+  },
+  {
+   "frame": 1125,
+   "beat": "b07b",
+   "scene": 7,
+   "cue": "western whistle sting",
+   "file": "episodes/003/sfx/western_sting.wav",
+   "level": 0.6,
+   "maxFrames": 232
+  },
+  {
+   "frame": 1141,
+   "beat": "b07b",
+   "scene": 7,
+   "cue": "she swings into the saddle",
+   "file": "sfx/whoosh.wav",
+   "level": 0.35,
+   "maxFrames": 216
+  },
+  {
+   "frame": 1196,
+   "beat": "b07b",
+   "scene": 7,
+   "cue": "the nameplate CAT swings into view",
+   "file": "episodes/003/sfx/tag_jingle.wav",
+   "level": 0.5,
+   "maxFrames": 161
+  },
+  {
+   "frame": 1208,
+   "beat": "b08a",
+   "scene": 8,
+   "cue": "voice:N06",
+   "file": "episodes/003/voice_v2/N06.wav",
+   "note": "narrator: For hours, every time they got close, the sheep turned. Until finally... SHE GOT HER! (speech 1211-1354)"
+  },
+  {
+   "frame": 1209,
+   "beat": "b08a",
+   "scene": 8,
+   "cue": "galloping hooves",
+   "file": "episodes/003/sfx/hoofbeats.wav",
+   "level": 0.45,
+   "maxFrames": 92
+  },
+  {
+   "frame": 1255,
+   "beat": "b08a",
+   "scene": 8,
+   "cue": "MISS! (swish)",
+   "file": "episodes/003/sfx/lasso_swish.wav",
+   "level": 0.55,
+   "maxFrames": 102
+  },
+  {
+   "frame": 1277,
+   "beat": "b08a",
+   "scene": 8,
+   "cue": "MISS! (swish)",
+   "file": "episodes/003/sfx/lasso_swish.wav",
+   "level": 0.55,
+   "maxFrames": 80
+  },
+  {
+   "frame": 1301,
+   "beat": "b08b",
+   "scene": 8,
+   "cue": "the sun whips across the sky: HOURS LATER",
+   "file": "sfx/whoosh.wav",
+   "level": 0.5,
+   "maxFrames": 56
+  },
+  {
+   "frame": 1308,
+   "beat": "b08b",
+   "scene": 8,
+   "cue": "the loop spins",
+   "file": "episodes/003/sfx/lasso_swish.wav",
+   "level": 0.5,
+   "maxFrames": 49
+  },
+  {
+   "frame": 1340,
+   "beat": "b08b",
+   "scene": 8,
+   "cue": "the rope lands (snap), then SILENCE for the hold",
+   "file": "episodes/003/sfx/lasso_snap.wav",
+   "level": 0.8,
+   "maxFrames": 17
+  },
+  {
+   "frame": 1357,
+   "beat": "b09",
+   "scene": 9,
+   "cue": "PUNCHLINE HOLD: silence",
+   "note": "30 frames, no caption, no SFX"
+  },
+  {
+   "frame": 1387,
+   "beat": "b10",
+   "scene": 10,
+   "cue": "voice:N07",
+   "file": "episodes/003/voice_v2/N07.wav",
+   "note": "narrator: Now she's getting the princess treatment at the sanctuary... with a new name, honoring the girl who caught her. (speech 1391-1565)"
+  },
+  {
+   "frame": 1389,
+   "beat": "b10",
+   "scene": 10,
+   "cue": "fairy-light sparkle",
+   "file": "episodes/003/sfx/sparkle.wav",
+   "level": 0.4
+  },
+  {
+   "frame": 1436,
+   "beat": "b10",
+   "scene": 10,
+   "cue": "one leaf, hand-fed",
+   "file": "episodes/003/sfx/munch.wav",
+   "level": 0.4
+  },
+  {
+   "frame": 1487,
+   "beat": "b10",
+   "scene": 10,
+   "cue": "the name tag (icon) swings into view",
+   "file": "episodes/003/sfx/tag_jingle.wav",
+   "level": 0.45
+  },
+  {
+   "frame": 1568,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "his GUESS cloud floats back",
+   "file": "sfx/whoosh.wav",
+   "level": 0.3
+  },
+  {
+   "frame": 1580,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "voice:S03",
+   "file": "episodes/003/voice_v2/S03.wav",
+   "note": "mr_sure: See? I said grab it! (speech 1582-1631)"
+  },
+  {
+   "frame": 1627,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "Proof slides the photo across the desk",
+   "file": "episodes/003/sfx/paper_slide.wav",
+   "level": 0.55
+  },
+  {
+   "frame": 1636,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "voice:P01",
+   "file": "episodes/003/voice_v2/P01.wav",
+   "note": "proof: But it took forty-five days... and a teenager. (speech 1639-1725)"
+  },
+  {
+   "frame": 1652,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "fact pill 45 DAYS · 1 TEENAGER",
+   "file": "episodes/003/sfx/boop.wav",
+   "level": 0.3
+  },
+  {
+   "frame": 1727,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "tail flick: the loop drops",
+   "file": "episodes/003/sfx/lasso_swish.wav",
+   "level": 0.5
+  },
+  {
+   "frame": 1738,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "lasso snap: arms pinned",
+   "file": "episodes/003/sfx/lasso_snap.wav",
+   "level": 0.85
+  },
+  {
+   "frame": 1740,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "wrong-answer buzz (small)",
+   "file": "sfx/wrong_buzz.wav",
+   "level": 0.4
+  },
+  {
+   "frame": 1762,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "chalk: PROOF 3",
+   "file": "sfx/v2_chalk.wav",
+   "level": 0.6
+  },
+  {
+   "frame": 1770,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "CASE #003 stamp on the folder (stamp thud)",
+   "file": "sfx/stamp_thud.wav",
+   "level": 0.5
+  },
+  {
+   "frame": 1776,
+   "beat": "b11",
+   "scene": 11,
+   "cue": "cat chirp (signature), then cut",
+   "file": "sfx/cat_chirp.wav",
+   "level": 0.7
+  }
+ ],
+ "storyboard": [
+  {
+   "id": "01",
+   "scene": 1,
+   "beat": "b01",
+   "frame": 148,
+   "title": "HOOK: WANTED poster, the convoy rolls in and stops, she peeks out"
+  },
+  {
+   "id": "02",
+   "scene": 2,
+   "beat": "b02",
+   "frame": 219,
+   "title": "Mr. Sure lunges; she sidesteps; he hugs the pole; the poster flaps onto his face"
+  },
+  {
+   "id": "03",
+   "scene": 3,
+   "beat": "b03b",
+   "frame": 380,
+   "title": "The yard 'goat' -> the sanctuary checks the photo: GOAT? flips to SHEEP!"
+  },
+  {
+   "id": "04",
+   "scene": 4,
+   "beat": "b04",
+   "frame": 517,
+   "title": "THE INTERRUPTION: Mr. Sure on the fence, SHE'LL COME HOME"
+  },
+  {
+   "id": "05",
+   "scene": 5,
+   "beat": "b05a",
+   "frame": 617,
+   "title": "The fails: food -> a sheep-shaped dust cloud (FOOD: FAILED), decoys, the deputy"
+  },
+  {
+   "id": "06",
+   "scene": 6,
+   "beat": "b06b",
+   "frame": 938,
+   "title": "The event card; seen by the chicken shop (REPORTED); the drone chases her back"
+  },
+  {
+   "id": "07",
+   "scene": 7,
+   "beat": "b07b",
+   "frame": 1204,
+   "title": "NEED A ROPER! The teen roper, back-lit; the horse's nameplate swings: CAT"
+  },
+  {
+   "id": "08",
+   "scene": 8,
+   "beat": "b08a",
+   "frame": 1259,
+   "title": "The chase: hairpin turns, MISS! MISS!, HOURS LATER, the rope lands"
+  },
+  {
+   "id": "09",
+   "scene": 9,
+   "beat": "b09",
+   "frame": 1369,
+   "title": "PUNCHLINE (silent 30 frames): she sits calmly, the search party flat, Proof on the saddle"
+  },
+  {
+   "id": "10",
+   "scene": 10,
+   "beat": "b10",
+   "frame": 1499,
+   "title": "The princess palace: cushion, fairy lights, tiny crown, name tag (icon only)"
+  },
+  {
+   "id": "11",
+   "scene": 11,
+   "beat": "b11",
+   "frame": 1752,
+   "title": "Office: the photo, the verdict, the lasso pins him; SURE 0 - PROOF 3; CASE #003"
+  }
+ ],
+ "captions": [
+  {
+   "from": 0,
+   "to": 32,
+   "line": "N01",
+   "text": "How on EARTH did",
+   "keys": []
+  },
+  {
+   "from": 32,
+   "to": 69,
+   "line": "N01",
+   "text": "it take forty-five days",
+   "keys": [
+    "forty-five",
+    "days"
+   ]
+  },
+  {
+   "from": 69,
+   "to": 105,
+   "line": "N01",
+   "text": "and an entire search",
+   "keys": []
+  },
+  {
+   "from": 105,
+   "to": 138,
+   "line": "N01",
+   "text": "operation... to catch",
+   "keys": []
+  },
+  {
+   "from": 138,
+   "to": 160,
+   "line": "N01",
+   "text": "ONE sheep?",
+   "keys": [
+    "ONE",
+    "sheep?"
+   ]
+  },
+  {
+   "from": 160,
+   "to": 194,
+   "line": "S01",
+   "text": "It's a sheep.",
+   "keys": []
+  },
+  {
+   "from": 197,
+   "to": 229,
+   "line": "S01",
+   "text": "Just grab it!",
+   "keys": [
+    "grab"
+   ]
+  },
+  {
+   "from": 234,
+   "to": 263,
+   "line": "N02",
+   "text": "Wadsworth, Ohio.",
+   "keys": []
+  },
+  {
+   "from": 263,
+   "to": 295,
+   "line": "N02",
+   "text": "A homeowner spots a",
+   "keys": []
+  },
+  {
+   "from": 295,
+   "to": 322,
+   "line": "N02",
+   "text": "goat in her yard.",
+   "keys": [
+    "goat"
+   ]
+  },
+  {
+   "from": 322,
+   "to": 360,
+   "line": "N02",
+   "text": "A sanctuary checks the",
+   "keys": []
+  },
+  {
+   "from": 360,
+   "to": 389,
+   "line": "N02",
+   "text": "photo: not a goat.",
+   "keys": [
+    "not",
+    "a",
+    "goat."
+   ]
+  },
+  {
+   "from": 389,
+   "to": 440,
+   "line": "N02",
+   "text": "An American Blackbelly sheep...",
+   "keys": []
+  },
+  {
+   "from": 440,
+   "to": 460,
+   "line": "N02",
+   "text": "on the loose",
+   "keys": []
+  },
+  {
+   "from": 460,
+   "to": 495,
+   "line": "N02",
+   "text": "since September.",
+   "keys": [
+    "September."
+   ]
+  },
+  {
+   "from": 495,
+   "to": 544,
+   "line": "S02",
+   "text": "Pfft. She'll come home",
+   "keys": []
+  },
+  {
+   "from": 544,
+   "to": 570,
+   "line": "S02",
+   "text": "when she's hungry.",
+   "keys": [
+    "hungry."
+   ]
+  },
+  {
+   "from": 570,
+   "to": 599,
+   "line": "N03",
+   "text": "They tried food.",
+   "keys": []
+  },
+  {
+   "from": 599,
+   "to": 625,
+   "line": "N03",
+   "text": "She bolted.",
+   "keys": [
+    "bolted."
+   ]
+  },
+  {
+   "from": 625,
+   "to": 666,
+   "line": "N03",
+   "text": "They brought another sheep",
+   "keys": [
+    "another",
+    "sheep"
+   ]
+  },
+  {
+   "from": 666,
+   "to": 685,
+   "line": "N03",
+   "text": "and a goat...",
+   "keys": [
+    "a",
+    "goat..."
+   ]
+  },
+  {
+   "from": 685,
+   "to": 716,
+   "line": "N03",
+   "text": "as bait. Nothing.",
+   "keys": [
+    "bait."
+   ]
+  },
+  {
+   "from": 716,
+   "to": 763,
+   "line": "N03",
+   "text": "Even the sheriff's attempt",
+   "keys": []
+  },
+  {
+   "from": 763,
+   "to": 793,
+   "line": "N03",
+   "text": "was a 'no-go'.",
+   "keys": [
+    "'no-go'."
+   ]
+  },
+  {
+   "from": 793,
+   "to": 839,
+   "line": "N04",
+   "text": "Volunteers made an event:",
+   "keys": [
+    "event:"
+   ]
+  },
+  {
+   "from": 839,
+   "to": 885,
+   "line": "N04",
+   "text": "'Catching the Wadsworth Sheep'.",
+   "keys": []
+  },
+  {
+   "from": 886,
+   "to": 916,
+   "line": "N04",
+   "text": "Then locals spotted her...",
+   "keys": []
+  },
+  {
+   "from": 916,
+   "to": 956,
+   "line": "N04",
+   "text": "by the KFC.",
+   "keys": [
+    "KFC."
+   ]
+  },
+  {
+   "from": 961,
+   "to": 983,
+   "line": "N04",
+   "text": "Out came a drone,",
+   "keys": [
+    "drone,"
+   ]
+  },
+  {
+   "from": 983,
+   "to": 1019,
+   "line": "N04",
+   "text": "to chase her back.",
+   "keys": []
+  },
+  {
+   "from": 1020,
+   "to": 1059,
+   "line": "N05",
+   "text": "Finally, a call for",
+   "keys": []
+  },
+  {
+   "from": 1059,
+   "to": 1083,
+   "line": "N05",
+   "text": "someone who can actually",
+   "keys": []
+  },
+  {
+   "from": 1083,
+   "to": 1117,
+   "line": "N05",
+   "text": "use a rope.",
+   "keys": [
+    "rope."
+   ]
+  },
+  {
+   "from": 1125,
+   "to": 1160,
+   "line": "N05",
+   "text": "Enter a teenage roper...",
+   "keys": [
+    "teenage",
+    "roper..."
+   ]
+  },
+  {
+   "from": 1160,
+   "to": 1207,
+   "line": "N05",
+   "text": "and her horse, Cat.",
+   "keys": [
+    "Cat."
+   ]
+  },
+  {
+   "from": 1209,
+   "to": 1233,
+   "line": "N06",
+   "text": "For hours,",
+   "keys": [
+    "hours,"
+   ]
+  },
+  {
+   "from": 1233,
+   "to": 1253,
+   "line": "N06",
+   "text": "every time they got",
+   "keys": []
+  },
+  {
+   "from": 1253,
+   "to": 1299,
+   "line": "N06",
+   "text": "close, the sheep turned.",
+   "keys": [
+    "turned."
+   ]
+  },
+  {
+   "from": 1303,
+   "to": 1331,
+   "line": "N06",
+   "text": "Until finally...",
+   "keys": []
+  },
+  {
+   "from": 1331,
+   "to": 1357,
+   "line": "N06",
+   "text": "SHE GOT HER!",
+   "keys": [
+    "GOT",
+    "HER!"
+   ]
+  },
+  {
+   "from": 1387,
+   "to": 1425,
+   "line": "N07",
+   "text": "Now she's getting the",
+   "keys": []
+  },
+  {
+   "from": 1425,
+   "to": 1457,
+   "line": "N07",
+   "text": "princess treatment at the",
+   "keys": [
+    "princess"
+   ]
+  },
+  {
+   "from": 1457,
+   "to": 1495,
+   "line": "N07",
+   "text": "sanctuary... with a new",
+   "keys": [
+    "new"
+   ]
+  },
+  {
+   "from": 1495,
+   "to": 1538,
+   "line": "N07",
+   "text": "name, honoring the girl",
+   "keys": [
+    "name,",
+    "the",
+    "girl"
+   ]
+  },
+  {
+   "from": 1538,
+   "to": 1568,
+   "line": "N07",
+   "text": "who caught her.",
+   "keys": [
+    "who",
+    "caught",
+    "her."
+   ]
+  },
+  {
+   "from": 1578,
+   "to": 1614,
+   "line": "S03",
+   "text": "See? I said",
+   "keys": []
+  },
+  {
+   "from": 1614,
+   "to": 1634,
+   "line": "S03",
+   "text": "grab it!",
+   "keys": [
+    "grab"
+   ]
+  },
+  {
+   "from": 1634,
+   "to": 1666,
+   "line": "P01",
+   "text": "But it took forty-five",
+   "keys": [
+    "forty-five"
+   ]
+  },
+  {
+   "from": 1666,
+   "to": 1726,
+   "line": "P01",
+   "text": "days... and a teenager.",
+   "keys": [
+    "days...",
+    "teenager."
+   ]
+  }
+ ]
+}

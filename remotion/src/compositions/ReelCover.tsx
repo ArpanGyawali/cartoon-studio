@@ -28,9 +28,11 @@ export type ReelCoverProps = {
   peekCover?: React.ReactNode;
   /** Show the 3:4 crop and TikTok-UI guides (for checking only). */
   guides?: boolean;
+  /** Title font size in px (default 112); lower it for a long title so each line stays on one line. */
+  titleSize?: number;
 };
 
-export const ReelCover: React.FC<ReelCoverProps> = ({ title, subtitle, stamp, caseNumber, background, guess, peekCover, guides = false }) => {
+export const ReelCover: React.FC<ReelCoverProps> = ({ title, subtitle, stamp, caseNumber, background, guess, peekCover, guides = false, titleSize = 112 }) => {
   const lines = title.split("\n").slice(0, 2);
   return (
     <AbsoluteFill style={{ backgroundColor: colors.night, overflow: "hidden" }}>
@@ -50,7 +52,7 @@ export const ReelCover: React.FC<ReelCoverProps> = ({ title, subtitle, stamp, ca
           }}
         >
           {lines.map((l, i) => (
-            <div key={i} style={{ fontWeight: 800, fontSize: 112, lineHeight: 0.98, letterSpacing: -2 }}>
+            <div key={i} style={{ fontWeight: 800, fontSize: titleSize, lineHeight: 0.98, letterSpacing: -2, whiteSpace: "nowrap" }}>
               {l}
             </div>
           ))}

@@ -1,0 +1,648 @@
+{
+ "N01": [
+  {
+   "seed": 505,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 5.17,
+   "wpm": 209,
+   "heard": "How on earth did it take 45 days and an entire search operation to catch one sheep?"
+  },
+  {
+   "seed": 202,
+   "tempo": 1.031,
+   "wer": 0.056,
+   "speech": 5.69,
+   "wpm": 190,
+   "heard": "How on eArts did it take 45 days and an entire search operation to catch one sheep?"
+  },
+  {
+   "seed": 404,
+   "tempo": 0.983,
+   "wer": 0.056,
+   "speech": 5.68,
+   "wpm": 190,
+   "heard": "How on earts did it take 45 days and an entire search operation to catch one sheep?"
+  },
+  {
+   "seed": 606,
+   "tempo": 0.934,
+   "wer": 0.056,
+   "speech": 5.68,
+   "wpm": 190,
+   "heard": "How on eart did it take 45 days and an entire search operation to catch one sheep?"
+  },
+  {
+   "seed": 303,
+   "tempo": 0.925,
+   "wer": 0.056,
+   "speech": 5.88,
+   "wpm": 184,
+   "heard": "How on eArts did it take 45 days and an entire search operation to catch one sheep?"
+  },
+  {
+   "seed": 101,
+   "tempo": 1.091,
+   "wer": 0.111,
+   "speech": 5.68,
+   "wpm": 190,
+   "heard": "How on e -arth did it take 45 days and an entire search operation to catch one sheep?"
+  }
+ ],
+ "S01": [
+  {
+   "seed": 707,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.83,
+   "wpm": 197,
+   "heard": "It's a sheep. Just grab it."
+  },
+  {
+   "seed": 606,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.84,
+   "wpm": 196,
+   "heard": "It's a sheep. Just grab it!"
+  },
+  {
+   "seed": 505,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.77,
+   "wpm": 203,
+   "heard": "It's a sheep! Just grab it!"
+  },
+  {
+   "seed": 404,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.56,
+   "wpm": 231,
+   "heard": "It's a sheep. Just grab it."
+  },
+  {
+   "seed": 909,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.18,
+   "wpm": 165,
+   "heard": "It's a sheep. Just grab it."
+  },
+  {
+   "seed": 303,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.44,
+   "wpm": 250,
+   "heard": "It's a sheep. Just grab it."
+  },
+  {
+   "seed": 101,
+   "tempo": null,
+   "wer": 0.333,
+   "speech": 1.55,
+   "wpm": 232,
+   "heard": "The sheep. Just grab it."
+  },
+  {
+   "seed": 1010,
+   "tempo": null,
+   "wer": 0.5,
+   "speech": 1.94,
+   "wpm": 186,
+   "heard": "It's a sheep. Good bit."
+  },
+  {
+   "seed": 808,
+   "tempo": null,
+   "wer": 0.5,
+   "speech": 1.24,
+   "wpm": 290,
+   "heard": "Cheap! Just grab it!"
+  },
+  {
+   "seed": 202,
+   "tempo": null,
+   "wer": 0.5,
+   "speech": 2.68,
+   "wpm": 134,
+   "heard": "It's a sheep. It's a sheep. Just grab it!"
+  }
+ ],
+ "N02": [
+  {
+   "seed": 101,
+   "tempo": 0.917,
+   "wer": 0.074,
+   "speech": 8.52,
+   "wpm": 190,
+   "heard": "Wadsworth, Ohio. A homeowner spots a goat in her yard. A sanctuary checks the photo, not a goat. An American black belly sheep on the loose since September."
+  },
+  {
+   "seed": 202,
+   "tempo": 0.943,
+   "wer": 0.074,
+   "speech": 8.52,
+   "wpm": 190,
+   "heard": "Wadsworth, Ohio. A homeowner spots a goat in her yard. A sanctuary checks the photo, not a goat. An American black -bellied sheep on the loose since September."
+  },
+  {
+   "seed": 303,
+   "tempo": 0.888,
+   "wer": 0.074,
+   "speech": 8.53,
+   "wpm": 190,
+   "heard": "Wadsworth, Ohio. A homeowner spots a goat in her yard. A sanctuary checks the photo, not a goat. An American black belly sheep on the loose since September."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.936,
+   "wer": 0.074,
+   "speech": 8.52,
+   "wpm": 190,
+   "heard": "Wadsworth, Ohio. A homeowner spots a goat in her yard. A sanctuary checks the photo, not a goat. An American black -bellied sheep on the loose since September."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.912,
+   "wer": 0.074,
+   "speech": 8.55,
+   "wpm": 189,
+   "heard": "Wadsworth, Ohio. A homeowner spots a goat in her yard. A sanctuary checks the photo, not a goat. An American black -bellied sheep on the loose since September."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.951,
+   "wer": 0.074,
+   "speech": 8.56,
+   "wpm": 189,
+   "heard": "Wadsworth, Ohio. A homeowner spots a goat in her yard. A sanctuary checks the photo. Not a goat. An American black -bellied sheep on the loose since September."
+  }
+ ],
+ "S02": [
+  {
+   "seed": 808,
+   "tempo": null,
+   "wer": 0.143,
+   "speech": 2.24,
+   "wpm": 187,
+   "heard": "Heh, she'll come home when she's hungry."
+  },
+  {
+   "seed": 606,
+   "tempo": null,
+   "wer": 0.143,
+   "speech": 2.26,
+   "wpm": 186,
+   "heard": "She'll come home when she's hungry."
+  },
+  {
+   "seed": 303,
+   "tempo": null,
+   "wer": 0.143,
+   "speech": 2.18,
+   "wpm": 193,
+   "heard": "She'll come home when she's hungry."
+  },
+  {
+   "seed": 404,
+   "tempo": null,
+   "wer": 0.143,
+   "speech": 2.17,
+   "wpm": 194,
+   "heard": "She'll come home when she's hungry."
+  },
+  {
+   "seed": 505,
+   "tempo": null,
+   "wer": 0.143,
+   "speech": 2.34,
+   "wpm": 179,
+   "heard": "She'll come home when she's hungry."
+  },
+  {
+   "seed": 707,
+   "tempo": null,
+   "wer": 0.143,
+   "speech": 2.1,
+   "wpm": 200,
+   "heard": "Uffed, she'll come home when she's hungry."
+  },
+  {
+   "seed": 909,
+   "tempo": null,
+   "wer": 0.143,
+   "speech": 1.79,
+   "wpm": 235,
+   "heard": "She'll come home when she's hungry."
+  },
+  {
+   "seed": 101,
+   "tempo": null,
+   "wer": 0.143,
+   "speech": 2.7,
+   "wpm": 156,
+   "heard": "She'll come home when she's hungry."
+  },
+  {
+   "seed": 202,
+   "tempo": null,
+   "wer": 0.143,
+   "speech": 1.31,
+   "wpm": 321,
+   "heard": "She'll come home when she's hungry."
+  },
+  {
+   "seed": 1010,
+   "tempo": null,
+   "wer": 0.286,
+   "speech": 2.37,
+   "wpm": 177,
+   "heard": "She'll come home when she's hungry. Ann!"
+  }
+ ],
+ "N03": [
+  {
+   "seed": 202,
+   "tempo": 0.995,
+   "wer": 0.0,
+   "speech": 6.63,
+   "wpm": 190,
+   "heard": "They tried food. She bolted. They brought another sheep. And a goat. Nothing. Even the sheriff's attempt was a no -go."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.973,
+   "wer": 0.0,
+   "speech": 6.64,
+   "wpm": 190,
+   "heard": "They tried food. She bolted. They brought another sheep. And a goat. Nothing. Even the sheriff's attempt was a no -go."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 6.61,
+   "wpm": 191,
+   "heard": "They tried food. She bolted. They brought another sheep. And a goat. Nothing. Even the sheriff's attempt was a no -go."
+  },
+  {
+   "seed": 101,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 6.57,
+   "wpm": 192,
+   "heard": "They tried food. She bolted. They brought another sheep and a goat. Nothing. Even the sheriff's attempt was a no -go."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 6.46,
+   "wpm": 195,
+   "heard": "They tried food. She bolted. They brought another sheep and a goat. Nothing. Even the sheriff's attempt was a no -go."
+  },
+  {
+   "seed": 303,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 6.34,
+   "wpm": 199,
+   "heard": "They tried food. She bolted. They brought another sheep and a goat. Nothing. Even the sheriff's attempt was a no -go."
+  }
+ ],
+ "N04": [
+  {
+   "seed": 202,
+   "tempo": 0.909,
+   "wer": 0.0,
+   "speech": 7.25,
+   "wpm": 190,
+   "heard": "Volunteers made an event, catching the Wadsworth sheep. Then locals spotted her by the KFC. Out came a drone to chase her back."
+  },
+  {
+   "seed": 303,
+   "tempo": 0.936,
+   "wer": 0.0,
+   "speech": 7.26,
+   "wpm": 190,
+   "heard": "Volunteers made an event, catching the Wadsworth sheep, then locals spotted her by the KFC. Out came a drone to chase her back."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.867,
+   "wer": 0.0,
+   "speech": 7.27,
+   "wpm": 190,
+   "heard": "Volunteers made an event, catching the Wadsworth sheep. Then locals spotted her by the KFC. Out came a drone to chase her back."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.856,
+   "wer": 0.0,
+   "speech": 7.27,
+   "wpm": 190,
+   "heard": "Volunteers made an event catching the Wadsworth sheep. Then locals spotted her by the KFC. Out came a drone to chase her back."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.935,
+   "wer": 0.043,
+   "speech": 7.27,
+   "wpm": 190,
+   "heard": "Volunteers made an event, catching the Wadsworth's sheep. Then locals spotted her by the KFC. Out came a drone to chase her back."
+  },
+  {
+   "seed": 101,
+   "tempo": 0.907,
+   "wer": 0.043,
+   "speech": 7.3,
+   "wpm": 189,
+   "heard": "Volunteers made an event, catching the Wadsworth sheep. Then locals spotted her by the KSC, out came a drone to chase her back."
+  }
+ ],
+ "N05": [
+  {
+   "seed": 101,
+   "tempo": 0.917,
+   "wer": 0.053,
+   "speech": 6.01,
+   "wpm": 190,
+   "heard": "Finally, a call for someone who can actually use a rope. Enter a teenage roper and her horse, Kat."
+  },
+  {
+   "seed": 202,
+   "tempo": 0.94,
+   "wer": 0.053,
+   "speech": 6.0,
+   "wpm": 190,
+   "heard": "Finally, a call for someone who can actually use a rope. Enter a teenage roper and her horse, Kat."
+  },
+  {
+   "seed": 303,
+   "tempo": 0.883,
+   "wer": 0.053,
+   "speech": 6.01,
+   "wpm": 190,
+   "heard": "Finally, a call for someone who can actually use a rope. Enter a teenage roper and her horse, Kat."
+  },
+  {
+   "seed": 404,
+   "tempo": 1.003,
+   "wer": 0.053,
+   "speech": 6.0,
+   "wpm": 190,
+   "heard": "Finally, a call for someone who can actually use a rope. Enter a teenage roper and her horse, Kat."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.923,
+   "wer": 0.053,
+   "speech": 5.99,
+   "wpm": 190,
+   "heard": "Finally, a call for someone who can actually use a rope. Enter a teenage roper and her horse, Kat."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.85,
+   "wer": 0.053,
+   "speech": 5.83,
+   "wpm": 196,
+   "heard": "Finally, a call for someone who can actually use a rope. Enter a teenage roper and her horse, Kat."
+  }
+ ],
+ "N06": [
+  {
+   "seed": 303,
+   "tempo": 1.001,
+   "wer": 0.0,
+   "speech": 4.74,
+   "wpm": 190,
+   "heard": "for hours. Every time they got close the sheep turned. Until finally, she got her!"
+  },
+  {
+   "seed": 505,
+   "tempo": 1.026,
+   "wer": 0.0,
+   "speech": 4.73,
+   "wpm": 190,
+   "heard": "For hours, every time they got close, the sheep turned, until finally, she got her!"
+  },
+  {
+   "seed": 101,
+   "tempo": 0.866,
+   "wer": 0.0,
+   "speech": 4.71,
+   "wpm": 191,
+   "heard": "For hours, every time they got close, the sheep turned, until finally, she got her!"
+  },
+  {
+   "seed": 404,
+   "tempo": 0.971,
+   "wer": 0.0,
+   "speech": 4.72,
+   "wpm": 191,
+   "heard": "for hours, every time they got close, the sheep turned. Until finally, she got her!"
+  },
+  {
+   "seed": 202,
+   "tempo": 0.88,
+   "wer": 0.067,
+   "speech": 4.73,
+   "wpm": 190,
+   "heard": "for hours every time they got close the sheet turned until finally she got her!"
+  },
+  {
+   "seed": 606,
+   "tempo": 1.1,
+   "wer": 0.2,
+   "speech": 5.35,
+   "wpm": 168,
+   "heard": "for hours every time they got close the sheep turned until finally... GOTTA!"
+  }
+ ],
+ "N07": [
+  {
+   "seed": 303,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 5.79,
+   "wpm": 197,
+   "heard": "Now she's getting the princess treatment at the sanctuary with a new name honoring the girl who caught her."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 5.51,
+   "wpm": 207,
+   "heard": "Now she's getting the princess treatment at the sanctuary with a new name honoring the girl who caught her."
+  },
+  {
+   "seed": 101,
+   "tempo": 0.852,
+   "wer": 0.053,
+   "speech": 5.99,
+   "wpm": 190,
+   "heard": "Now she's getting the princess treatment at the sanctuary with a new name, honouring the girl who caught her."
+  },
+  {
+   "seed": 202,
+   "tempo": 0.85,
+   "wer": 0.053,
+   "speech": 5.56,
+   "wpm": 205,
+   "heard": "Now she's getting the princess treatment at the sanctuary with a new name honouring the girl who caught her."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.85,
+   "wer": 0.053,
+   "speech": 5.48,
+   "wpm": 208,
+   "heard": "Now she's getting the princess treatment at the sanctuary, with a new name honouring the girl who caught her."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.85,
+   "wer": 0.053,
+   "speech": 5.12,
+   "wpm": 223,
+   "heard": "Now she's getting the princess treatment at the sanctuary with a new name, honouring the girl who caught her."
+  }
+ ],
+ "S03": [
+  {
+   "seed": 808,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.61,
+   "wpm": 186,
+   "heard": "See? I said grab it."
+  },
+  {
+   "seed": 202,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.62,
+   "wpm": 185,
+   "heard": "See? I said grab it."
+  },
+  {
+   "seed": 707,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.62,
+   "wpm": 185,
+   "heard": "See? I said grab it."
+  },
+  {
+   "seed": 505,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.64,
+   "wpm": 183,
+   "heard": "See? I said grab it."
+  },
+  {
+   "seed": 303,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.45,
+   "wpm": 207,
+   "heard": "See? I said grab it!"
+  },
+  {
+   "seed": 404,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.39,
+   "wpm": 216,
+   "heard": "See? I said grab it."
+  },
+  {
+   "seed": 606,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.39,
+   "wpm": 216,
+   "heard": "See? I said grab it."
+  },
+  {
+   "seed": 101,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.36,
+   "wpm": 221,
+   "heard": "See? I said grab it!"
+  }
+ ],
+ "P01": [
+  {
+   "seed": 404,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.38,
+   "wpm": 124,
+   "heard": "45 days. One teenager. You first."
+  },
+  {
+   "seed": 707,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.41,
+   "wpm": 123,
+   "heard": "Forty -five days. One teenager. You first."
+  },
+  {
+   "seed": 101,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.42,
+   "wpm": 123,
+   "heard": "45 days. One teenager. You first."
+  },
+  {
+   "seed": 808,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.21,
+   "wpm": 131,
+   "heard": "45 days. One teenager. You first."
+  },
+  {
+   "seed": 202,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.2,
+   "wpm": 131,
+   "heard": "Forty -five days. One teenager. You first."
+  },
+  {
+   "seed": 303,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.6,
+   "wpm": 117,
+   "heard": "45 days. One teenager. You first."
+  },
+  {
+   "seed": 606,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.15,
+   "wpm": 133,
+   "heard": "45 days. One teenager. You first."
+  },
+  {
+   "seed": 505,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.12,
+   "wpm": 135,
+   "heard": "45 Days. One Teenager. You First."
+  }
+ ]
+}

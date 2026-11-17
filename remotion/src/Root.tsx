@@ -11,6 +11,8 @@ import { Case001v2Cover } from "./episodes/E001v2/Cover";
 import { Case002Storyboard, CASE002_STORYBOARD_FRAMES } from "./episodes/E002/Storyboard";
 import { Case002, CASE002_FRAMES } from "./episodes/E002/reel/Case002";
 import { Case002Cover } from "./episodes/E002/Cover";
+import { Case003, CASE003_FRAMES } from "./episodes/E003/reel/Case003";
+import { Case003Cover } from "./episodes/E003/Cover";
 
 // Default format: 1080x1920 at 30 fps (reels). Long videos: 1920x1080 at 30 fps.
 export const RemotionRoot: React.FC = () => {
@@ -99,6 +101,19 @@ export const RemotionRoot: React.FC = () => {
           height={1920}
           defaultProps={{ showSafeZone: false }}
         />
+      </Folder>
+      <Folder name="Case003">
+        <Still id="Case003Cover" component={Case003Cover} width={1080} height={1920} defaultProps={{ guides: false }} />
+        <Composition
+          id="Case003"
+          component={Case003}
+          durationInFrames={CASE003_FRAMES}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ showSafeZone: false }}
+        />
+        {/* storyboard: stills of Case003 at storyboard.ts SB_SCENES frames (render-case003.sh storyboard) */}
       </Folder>
       <Folder name="Templates">
         <Composition

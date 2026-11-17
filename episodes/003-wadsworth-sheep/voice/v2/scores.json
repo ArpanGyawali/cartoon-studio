@@ -1,0 +1,118 @@
+{
+ "N03": [
+  {
+   "seed": 101,
+   "tempo": 0.863,
+   "wer": 0.0,
+   "speech": 7.26,
+   "wpm": 190,
+   "heard": "They tried food. She bolted. They brought another sheep and a goat as bait. Nothing. Even the sheriff's attempt was a no -go."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.88,
+   "wer": 0.0,
+   "speech": 7.28,
+   "wpm": 190,
+   "heard": "They tried food. She bolted. They brought another sheep and a goat as bait. Nothing. Even the sheriff's attempt was a no -go."
+  },
+  {
+   "seed": 202,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 7.04,
+   "wpm": 196,
+   "heard": "They tried food. She bolted. They brought another sheep and a goat as bait. Nothing. Even the sheriff's attempt was a no -go."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 7.0,
+   "wpm": 197,
+   "heard": "They tried food. She bolted. They brought another sheep and a goat, as bait. Nothing. Even the sheriff's attempt was a no -go."
+  },
+  {
+   "seed": 303,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 6.7,
+   "wpm": 206,
+   "heard": "They tried food, she bolted. They brought another sheep and a goat as bait. Nothing. Even the sheriff's attempt was a no -go."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.85,
+   "wer": 0.043,
+   "speech": 6.84,
+   "wpm": 202,
+   "heard": "They try food. She bolted. They brought another sheep and a goat, as bait, nothing. Even the sheriff's attempt was a no -go."
+  }
+ ],
+ "P01": [
+  {
+   "seed": 707,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.85,
+   "wpm": 189,
+   "heard": "but it took 45 days and a teenager."
+  },
+  {
+   "seed": 808,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.84,
+   "wpm": 190,
+   "heard": "but it took 45 days, and a teenager."
+  },
+  {
+   "seed": 101,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.81,
+   "wpm": 192,
+   "heard": "But it took 45 days and a teenager."
+  },
+  {
+   "seed": 606,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.8,
+   "wpm": 193,
+   "heard": "but it took 45 days and a teenager."
+  },
+  {
+   "seed": 505,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.92,
+   "wpm": 185,
+   "heard": "but it took 45 days and a teenager."
+  },
+  {
+   "seed": 404,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.95,
+   "wpm": 183,
+   "heard": "but it took 45 days and a teenager."
+  },
+  {
+   "seed": 303,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.97,
+   "wpm": 182,
+   "heard": "but it took 45 days and a teenager."
+  },
+  {
+   "seed": 202,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.68,
+   "wpm": 201,
+   "heard": "but it took 45 days and a teenager."
+  }
+ ]
+}

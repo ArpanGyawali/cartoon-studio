@@ -41,11 +41,13 @@ export const Stamp: React.FC<{
   size?: number;
   /** Frame (relative) to lift it off again (optional). */
   until?: number;
-}> = ({ variant, caseNumber = 1, at = STAMP_LEAD, x, y, rotate = -8, size = 1, until }) => {
+  /** Custom label lines (e.g. ["FOOD:", "FAILED"]); overrides the variant's words, keeps its look. */
+  text?: string[];
+}> = ({ variant, caseNumber = 1, at = STAMP_LEAD, x, y, rotate = -8, size = 1, until, text }) => {
   const frame = useCurrentFrame();
   if (frame < at - STAMP_LEAD) return null;
   if (until !== undefined && frame > until + 4) return null;
-  const lines = variant === "case" ? [caseLabel(caseNumber)] : LABEL[variant];
+  const lines = text ?? (variant === "case" ? [caseLabel(caseNumber)] : LABEL[variant]);
   const drop = interpolate(frame, [at - STAMP_LEAD, at], [1.9, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",

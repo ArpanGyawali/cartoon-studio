@@ -9,3 +9,6 @@ episodes/002-brown-mms/voice/final/
 episodes/002-brown-mms/voice/v3test/out/
 remotion/public/episodes/002/voice/
 remotion/public/episodes/002/lipsync/
+# Case #003: superseded v1 public voices/lipsync (voice_v2 holds the full set; the v1 takes stay in episodes/003-wadsworth-sheep/voice/v1)
+remotion/public/episodes/003/voice_v1/
+remotion/public/episodes/003/lipsync_v1/

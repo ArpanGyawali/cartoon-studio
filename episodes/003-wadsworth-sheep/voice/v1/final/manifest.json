@@ -1,0 +1,1099 @@
+{
+ "episode": "003-wadsworth-sheep",
+ "script": "episodes/003-wadsworth-sheep/script-v2.1.md",
+ "sample_rate": 48000,
+ "voices": {
+  "narrator": "v3 bm_fable ref (Kokoro speed 1.15), whole scene per call, SoX tempo per line (target 190 wpm, 0.85-1.10) + pitch -150 cents",
+  "mr_sure": "am_puck, +5 st (formants +2.5)",
+  "proof": "af_heart, no post"
+ },
+ "note": "words: script words with s/e in seconds from the file start (ASR-aligned when counts match)",
+ "lines": [
+  {
+   "order": 1,
+   "id": "N01",
+   "file": "N01.wav",
+   "scene": 1,
+   "speaker": "narrator",
+   "text": "How on EARTH did it take forty-five days and an entire search operation... to catch ONE sheep?",
+   "duration": 5.51,
+   "speech": 5.17,
+   "speech_onset": 0.2,
+   "speech_offset": 5.37,
+   "seed": 505,
+   "wer": 0.0,
+   "wpm": 209,
+   "tempo": 0.85,
+   "settings": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.5,
+    "temperature": 0.8
+   },
+   "split": false,
+   "words": [
+    {
+     "w": "How",
+     "s": 0.0,
+     "e": 0.38
+    },
+    {
+     "w": "on",
+     "s": 0.38,
+     "e": 0.56
+    },
+    {
+     "w": "EARTH",
+     "s": 0.56,
+     "e": 0.9
+    },
+    {
+     "w": "did",
+     "s": 0.9,
+     "e": 1.14
+    },
+    {
+     "w": "it",
+     "s": 1.14,
+     "e": 1.3
+    },
+    {
+     "w": "take",
+     "s": 1.3,
+     "e": 1.5
+    },
+    {
+     "w": "forty-five",
+     "s": 1.5,
+     "e": 2.0
+    },
+    {
+     "w": "days",
+     "s": 2.0,
+     "e": 2.38
+    },
+    {
+     "w": "and",
+     "s": 2.38,
+     "e": 2.6
+    },
+    {
+     "w": "an",
+     "s": 2.6,
+     "e": 2.76
+    },
+    {
+     "w": "entire",
+     "s": 2.76,
+     "e": 3.22
+    },
+    {
+     "w": "search",
+     "s": 3.22,
+     "e": 3.56
+    },
+    {
+     "w": "operation\u2026",
+     "s": 3.56,
+     "e": 4.1
+    },
+    {
+     "w": "to",
+     "s": 4.1,
+     "e": 4.42
+    },
+    {
+     "w": "catch",
+     "s": 4.42,
+     "e": 4.66
+    },
+    {
+     "w": "ONE",
+     "s": 4.66,
+     "e": 4.94
+    },
+    {
+     "w": "sheep?",
+     "s": 4.94,
+     "e": 5.28
+    }
+   ]
+  },
+  {
+   "order": 2,
+   "id": "S01",
+   "file": "S01.wav",
+   "scene": 2,
+   "speaker": "mr_sure",
+   "text": "It's a sheep. Just grab it!",
+   "duration": 2.08,
+   "speech": 1.83,
+   "speech_onset": 0.14,
+   "speech_offset": 1.97,
+   "seed": 707,
+   "wer": 0.0,
+   "wpm": 197,
+   "tempo": null,
+   "settings": {
+    "exaggeration": 0.85,
+    "cfg_weight": 0.3,
+    "temperature": 0.8
+   },
+   "split": true,
+   "words": [
+    {
+     "w": "It's",
+     "s": 0.0,
+     "e": 0.34
+    },
+    {
+     "w": "a",
+     "s": 0.34,
+     "e": 0.44
+    },
+    {
+     "w": "sheep.",
+     "s": 0.44,
+     "e": 0.8
+    },
+    {
+     "w": "Just",
+     "s": 1.22,
+     "e": 1.4
+    },
+    {
+     "w": "grab",
+     "s": 1.4,
+     "e": 1.74
+    },
+    {
+     "w": "it!",
+     "s": 1.74,
+     "e": 1.98
+    }
+   ]
+  },
+  {
+   "order": 3,
+   "id": "N02",
+   "file": "N02.wav",
+   "scene": 3,
+   "speaker": "narrator",
+   "text": "Wadsworth, Ohio. A homeowner spots a goat in her yard. A sanctuary checks the photo: not a goat. An American Blackbelly sheep... on the loose since September.",
+   "duration": 9.0,
+   "speech": 8.52,
+   "speech_onset": 0.13,
+   "speech_offset": 8.65,
+   "seed": 101,
+   "wer": 0.074,
+   "wpm": 190,
+   "tempo": 0.917,
+   "settings": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.5,
+    "temperature": 0.8
+   },
+   "split": false,
+   "words": [
+    {
+     "w": "Wadsworth,",
+     "s": 0.13,
+     "e": 0.785
+    },
+    {
+     "w": "Ohio.",
+     "s": 0.785,
+     "e": 1.113
+    },
+    {
+     "w": "A",
+     "s": 1.113,
+     "e": 1.179
+    },
+    {
+     "w": "homeowner",
+     "s": 1.179,
+     "e": 1.768
+    },
+    {
+     "w": "spots",
+     "s": 1.768,
+     "e": 2.096
+    },
+    {
+     "w": "a",
+     "s": 2.096,
+     "e": 2.162
+    },
+    {
+     "w": "goat",
+     "s": 2.162,
+     "e": 2.424
+    },
+    {
+     "w": "in",
+     "s": 2.424,
+     "e": 2.555
+    },
+    {
+     "w": "her",
+     "s": 2.555,
+     "e": 2.752
+    },
+    {
+     "w": "yard.",
+     "s": 2.752,
+     "e": 3.079
+    },
+    {
+     "w": "A",
+     "s": 3.079,
+     "e": 3.145
+    },
+    {
+     "w": "sanctuary",
+     "s": 3.145,
+     "e": 3.735
+    },
+    {
+     "w": "checks",
+     "s": 3.735,
+     "e": 4.128
+    },
+    {
+     "w": "the",
+     "s": 4.128,
+     "e": 4.324
+    },
+    {
+     "w": "photo:",
+     "s": 4.324,
+     "e": 4.718
+    },
+    {
+     "w": "not",
+     "s": 4.718,
+     "e": 4.914
+    },
+    {
+     "w": "a",
+     "s": 4.914,
+     "e": 4.98
+    },
+    {
+     "w": "goat.",
+     "s": 4.98,
+     "e": 5.308
+    },
+    {
+     "w": "An",
+     "s": 5.308,
+     "e": 5.439
+    },
+    {
+     "w": "American",
+     "s": 5.439,
+     "e": 5.963
+    },
+    {
+     "w": "Blackbelly",
+     "s": 5.963,
+     "e": 6.618
+    },
+    {
+     "w": "sheep\u2026",
+     "s": 6.618,
+     "e": 7.012
+    },
+    {
+     "w": "on",
+     "s": 7.012,
+     "e": 7.143
+    },
+    {
+     "w": "the",
+     "s": 7.143,
+     "e": 7.339
+    },
+    {
+     "w": "loose",
+     "s": 7.339,
+     "e": 7.667
+    },
+    {
+     "w": "since",
+     "s": 7.667,
+     "e": 7.995
+    },
+    {
+     "w": "September.",
+     "s": 7.995,
+     "e": 8.65
+    }
+   ],
+   "tts_text": "Wadsworth, Ohio. A homeowner spots a goat in her yard. A sanctuary checks the photo: not a goat. An American Black-belly sheep... on the loose since September."
+  },
+  {
+   "order": 4,
+   "id": "S02",
+   "file": "S02.wav",
+   "scene": 4,
+   "speaker": "mr_sure",
+   "text": "Pfft. She'll come home when she's hungry.",
+   "duration": 2.44,
+   "speech": 2.24,
+   "speech_onset": 0.08,
+   "speech_offset": 2.32,
+   "seed": 808,
+   "wer": 0.143,
+   "wpm": 187,
+   "tempo": null,
+   "settings": {
+    "exaggeration": 0.85,
+    "cfg_weight": 0.3,
+    "temperature": 0.8
+   },
+   "split": true,
+   "words": [
+    {
+     "w": "Pfft.",
+     "s": 0.0,
+     "e": 0.72
+    },
+    {
+     "w": "She'll",
+     "s": 0.98,
+     "e": 1.28
+    },
+    {
+     "w": "come",
+     "s": 1.28,
+     "e": 1.46
+    },
+    {
+     "w": "home",
+     "s": 1.46,
+     "e": 1.64
+    },
+    {
+     "w": "when",
+     "s": 1.64,
+     "e": 1.8
+    },
+    {
+     "w": "she's",
+     "s": 1.8,
+     "e": 2.06
+    },
+    {
+     "w": "hungry.",
+     "s": 2.06,
+     "e": 2.26
+    }
+   ]
+  },
+  {
+   "order": 5,
+   "id": "N03",
+   "file": "N03.wav",
+   "scene": 5,
+   "speaker": "narrator",
+   "text": "They tried food. She bolted. They brought another sheep... and a goat. Nothing. Even the sheriff's attempt was a 'no-go'.",
+   "duration": 6.8,
+   "speech": 6.63,
+   "speech_onset": 0.07,
+   "speech_offset": 6.7,
+   "seed": 202,
+   "wer": 0.0,
+   "wpm": 190,
+   "tempo": 0.995,
+   "settings": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.5,
+    "temperature": 0.8
+   },
+   "split": false,
+   "words": [
+    {
+     "w": "They",
+     "s": 0.07,
+     "e": 0.335
+    },
+    {
+     "w": "tried",
+     "s": 0.335,
+     "e": 0.667
+    },
+    {
+     "w": "food.",
+     "s": 0.667,
+     "e": 0.998
+    },
+    {
+     "w": "She",
+     "s": 0.998,
+     "e": 1.197
+    },
+    {
+     "w": "bolted.",
+     "s": 1.197,
+     "e": 1.661
+    },
+    {
+     "w": "They",
+     "s": 1.661,
+     "e": 1.926
+    },
+    {
+     "w": "brought",
+     "s": 1.926,
+     "e": 2.391
+    },
+    {
+     "w": "another",
+     "s": 2.391,
+     "e": 2.855
+    },
+    {
+     "w": "sheep\u2026",
+     "s": 2.855,
+     "e": 3.252
+    },
+    {
+     "w": "and",
+     "s": 3.252,
+     "e": 3.451
+    },
+    {
+     "w": "a",
+     "s": 3.451,
+     "e": 3.518
+    },
+    {
+     "w": "goat.",
+     "s": 3.518,
+     "e": 3.849
+    },
+    {
+     "w": "Nothing.",
+     "s": 3.849,
+     "e": 4.38
+    },
+    {
+     "w": "Even",
+     "s": 4.38,
+     "e": 4.645
+    },
+    {
+     "w": "the",
+     "s": 4.645,
+     "e": 4.844
+    },
+    {
+     "w": "sheriff's",
+     "s": 4.844,
+     "e": 5.44
+    },
+    {
+     "w": "attempt",
+     "s": 5.44,
+     "e": 5.904
+    },
+    {
+     "w": "was",
+     "s": 5.904,
+     "e": 6.103
+    },
+    {
+     "w": "a",
+     "s": 6.103,
+     "e": 6.17
+    },
+    {
+     "w": "'no-go'.",
+     "s": 6.17,
+     "e": 6.7
+    }
+   ]
+  },
+  {
+   "order": 6,
+   "id": "N04",
+   "file": "N04.wav",
+   "scene": 6,
+   "speaker": "narrator",
+   "text": "Volunteers made an event: 'Catching the Wadsworth Sheep'. Then locals spotted her... by the KFC. Out came a drone, to chase her back.",
+   "duration": 7.53,
+   "speech": 7.25,
+   "speech_onset": 0.17,
+   "speech_offset": 7.42,
+   "seed": 202,
+   "wer": 0.0,
+   "wpm": 190,
+   "tempo": 0.909,
+   "settings": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.5,
+    "temperature": 0.8
+   },
+   "split": false,
+   "words": [
+    {
+     "w": "Volunteers",
+     "s": 0.0,
+     "e": 0.66
+    },
+    {
+     "w": "made",
+     "s": 0.66,
+     "e": 0.94
+    },
+    {
+     "w": "an",
+     "s": 0.94,
+     "e": 1.1
+    },
+    {
+     "w": "event:",
+     "s": 1.1,
+     "e": 1.42
+    },
+    {
+     "w": "'Catching",
+     "s": 1.68,
+     "e": 1.92
+    },
+    {
+     "w": "the",
+     "s": 1.92,
+     "e": 2.12
+    },
+    {
+     "w": "Wadsworth",
+     "s": 2.12,
+     "e": 2.46
+    },
+    {
+     "w": "Sheep'.",
+     "s": 2.46,
+     "e": 2.86
+    },
+    {
+     "w": "Then",
+     "s": 3.24,
+     "e": 3.34
+    },
+    {
+     "w": "locals",
+     "s": 3.34,
+     "e": 3.68
+    },
+    {
+     "w": "spotted",
+     "s": 3.68,
+     "e": 4.04
+    },
+    {
+     "w": "her\u2026",
+     "s": 4.04,
+     "e": 4.24
+    },
+    {
+     "w": "by",
+     "s": 4.24,
+     "e": 4.56
+    },
+    {
+     "w": "the",
+     "s": 4.56,
+     "e": 4.7
+    },
+    {
+     "w": "KFC.",
+     "s": 4.7,
+     "e": 5.24
+    },
+    {
+     "w": "Out",
+     "s": 5.72,
+     "e": 5.8
+    },
+    {
+     "w": "came",
+     "s": 5.8,
+     "e": 6.0
+    },
+    {
+     "w": "a",
+     "s": 6.0,
+     "e": 6.16
+    },
+    {
+     "w": "drone,",
+     "s": 6.16,
+     "e": 6.46
+    },
+    {
+     "w": "to",
+     "s": 6.46,
+     "e": 6.8
+    },
+    {
+     "w": "chase",
+     "s": 6.8,
+     "e": 6.98
+    },
+    {
+     "w": "her",
+     "s": 6.98,
+     "e": 7.16
+    },
+    {
+     "w": "back.",
+     "s": 7.16,
+     "e": 7.34
+    }
+   ],
+   "tts_text": "Volunteers made an event: Catching the Wadsworth Sheep. Then locals spotted her... by the K F C. Out came a drone, to chase her back."
+  },
+  {
+   "order": 7,
+   "id": "N05",
+   "file": "N05.wav",
+   "scene": 7,
+   "speaker": "narrator",
+   "text": "Finally, a call for someone who can actually use a rope. Enter a teenage roper... and her horse, Cat.",
+   "duration": 6.31,
+   "speech": 6.01,
+   "speech_onset": 0.2,
+   "speech_offset": 6.21,
+   "seed": 101,
+   "wer": 0.053,
+   "wpm": 190,
+   "tempo": 0.917,
+   "settings": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.5,
+    "temperature": 0.8
+   },
+   "split": false,
+   "words": [
+    {
+     "w": "Finally,",
+     "s": 0.0,
+     "e": 0.64
+    },
+    {
+     "w": "a",
+     "s": 0.98,
+     "e": 1.06
+    },
+    {
+     "w": "call",
+     "s": 1.06,
+     "e": 1.28
+    },
+    {
+     "w": "for",
+     "s": 1.28,
+     "e": 1.46
+    },
+    {
+     "w": "someone",
+     "s": 1.46,
+     "e": 1.66
+    },
+    {
+     "w": "who",
+     "s": 1.66,
+     "e": 1.8
+    },
+    {
+     "w": "can",
+     "s": 1.8,
+     "e": 1.94
+    },
+    {
+     "w": "actually",
+     "s": 1.94,
+     "e": 2.28
+    },
+    {
+     "w": "use",
+     "s": 2.28,
+     "e": 2.64
+    },
+    {
+     "w": "a",
+     "s": 2.64,
+     "e": 2.82
+    },
+    {
+     "w": "rope.",
+     "s": 2.82,
+     "e": 3.06
+    },
+    {
+     "w": "Enter",
+     "s": 3.68,
+     "e": 3.88
+    },
+    {
+     "w": "a",
+     "s": 3.88,
+     "e": 4.14
+    },
+    {
+     "w": "teenage",
+     "s": 4.14,
+     "e": 4.4
+    },
+    {
+     "w": "roper\u2026",
+     "s": 4.4,
+     "e": 4.84
+    },
+    {
+     "w": "and",
+     "s": 4.84,
+     "e": 5.12
+    },
+    {
+     "w": "her",
+     "s": 5.12,
+     "e": 5.3
+    },
+    {
+     "w": "horse,",
+     "s": 5.3,
+     "e": 5.66
+    },
+    {
+     "w": "Cat.",
+     "s": 5.96,
+     "e": 6.08
+    }
+   ]
+  },
+  {
+   "order": 8,
+   "id": "N06",
+   "file": "N06.wav",
+   "scene": 8,
+   "speaker": "narrator",
+   "text": "For hours, every time they got close, the sheep turned. Until finally... SHE GOT HER!",
+   "duration": 4.98,
+   "speech": 4.74,
+   "speech_onset": 0.11,
+   "speech_offset": 4.85,
+   "seed": 303,
+   "wer": 0.0,
+   "wpm": 190,
+   "tempo": 1.001,
+   "settings": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.5,
+    "temperature": 0.8
+   },
+   "split": false,
+   "words": [
+    {
+     "w": "For",
+     "s": 0.0,
+     "e": 0.24
+    },
+    {
+     "w": "hours,",
+     "s": 0.24,
+     "e": 0.62
+    },
+    {
+     "w": "every",
+     "s": 0.9,
+     "e": 1.06
+    },
+    {
+     "w": "time",
+     "s": 1.06,
+     "e": 1.3
+    },
+    {
+     "w": "they",
+     "s": 1.3,
+     "e": 1.42
+    },
+    {
+     "w": "got",
+     "s": 1.42,
+     "e": 1.58
+    },
+    {
+     "w": "close,",
+     "s": 1.58,
+     "e": 1.86
+    },
+    {
+     "w": "the",
+     "s": 1.86,
+     "e": 2.04
+    },
+    {
+     "w": "sheep",
+     "s": 2.04,
+     "e": 2.3
+    },
+    {
+     "w": "turned.",
+     "s": 2.3,
+     "e": 2.76
+    },
+    {
+     "w": "Until",
+     "s": 3.24,
+     "e": 3.34
+    },
+    {
+     "w": "finally\u2026",
+     "s": 3.34,
+     "e": 3.82
+    },
+    {
+     "w": "SHE",
+     "s": 4.18,
+     "e": 4.3
+    },
+    {
+     "w": "GOT",
+     "s": 4.3,
+     "e": 4.5
+    },
+    {
+     "w": "HER!",
+     "s": 4.5,
+     "e": 4.74
+    }
+   ]
+  },
+  {
+   "order": 9,
+   "id": "N07",
+   "file": "N07.wav",
+   "scene": 10,
+   "speaker": "narrator",
+   "text": "Now she's getting the princess treatment at the sanctuary... with a new name, honoring the girl who caught her.",
+   "duration": 6.26,
+   "speech": 5.79,
+   "speech_onset": 0.14,
+   "speech_offset": 5.93,
+   "seed": 303,
+   "wer": 0.0,
+   "wpm": 197,
+   "tempo": 0.85,
+   "settings": {
+    "exaggeration": 0.65,
+    "cfg_weight": 0.5,
+    "temperature": 0.8
+   },
+   "split": false,
+   "words": [
+    {
+     "w": "Now",
+     "s": 0.0,
+     "e": 0.62
+    },
+    {
+     "w": "she's",
+     "s": 0.62,
+     "e": 0.92
+    },
+    {
+     "w": "getting",
+     "s": 0.92,
+     "e": 1.14
+    },
+    {
+     "w": "the",
+     "s": 1.14,
+     "e": 1.32
+    },
+    {
+     "w": "princess",
+     "s": 1.32,
+     "e": 1.62
+    },
+    {
+     "w": "treatment",
+     "s": 1.62,
+     "e": 2.04
+    },
+    {
+     "w": "at",
+     "s": 2.04,
+     "e": 2.24
+    },
+    {
+     "w": "the",
+     "s": 2.24,
+     "e": 2.4
+    },
+    {
+     "w": "sanctuary\u2026",
+     "s": 2.4,
+     "e": 2.84
+    },
+    {
+     "w": "with",
+     "s": 2.84,
+     "e": 3.3
+    },
+    {
+     "w": "a",
+     "s": 3.3,
+     "e": 3.48
+    },
+    {
+     "w": "new",
+     "s": 3.48,
+     "e": 3.68
+    },
+    {
+     "w": "name,",
+     "s": 3.68,
+     "e": 4.06
+    },
+    {
+     "w": "honoring",
+     "s": 4.06,
+     "e": 4.64
+    },
+    {
+     "w": "the",
+     "s": 4.64,
+     "e": 4.92
+    },
+    {
+     "w": "girl",
+     "s": 4.92,
+     "e": 5.1
+    },
+    {
+     "w": "who",
+     "s": 5.1,
+     "e": 5.26
+    },
+    {
+     "w": "caught",
+     "s": 5.26,
+     "e": 5.54
+    },
+    {
+     "w": "her.",
+     "s": 5.54,
+     "e": 5.82
+    }
+   ]
+  },
+  {
+   "order": 10,
+   "id": "S03",
+   "file": "S03.wav",
+   "scene": 11,
+   "speaker": "mr_sure",
+   "text": "See? I said grab it!",
+   "duration": 1.78,
+   "speech": 1.61,
+   "speech_onset": 0.08,
+   "speech_offset": 1.69,
+   "seed": 808,
+   "wer": 0.0,
+   "wpm": 186,
+   "tempo": null,
+   "settings": {
+    "exaggeration": 0.6,
+    "cfg_weight": 0.4,
+    "temperature": 0.8
+   },
+   "split": true,
+   "words": [
+    {
+     "w": "See?",
+     "s": 0.0,
+     "e": 0.36
+    },
+    {
+     "w": "I",
+     "s": 0.84,
+     "e": 1.0
+    },
+    {
+     "w": "said",
+     "s": 1.0,
+     "e": 1.2
+    },
+    {
+     "w": "grab",
+     "s": 1.2,
+     "e": 1.5
+    },
+    {
+     "w": "it!",
+     "s": 1.5,
+     "e": 1.7
+    }
+   ]
+  },
+  {
+   "order": 11,
+   "id": "P01",
+   "file": "P01.wav",
+   "scene": 11,
+   "speaker": "proof",
+   "text": "Forty-five days. One teenager. You first.",
+   "duration": 3.58,
+   "speech": 3.38,
+   "speech_onset": 0.11,
+   "speech_offset": 3.49,
+   "seed": 404,
+   "wer": 0.0,
+   "wpm": 124,
+   "tempo": null,
+   "settings": {
+    "exaggeration": 0.35,
+    "cfg_weight": 0.5,
+    "temperature": 0.7
+   },
+   "split": false,
+   "words": [
+    {
+     "w": "Forty-five",
+     "s": 0.0,
+     "e": 0.56
+    },
+    {
+     "w": "days.",
+     "s": 0.56,
+     "e": 1.18
+    },
+    {
+     "w": "One",
+     "s": 1.66,
+     "e": 1.94
+    },
+    {
+     "w": "teenager.",
+     "s": 1.94,
+     "e": 2.44
+    },
+    {
+     "w": "You",
+     "s": 2.94,
+     "e": 3.02
+    },
+    {
+     "w": "first.",
+     "s": 3.02,
+     "e": 3.24
+    }
+   ]
+  }
+ ]
+}
