@@ -23,16 +23,23 @@ export type GuessCloudProps = {
   popAt?: number;
   fontSize?: number;
   tilt?: number;
+  /** 0..1: the right half sags like a leaking balloon (a guess that is only half wrong). */
+  deflate?: number;
 };
 
 const FILL = palette.lampPale;
 
 /** Lumpy cloud outline around an ellipse; every bump wobbles with noise (never a clean pill). */
-const cloud = (rx: number, ry: number, frame: number, seed: string, bumps = 11) => {
+const cloud = (rx: number, ry: number, frame: number, seed: string, bumps = 11, deflate = 0) => {
+  // the leaking side: x > 0 shrinks towards the centre line and sags
+  const sagK = (x: number) => (deflate > 0 ? Math.max(0, Math.min(1, x / (rx * 0.5))) * deflate : 0);
   const pts = Array.from({ length: bumps }, (_, i) => {
     const a = (i / bumps) * Math.PI * 2 + 0.3;
     const wob = 1 + noise2D(`${seed}-r`, i * 0.9, frame / 14) * 0.05;
-    return { x: Math.cos(a) * rx * wob, y: Math.sin(a) * ry * wob };
+    const x0 = Math.cos(a) * rx * wob;
+    const y0 = Math.sin(a) * ry * wob;
+    const k = sagK(x0);
+    return { x: x0 * (1 - 0.16 * k), y: y0 * (1 - 0.55 * k) + ry * 0.62 * k };
   });
   let d = `M ${pts[0].x.toFixed(1)} ${pts[0].y.toFixed(1)}`;
   for (let i = 0; i < bumps; i++) {
@@ -41,13 +48,13 @@ const cloud = (rx: number, ry: number, frame: number, seed: string, bumps = 11) 
     const mx = (p0.x + p1.x) / 2;
     const my = (p0.y + p1.y) / 2;
     const ol = Math.hypot(mx, my) || 1;
-    const bulge = 34 + noise2D(`${seed}-b`, i, frame / 18) * 8 + (i % 3) * 6;
+    const bulge = (34 + noise2D(`${seed}-b`, i, frame / 18) * 8 + (i % 3) * 6) * (1 - 0.75 * sagK(mx));
     d += ` Q ${(mx + (mx / ol) * bulge).toFixed(1)} ${(my + (my / ol) * bulge).toFixed(1)} ${p1.x.toFixed(1)} ${p1.y.toFixed(1)}`;
   }
   return d + " Z";
 };
 
-export const GuessCloud: React.FC<GuessCloudProps> = ({ text, x, y, w = 560, tailTo, at = 0, popAt, fontSize = 64, tilt = -4 }) => {
+export const GuessCloud: React.FC<GuessCloudProps> = ({ text, x, y, w = 560, tailTo, at = 0, popAt, fontSize = 64, tilt = -4, deflate = 0 }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   if (frame < at) return null;
@@ -60,7 +67,7 @@ export const GuessCloud: React.FC<GuessCloudProps> = ({ text, x, y, w = 560, tai
   const rx = w / 2 - 30;
   const lines = text.length > 14 ? 2 : 1;
   const ry = fontSize * (lines === 2 ? 1.15 : 0.78) + 18;
-  const d = cloud(rx, ry, frame, "guess");
+  const d = cloud(rx, ry, frame, "guess", 11, deflate);
   const tag = (
     <g transform={`translate(${-rx * 0.78} ${-ry - 26}) rotate(-12)`}>
       <rect x={-8} y={-8} width={172} height={66} rx={14} fill={colors.paper} />
@@ -161,7 +168,7 @@ export const GuessCloud: React.FC<GuessCloudProps> = ({ text, x, y, w = 560, tai
         <path d={d} fill={FILL} stroke={over ? colors.stamp : colors.ink} strokeWidth={7} strokeLinejoin="round" />
         {/* a dashed inner line: "imagined", not printed */}
         <path d={d} fill="none" stroke={palette.lampDeep} strokeWidth={4} strokeDasharray="14 12" transform="scale(0.86)" />
-        <foreignObject x={-rx} y={-ry} width={rx * 2} height={ry * 2}>
+        <foreignObject x={-rx} y={-ry} width={rx * 2 * (1 - 0.2 * deflate)} height={ry * 2}>
           <div
             style={{
               width: "100%",

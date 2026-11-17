@@ -42,6 +42,9 @@ export const CaseFolder: React.FC<CaseFolderProps> = ({
   const H = 330;
   const k = width / W;
   const label = caseLabel(caseNumber);
+  // teases longer than ~18 characters do not fit one line: break after the first word
+  const tw = tease.trim().split(/\s+/);
+  const teaseLines = tease.length > 18 && tw.length > 1 ? [tw.slice(0, 2).join(" ").length <= 16 ? tw.slice(0, 2).join(" ") : tw[0], tw.slice(tw.slice(0, 2).join(" ").length <= 16 ? 2 : 1).join(" ")] : [tease];
   return (
     <div
       style={{
@@ -87,14 +90,16 @@ export const CaseFolder: React.FC<CaseFolderProps> = ({
           </g>
         ) : null}
         {/* the next-case tease, three words, big */}
-        <text x={40} y={H - 112} fontFamily={fonts.mono} fontWeight={800} fontSize={26} fill={palette.deskDark}>
+        <text x={40} y={(teaseLines.length > 1 ? H - 150 : H - 112)} fontFamily={fonts.mono} fontWeight={800} fontSize={26} fill={palette.deskDark}>
           NEXT CASE
         </text>
-        <text x={40} y={H - 40} fontFamily={fonts.display} fontWeight={800} fontSize={tease.length > 16 ? 50 : 60} fill={colors.ink}>
-          {tease}
-        </text>
+        {teaseLines.map((l, i) => (
+          <text key={i} x={40} y={teaseLines.length > 1 ? H - 88 + i * 58 : H - 40} fontFamily={fonts.display} fontWeight={800} fontSize={teaseLines.length > 1 ? 58 : tease.length > 16 ? 50 : 60} fill={colors.ink}>
+            {l}
+          </text>
+        ))}
         {bad ? (
-          <text x={40} y={H - 150} fontFamily={fonts.mono} fontWeight={800} fontSize={22} fill={colors.stamp}>
+          <text x={40} y={H - 190} fontFamily={fonts.mono} fontWeight={800} fontSize={22} fill={colors.stamp}>
             {`TEASE MUST BE 3 WORDS (HAS ${words})`}
           </text>
         ) : null}

@@ -11,9 +11,11 @@ export type QuestionCardProps = {
   /** Top edge in px; defaults to just inside the top safe band. */
   top?: number;
   tilt?: number;
+  /** Type size, px (default: the question size). Use "\n" in `text` for a chosen line break. */
+  fontSize?: number;
 };
 
-export const QuestionCard: React.FC<QuestionCardProps> = ({ text, at = 0, top, tilt = -2 }) => {
+export const QuestionCard: React.FC<QuestionCardProps> = ({ text, at = 0, top, tilt = -2, fontSize = typeScale.question }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const words = wordCount(text);
@@ -46,7 +48,8 @@ export const QuestionCard: React.FC<QuestionCardProps> = ({ text, at = 0, top, t
           boxShadow: `0 0 0 ${stroke.rim + 1}px ${colors.paper}, 10px 12px 0 ${stroke.rim}px rgba(0,0,0,0.35)`,
           fontFamily: fonts.display,
           fontWeight: 800,
-          fontSize: typeScale.question,
+          fontSize,
+          whiteSpace: "pre-line",
           lineHeight: 1.0,
           color: colors.ink,
           textAlign: "center",

@@ -14,7 +14,7 @@ import type { MouthShape } from "../lib/lipsync";
 import { InkStroke, inked, RigFrame, type RigPlacement } from "./RigFrame";
 import { GeneralHat } from "../props/GeneralHat";
 
-export type SurePoseName = "resting" | "catchphrase" | "caughtOut" | "point" | "shrug" | "tieAdjust" | "count" | "sip";
+export type SurePoseName = "resting" | "catchphrase" | "caughtOut" | "point" | "shrug" | "tieAdjust" | "count" | "sip" | "airGuitar" | "armsWide" | "present";
 export type BrowShape = "neutral" | "raised" | "smug" | "worried" | "sure";
 export type EyeShape = "open" | "half" | "wide" | "closed";
 
@@ -109,6 +109,24 @@ const DEFS: Record<SurePoseName, PoseDef> = {
     backElbow: pt(86, -16),
     frontFinger: 0, backFinger: 0, curlDroop: -4, tieFlip: 0, lid: 0.95, eyeScale: 1, brows: "raised", mouth: "A",
   },
+  // air guitar (Case #002): leaning back, back hand out on the "neck", front hand strumming at the belly
+  airGuitar: {
+    lean: -10, squash: 1.02, headTilt: -12, sink: 0,
+    frontHand: pt(78, 118), backHand: pt(150, -64), frontBend: -1, backBend: -1,
+    frontFinger: 0, backFinger: 0, curlDroop: -14, tieFlip: -64, lid: 0.95, eyeScale: 1, brows: "raised", mouth: "D",
+  },
+  // "...fell through the floor!": both arms flung wide and high, eyes huge
+  armsWide: {
+    lean: -3, squash: 1.04, headTilt: -6, sink: 0,
+    frontHand: pt(-150, -96), backHand: pt(160, -104), frontBend: 1, backBend: -1,
+    frontFinger: 0, backFinger: 0, curlDroop: -8, tieFlip: -30, lid: 0, eyeScale: 1.22, brows: "raised", mouth: "D",
+  },
+  // hopefully holding something up beside his face (the tally board): back hand up at head height
+  present: {
+    lean: 3, squash: 1.01, headTilt: -4, sink: 0,
+    frontHand: pt(-36, 150), backHand: pt(118, -30), frontBend: 1, backBend: -1,
+    frontFinger: 0, backFinger: 0, curlDroop: -6, tieFlip: -10, lid: 0.05, eyeScale: 1.08, brows: "raised", mouth: "B",
+  },
 };
 
 const resolve = (d: PoseDef): SurePose => {
@@ -135,6 +153,9 @@ export const SURE_POSES: Record<SurePoseName, SurePose> = {
   tieAdjust: resolve(DEFS.tieAdjust),
   count: resolve(DEFS.count),
   sip: resolve(DEFS.sip),
+  airGuitar: resolve(DEFS.airGuitar),
+  armsWide: resolve(DEFS.armsWide),
+  present: resolve(DEFS.present),
 };
 
 const lerpPt = (a: Pt, b: Pt, t: number) => pt(lerp(a.x, b.x, t), lerp(a.y, b.y, t));
@@ -336,6 +357,12 @@ export type MrSureProps = RigPlacement & {
   holding?: "mug";
   /** The clip-on name badge on his chest ("MR. SURE / never wrong* / *so far"). On by default. */
   badge?: boolean;
+  /** Tiny sunglasses over his glasses: 0 = pushed up on the brow, 1 = flipped down. Omit for none. */
+  shades?: number;
+  /** 0..1: the sunglasses knocked off (fly up and to the front, spinning). */
+  shadesOff?: number;
+  /** 0..1: coffee splashed on the sunglasses (drops and drips). */
+  shadesDrip?: number;
 };
 
 /**
@@ -390,6 +417,9 @@ export const MrSure: React.FC<MrSureProps> = ({
   handTap = 0,
   holding,
   badge = true,
+  shades,
+  shadesOff = 0,
+  shadesDrip = 0,
   ...placement
 }) => {
   const frame = useCurrentFrame();
@@ -522,6 +552,27 @@ export const MrSure: React.FC<MrSureProps> = ({
                 </g>
               ) : null}
             </g>
+            {shades !== undefined && shadesOff < 1 ? (
+              <g transform={`translate(${glassesDrop * 0.35 + shadesOff * 260} ${glassesDrop - shadesOff * 300 + shadesOff * shadesOff * 120}) rotate(${shadesOff * 320} 74 -505)`}>
+                {/* tiny sunglasses: hinge on the brow line, flipped down over the glasses */}
+                <g transform={`translate(0 -505) scale(1 ${-0.55 + 1.55 * clamp01(shades)}) translate(0 505)`}>
+                  <path d="M 26 -500 L -92 -512" stroke={palette.ink} strokeWidth={6} strokeLinecap="round" />
+                  <path d="M 24 -503 L 68 -503 Q 70 -470 46 -466 Q 22 -468 24 -503 Z" fill={palette.ink} stroke={palette.ink} strokeWidth={5} strokeLinejoin="round" />
+                  <path d="M 80 -504 L 122 -504 Q 124 -472 101 -468 Q 78 -470 80 -504 Z" fill={palette.ink} stroke={palette.ink} strokeWidth={5} strokeLinejoin="round" />
+                  <path d="M 66 -503 L 82 -503" stroke={palette.ink} strokeWidth={6} />
+                  <path d="M 32 -496 L 44 -496 M 88 -497 L 98 -497" stroke="#FFFFFF" strokeWidth={4} strokeLinecap="round" opacity={0.75} />
+                </g>
+                {shadesDrip > 0.01 ? (
+                  <g opacity={clamp01(shadesDrip * 3)}>
+                    <circle cx={40} cy={-490} r={9 * shadesDrip} fill="#8A5A36" stroke={palette.ink} strokeWidth={2.5} />
+                    <circle cx={104} cy={-484} r={7 * shadesDrip} fill="#8A5A36" stroke={palette.ink} strokeWidth={2.5} />
+                    <path d={`M 40 -482 L 40 ${-482 + 26 * shadesDrip}`} stroke="#8A5A36" strokeWidth={6} strokeLinecap="round" />
+                    <path d={`M 110 -478 L 110 ${-478 + 18 * shadesDrip}`} stroke="#8A5A36" strokeWidth={5} strokeLinecap="round" />
+                    <circle cx={60} cy={-478} r={5 * shadesDrip} fill="#8A5A36" />
+                  </g>
+                ) : null}
+              </g>
+            ) : null}
             <Mouth shape={mouth ?? p.mouth} />
             {/* brows: thick blocks that rise past the head outline */}
             <path d={near} {...inked(palette.hair)} />

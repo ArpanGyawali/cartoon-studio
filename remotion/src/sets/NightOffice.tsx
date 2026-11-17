@@ -120,7 +120,7 @@ export type NightOfficeProps = {
   shelf?: ShelfItem[];
   lampOn?: boolean;
   /** Hide desk props that an episode wants to animate itself. */
-  hide?: ("stamp" | "mug" | "tray" | "lamp")[];
+  hide?: ("stamp" | "mug" | "tray" | "lamp" | "tally")[];
   /** Live picture on the story screen tile (rendered at full frame size, cover-fitted). */
   screenContent?: React.ReactNode;
 };
@@ -167,7 +167,15 @@ export const NightOffice: React.FC<NightOfficeProps> = ({
           cellH={SET.screens.cellH}
           lit={[0, 2, 4, 5]}
         />
-        <Tally x={478} y={482} scale={0.9} sure={tally.sure} proof={tally.proof} />
+        {hide.includes("tally") ? (
+          // the board has been taken down: a nail and the clean patch it left on the wall
+          <g>
+            <rect x={470} y={474} width={242} height={186} rx={8} fill={palette.nightLight} opacity={0.55} />
+            <circle cx={591} cy={470} r={7} {...inked(palette.paper, 3)} />
+          </g>
+        ) : (
+          <Tally x={478} y={482} scale={0.9} sure={tally.sure} proof={tally.proof} />
+        )}
         <Shelf x={730} y={575} width={230} items={["binders", "bottle"]} />
         <Shelf x={730} y={740} width={230} items={shelf} />
       </Plane>

@@ -1,4 +1,4 @@
-// Rubber stamps: CASE #NNN, THIS ACTUALLY HAPPENED, REPORTED, ALLEGED, WITHDRAWN.
+// Rubber stamps: CASE #NNN, THIS ACTUALLY HAPPENED, REPORTED, ALLEGED, WITHDRAWN, APPROVED, BANNED.
 // Stamp red only on large heavy type with an ink stroke (style.md: stamp on paper is 3.32:1).
 // Slams in over STAMP_LEAD frames, squashes on impact (volume-preserving), and exposes a shake hook.
 import React from "react";
@@ -7,7 +7,7 @@ import { colors, fonts } from "../theme";
 import { impactSquash, squash } from "../lib/springs";
 import { stampShake } from "../camera/Camera";
 
-export type StampVariant = "case" | "happened" | "reported" | "alleged" | "withdrawn" | "approved";
+export type StampVariant = "case" | "happened" | "reported" | "alleged" | "withdrawn" | "approved" | "banned";
 
 /** Frames between the stamp appearing and the thud. Put the camera shake / thud SFX on `at`. */
 export const STAMP_LEAD = 4;
@@ -18,6 +18,7 @@ const LABEL: Record<Exclude<StampVariant, "case">, string[]> = {
   alleged: ["ALLEGED"],
   withdrawn: ["WITHDRAWN"],
   approved: ["APPROVED"],
+  banned: ["BANNED"],
 };
 
 export const caseLabel = (n: number) => `CASE #${String(n).padStart(3, "0")}`;

@@ -415,6 +415,8 @@ export type ProofProps = RigPlacement & {
   headTilt?: number;
   /** 0..1 turns the head from profile/3-4 towards the camera (front view), e.g. to address the viewer. */
   faceCamera?: number;
+  /** Ear override 0 (up) .. 1 (flat): annoyance. Default comes from the pose. */
+  ears?: number;
 };
 
 const BOUNDS: [number, number, number, number] = [-320, -520, 640, 550];
@@ -435,6 +437,7 @@ export const Proof: React.FC<ProofProps> = ({
   mouth,
   headTilt = 0,
   faceCamera = 0,
+  ears,
   ...placement
 }) => {
   const frame = useCurrentFrame();
@@ -450,6 +453,7 @@ export const Proof: React.FC<ProofProps> = ({
     return blendPose(PROOF_POSES[b.from], PROOF_POSES[b.to], b.t);
   };
   const p = poseAt(frame);
+  if (ears !== undefined) p.head = { ...p.head, ears };
   const breath = breathe && p.kind !== "stand" ? Math.sin((frame / fps) * Math.PI * 2 * (p.kind === "curl" ? 0.22 : 0.3)) : 0;
   const s = extraSquash * (1 + breath * (p.kind === "curl" ? 0.025 : 0.01));
 
