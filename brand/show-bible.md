@@ -10,11 +10,11 @@
 Big Shorts fact channels are narrator-led with no characters; character-comedy history channels are long-form only. Ours is character comedy plus a true fact in under 40 s. The cast is the moat.
 
 ## Story first
-The viewer must understand what happened. The narrator tells the true story and the story world shows it, with a visual gag per scene. Mr. Sure is seasoning: the opening guess, at most two interruptions, and the caught-out ending (about 20-25% of screen time). Length follows the story, short and sweet. The script and then the storyboard are approved before animation. See CLAUDE.md "Story first".
+The viewer must understand what happened. The narrator tells the true story and the story world shows it, with a visual gag per scene. Mr. Sure is seasoning: the opening guess (a 2 s visual gag), at most one interruption (a setup the next shot disproves), and the caught-out ending (about 10-15% of screen time). Length follows the story, short and sweet. The script and then the storyboard are approved before animation. See CLAUDE.md "Story first".
 
 ## Guess vs fact (visual grammar)
-- Mr. Sure's guesses always appear in a wobbly thought-cloud caption with a small GUESS tag. Facts always appear in the solid paper pill or as stamps. Proof answers a guess with a short handover in her own voice ("He's sure. Let's check the file." or a variant), side-eyeing him.
-- Ending: the guess cloud floats back and pops like a balloon, Mr. Sure deflates ("Huh."), Proof gives the fact-check verdict in one line ("Fact check: ...", confirmed facts only) and chalks a tick on the wall tally (SURE 0 - PROOF N).
+- Mr. Sure's guesses always appear in a wobbly thought-cloud caption with a small GUESS tag. Facts always appear in the solid paper pill or as stamps. Proof answers a guess silently: a side-eye, a paw opens the file, a chirp. No spoken handover (Case #001 data: the 2-10 s ritual is where viewers left).
+- Ending: the guess cloud floats back and pops like a balloon, Mr. Sure deflates, Proof delivers the punchline (she produces or acts out the evidence) and gives the fact-check verdict in one line ("Fact check: ...", confirmed facts only) and chalks a tick on the wall tally (SURE 0 - PROOF N).
 
 - Mr. Sure wears a MR. SURE name badge ("never wrong*", footnote "*so far") so new viewers know who he is.
 
@@ -30,8 +30,10 @@ All three measure: do people stay past the first ~3 s, do they finish or replay,
 
 ## Retention rules
 - Strangest image + clear gap in frame 1. A named anchor (known person, brand, animal) in frame 1 when the story has one.
-- Spoken question up to 12 words; on-screen text 7 words or fewer.
-- Mr. Sure's wrong guess lands early (within about 5 s), then the story takes over. "Your guess?" ring (1.5 s) comes BEFORE his guess, not after.
+- Spoken hook up to 12 words: the absurd true outcome, not a question the viewer can already answer. Hook card text 7 words or fewer.
+- Mr. Sure's wrong guess is a 2 s visual gag; the story is running by 4 s. No "Your guess?" ring, no spoken handover.
+- Full spoken captions (2-4 words at a time, word-synced, key words highlighted) for every voice line.
+- Narration has energy and pace (about 180-190 wpm). No dead air in the story; the only silence is the punchline hold.
 - No separate end card. Case number and three-word tease sit on the folder during Proof's reaction; the last frame loops into the opening desk shot.
 - Riddles are single reels (about 20 s) that Mr. Sure botches, never compilations.
 

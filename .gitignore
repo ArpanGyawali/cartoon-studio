@@ -2,3 +2,10 @@
 node_modules/
 renders/
 .DS_Store
+__pycache__/
+# Case #002: superseded v1 voices and the narrator A/B test audio (scripts and notes are kept)
+episodes/002-brown-mms/voice/takes/
+episodes/002-brown-mms/voice/final/
+episodes/002-brown-mms/voice/v3test/out/
+remotion/public/episodes/002/voice/
+remotion/public/episodes/002/lipsync/

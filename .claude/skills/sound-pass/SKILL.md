@@ -4,7 +4,7 @@ description: Generate the voice lines and add sound effects and music to a compo
 ---
 
 # Sound pass
-1. Voice (see voice/SETUP.md and the chosen config in brand/sound-credits.md). One short sentence per generation call; spell out numbers ("Case fourteen"). Chatterbox standard model for acted lines; Turbo only for tagged reaction clips ("[chuckle]"), since Turbo ignores exaggeration and cfg_weight. Starting grid:
+1. Voice (see voice/SETUP.md and the chosen config in brand/sound-credits.md). Narrator: one call per scene paragraph (`tts.py --whole`), then SoX tempo per line targeting about 190 wpm (0.85-1.10) and pitch -150 cents (template: episodes/002-brown-mms/voice/voice_v2.py + run_v2.sh); a long line that would need tempo below 0.85 is re-rendered at exaggeration 0.5 with sentence calls joined by 0.12 s. Mr. Sure / Proof: short lines may split per sentence; spell out numbers ("Case fourteen"). Chatterbox standard model for acted lines; Turbo only for tagged reaction clips ("[chuckle]"), since Turbo ignores exaggeration and cfg_weight. Starting grid:
    | Line type | exaggeration | cfg_weight | temperature | takes |
    | --- | --- | --- | --- | --- |
    | neutral setup | 0.5 | 0.5 | 0.8 | 3 |
@@ -18,7 +18,7 @@ description: Generate the voice lines and add sound effects and music to a compo
 5. Mix: -14 LUFS integrated, true peak -1 dBTP. Music bed 18-22 dB under dialogue, ducked a further 6 dB under speech. Voice: high-pass 100 Hz, cut 250-400 Hz mud, lift 2-4 kHz presence. Stamp thud needs 150-250 Hz body plus a click (phones have no sub-bass). Check every mix on a phone speaker.
 
 ## Lessons from Case #001 (see docs/production-playbook.md sections 8-9)
-- Three distinct voices: narrator bm_fable (-1.5 st), Mr. Sure am_puck (+5 st, formants half-shifted), Proof af_heart. Measure the median pitch of every final line; there must be clear gaps (about 95-120 / 145 / 190 Hz).
+- Three distinct voices: narrator bm_fable v3 ref (Kokoro speed 1.15; SoX pitch -150 cents, never the phase vocoder), Mr. Sure am_puck (+5 st, formants half-shifted), Proof af_heart. Measure the median pitch of every final line; there must be clear gaps (about 95-120 / 145 / 190 Hz).
 - Render extra seeds for fragile lines (short catchphrases, "No.", "Twice."). Use Turbo "Huh... [sigh]" for the deflated huh.
 - Rhubarb lip-sync for Mr. Sure and Proof only.
 - Master with limit_audio.py, then linear two-pass loudnorm (-14 LUFS, ≤ -1 dBTP); fail on dynamic mode. Silence under the punchline hold.

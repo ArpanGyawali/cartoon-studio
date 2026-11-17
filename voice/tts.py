@@ -123,12 +123,13 @@ def trim(y, top_db=40, pad=0.04):
     return y[a:b]
 
 
-def synth(text, ref, kind="std", exaggeration=0.5, cfg_weight=0.5, temperature=0.8, seed=0, gap=0.3):
+def synth(text, ref, kind="std", exaggeration=0.5, cfg_weight=0.5, temperature=0.8, seed=0, gap=0.3, split=True):
     import numpy as np, torch
     ref = verify_ref(ref)
     m = model(kind)
     out = []
-    chunks = sentences(text) if kind == "std" else [text]  # Turbo: keep [chuckle]-style tags with their line
+    # split=False: the whole text (a scene paragraph) in one call, for natural flow (v3 rule, 2026-11-17).
+    chunks = sentences(text) if (kind == "std" and split) else [text]  # Turbo: keep [chuckle]-style tags with their line
     for i, s in enumerate(chunks):
         sd = int(seed) + 1000 * i
         random.seed(sd); np.random.seed(sd); torch.manual_seed(sd)
@@ -153,13 +154,13 @@ def write(path, y, sr):
 
 
 def cmd_line(a):
-    y, sr = synth(a.text, a.ref, a.model, a.exaggeration, a.cfg, a.temperature, a.seed, a.gap)
+    y, sr = synth(a.text, a.ref, a.model, a.exaggeration, a.cfg, a.temperature, a.seed, a.gap, split=not a.whole)
     write(a.out, y, sr)
     print(f"{a.out} {len(y) / sr:.2f} s")
 
 
 def run_jobs(path):
-    """jobs.jsonl rows: {id, text, ref, model: std|turbo, exaggeration, cfg_weight, temperature, seed, gap, out}.
+    """jobs.jsonl rows: {id, text, ref, model: std|turbo, exaggeration, cfg_weight, temperature, seed, gap, split (default true), out}.
     Every ref is verified up front, so a bad ref stops the job before any GPU work."""
     jobs = [json.loads(l) for l in open(path) if l.strip()]
     for r in sorted({j["ref"] for j in jobs}):
@@ -172,7 +173,7 @@ def run_jobs(path):
             continue
         t = time.time()
         y, sr = synth(j["text"], j["ref"], j.get("model", "std"), j.get("exaggeration", 0.5), j.get("cfg_weight", 0.5),
-                      j.get("temperature", 0.8), j.get("seed", 0), j.get("gap", 0.3))
+                      j.get("temperature", 0.8), j.get("seed", 0), j.get("gap", 0.3), split=j.get("split", True))
         write(j["out"], y, sr)
         made += 1; audio += len(y) / sr
         log.write(json.dumps(dict(j, seconds=round(len(y) / sr, 2), gen_s=round(time.time() - t, 2))) + "\n"); log.flush()
@@ -194,6 +195,7 @@ def main():
     l.add_argument("--exaggeration", type=float, default=0.5); l.add_argument("--cfg", type=float, default=0.5)
     l.add_argument("--temperature", type=float, default=0.8); l.add_argument("--seed", type=int, default=0)
     l.add_argument("--gap", type=float, default=0.3)
+    l.add_argument("--whole", action="store_true", help="one call for the whole text (no sentence split)")
     j = sp.add_parser("jobs"); j.add_argument("path")
     a = ap.parse_args()
     if a.cmd == "ref":

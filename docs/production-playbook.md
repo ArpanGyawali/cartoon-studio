@@ -10,7 +10,55 @@ Case #001 (the Great Emu War) took three versions. This file records what made t
 | v2 (77 s) | Story-first with narrator; liked, but narrator and Mr. Sure sounded the same (measured 115 vs 112 Hz) | **Three measurably distinct voices** |
 | v2 final (81 s) | Proof speaks the handover and the verdict; pitch-separated voices; MR. SURE name badge | Approved |
 
-## 2. The format that works
+## 1b. Case #001 results and the v3 format (2026-11-17)
+YouTube, first 36 h: about 40 views; 66.7% stayed vs 33.3% swiped; retention fell fast until about 10 s, then stayed flat to the end. Creator and friends: visuals and SFX good; voice too slow and flat; Mr. Sure's interruptions felt like skip points; captions too sparse for muted viewers; hook not strong enough.
+What we measured: narrator about 159 wpm (lines as slow as 85-114 wpm), one sentence per TTS call (flat starts and ends), deliberate pauses, 8 s of question + guess + handover before the story, emus first seen at about 22 s, 82 s total.
+**The v3 rules, which override section 2 below where they conflict:**
+1. Hook = the most absurd true outcome ("Australia sent machine guns after emus. The army retreated. Twice."), so the viewer asks how. Not a question a meme already answers.
+2. Mr. Sure's guess: a 2 s or shorter visual gag. No spoken handover from Proof. The story is running by 4 s.
+3. Narrator: storytelling energy, about 180-190 wpm. Generate a paragraph (one scene) per call, then a pitch-preserving tempo of about 1.1x if needed. No pauses except the punchline hold.
+4. Mr. Sure: at most one interruption, and only a setup the next shot disproves, popped into the story world.
+5. Full spoken captions (2-4 words at a time, word-synced, key words highlighted).
+6. 50-60 s for a history or odd story; remove any line that repeats an earlier one.
+7. Proof delivers the punchline (she produces or acts out the evidence) and speaks only the verdict.
+8. Keep the look; tighten timing and transitions.
+
+**Narrator voice v3 (locked 2026-11-17 by ear test, `episodes/002-brown-mms/voice/v3test/`):**
+- Ref: new Kokoro bm_fable ref rendered at speed 1.15 from lively storytelling text (`refs/ref_narrator_bm_fable.wav`, sha256 1c640ddb8f27...). The old dry ref is in `refs/archive/`.
+- Chatterbox std, one call per scene paragraph (`tts.py --whole` or job key `"split": false`), exaggeration 0.65 / cfg 0.50 / temperature 0.80.
+- Post: SoX tempo per line (target about 190 wpm, clamped 0.85-1.10; Case #002 found a fixed 1.1 gave 214-262 wpm on long lines) plus `pitch -150` (WSOLA), then the usual loudness master. Do NOT use the librosa/torchaudio phase vocoder for stretch or pitch: it made the voice sound noisy and watery (creator, A/B test).
+- Avoid possessives that mush together ("a rock band's" was heard as "Rotband's"); rephrase.
+
+## 1c. Case #002 learnings (the v3 format in practice, 2026-11-17)
+Final: `renders/case002/case002-v2.2-final.mp4`, 56.2 s, -14 LUFS. Script `episodes/002-brown-mms/script-v2.2.md` (template for the next reel). Three script rounds after the first draft: plan for them.
+
+**Script**
+- When the story jumps to a place or time, say who they are and why we're there ("a college gym in Pueblo, Colorado, got the contract"). "Pueblo, Colorado, 1980." alone lost the creator.
+- Cut fact-check detours. If a famous detail is only alleged (the stage "sinking through the floor"), leave it out; a myth + debunk mid-story ("one dent") confused the story.
+- The best interruption is a confident prediction the very next shot contradicts ("Relax. They'll just eat them." → lasagna sliding down the wall).
+- The creator's tightening edits worked: concrete funny specifics ("Even the forks needed four prongs", "Good luck sorting those") and softer, more accurate hedges ("someone might have skipped the rules").
+- Proof keeps her one spoken verdict and gets a physical gag (points at the page, flicks the candy into his mug).
+- Save every revision as a new file (script-v2.md, -v2.1, -v2.2) and every render with its version (case002-v2.2-draft.mp4). Editing the approved file in place confused the creator.
+
+**Voice** (`episodes/002-brown-mms/voice/voice_v2.py` + `run_v2.sh`: one GPU job of about 5-8 min renders, posts, ASR-picks, writes word timings and runs Rhubarb)
+- Lively narrator lines with long flowing sentences come out fast; tempo per line to about 190 wpm. If a line needs tempo below 0.85, re-render it at exaggeration 0.5 with sentence calls joined by 0.12 s.
+- Re-running a line: delete its raw takes (`cartoon_voice/ep002/v2_raw/<id>_*.wav`); tts.py skips files that exist.
+- Crowd reactions: Chatterbox Turbo `[laugh]`/`[chuckle]` tags from the synthetic refs, wordless (real people never get words), SoX pitch variety per "person", about 7.5 dB under the narrator.
+- Spartan modules: SoX needs `GCCcore/11.3.0`, FFmpeg 7.1.1 needs `GCCcore/13.3.0`; that FFmpeg has no rubberband. Batch scripts that load modules must not use `set -u` (Lmod).
+
+**Animation** (`remotion/src/episodes/E002/reel/` + `remotion/scripts/render-case002v2.sh`: tsc, stills, video, master, hold check)
+- Everything is timed from the manifest's word times. Word matching ignores case, so anchor on a unique neighbouring word ("The" also matched "the candy"). Caption pages never cross a cut.
+- SVG groups must sit inside a `<Layer>` or they don't draw (the b15 page was missing in one render).
+- Motion-smear on scrolling headings showed as ghost copies; keep `smear={0}` on text.
+- Cover: `remotion/src/episodes/E002/Cover.tsx` (reuses the hook scene), `render-cover-case002.sh`. Keep the title and face inside the 3:4 crop.
+
+**Process**
+- One Opus subagent with a precise brief rebuilt the Remotion reel; the main session kept voices, review and the creator's decisions, and checked the stills itself before reporting.
+
+**Publishing** (`episodes/002-brown-mms/PUBLISH.md` is the template)
+- Goal for now: monetization (views and subscribers from anywhere), not earnings per view. Post at the evening of the story's home audience: Case #002 (a US story) at 04:45 NPT = 18:00 ET, an hour before the US peak. South Asian slots (13:00-16:15 and 20:00-21:00 NPT) are also being tested. Log the slot and the top 3 countries per reel.
+
+## 2. The format that worked for v2 (superseded in part by 1b and 1c)
 1. **Hook (0-2.5 s):** question card (≤ 7 words) over the strangest story-world image, plus a place/date stamp, **and the narrator speaks the question** ("Machine guns... versus emus. Who won?"). Silent hooks lose sound-on viewers. Start on a sound cue at frame 0 (the gun-cock click) and motion in the very first frame. No filler openers ("Wait...", "You won't believe..."): the first second delivers the strange thing itself. Add one tiny gag under it (the emu plugs the gun barrel with its stalk).
 2. **Guess (about 2-4 s):** Mr. Sure's confident wrong answer in a **GUESS thought cloud**, then **Proof's handover** in her own voice ("He's sure. Let's check the file."), side-eyeing him.
 3. **Story (most of the reel):** the narrator tells the true chain (context → problem → attempt → complications → outcome), each step a full-frame story-world scene with its own gag. Mr. Sure interrupts at most twice (office cut, about 2 s each).
@@ -58,10 +106,10 @@ Case #001 (the Great Emu War) took three versions. This file records what made t
 | Mr. Sure | am_puck | 0.85/0.30/0.80 smug, 0.40/0.50/0.70 caught out | +5 st (formants +2.5) | about 145 Hz |
 | Proof | af_heart | 0.35/0.50/0.70 | none | about 190 Hz |
 - **Chatterbox pulls different refs toward the same low delivery.** Always measure median pitch after recording; the voices need clear gaps (around 3 semitones or more).
-- One sentence per call; 3-6 seeds; faster-whisper WER 0; keep the top 2 per line.
+- v2 used one sentence per call (flat, slow; see 1b). From v3: one scene paragraph per call; 3-6 seeds; faster-whisper WER 0; keep the top 2 per line.
 - Fragile lines: short catchphrases at exaggeration 0.85 ("Easy.", 3 clean of 8), "No." (3 of 8), "Sent back." (1 of 10), "Twice." (often "Voice"/"Guice"). Render more seeds for these.
 - "Huh." is a blip on the standard model; Turbo with "Huh... [sigh]" works.
-- Deadpan pauses come from separate calls or edit gaps (0.4-0.5 s before "...and three soldiers.", "Then the gun jammed.", "No.").
+- (v2 only, dropped in v3 except before the punchline hold) Deadpan pauses came from separate calls or edit gaps (0.4-0.5 s before "...and three soldiers.", "Then the gun jammed.", "No.").
 - Rhubarb lip-sync for every on-screen speaker (Mr. Sure and Proof), never for the narrator.
 
 ## 9. Sound
@@ -71,7 +119,7 @@ Case #001 (the Great Emu War) took three versions. This file records what made t
 - Mastering: true-peak limiter (`remotion/scripts/limit_audio.py`), then **linear** two-pass loudnorm to -14 LUFS / ≤ -1 dBTP. Fail the QA if loudnorm falls back to dynamic.
 
 ## 10. QA (render-qa)
-- Mechanical script (template: `remotion/scripts/qa_case001v2.py`): captions ≤ 7 words; question on frame 0; punchline hold 30-45 frames, no caption, silent; caught-out hold 15-20 frames; safe area; still-shot ≤ 75 frames; loudness/peak/linear; every voice line present (no placeholders); office share.
+- Mechanical script (template: `remotion/scripts/qa_case001v2.py`): full captions present for every voice line, 2-4 words per page; hook on frame 0; story running by 4 s; runtime 50-60 s; punchline hold 30-45 frames, no caption, silent; caught-out hold 15-20 frames; safe area; still-shot ≤ 75 frames; loudness/peak/linear; every voice line present (no placeholders); office share.
 - Human review: every on-screen string with timestamps, checked against sources.md; stills of each scene start; a final look for clarity and funniness.
 
 ## 10b. Cover and publishing

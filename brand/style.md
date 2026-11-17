@@ -24,6 +24,6 @@ This channel must not look like the other two channels (both navy).
 - Texture: one pre-rendered 1080x1920 paper-grain PNG at 2-3% opacity over everything, shifted 2 px every 2 frames. It reads hand-made and costs nothing.
 - Shape language: Mr. Sure round and soft (harmless, likeable); Proof triangles (ears, tail tip: sharp, knowing).
 - Motion: see motion.md.
-- Captions: pill with paper fill and ink text, max 7 words, centre-lower third inside the safe area. Prefer 2-4-word pages with the active word highlighted (Remotion `createTikTokStyleCaptions`), each pill popping in over 4-6 frames from 0.8 to 1.0 scale. No per-letter animation.
+- Captions: FULL spoken captions for every voice line (decided 2026-11-17). Pill with paper fill and ink text, centre-lower third inside the safe area. 2-4-word pages with the active word highlighted (Remotion `createTikTokStyleCaptions`), each pill popping in over 4-6 frames from 0.8 to 1.0 scale. No per-letter animation.
 - Case number card: same typeface and colours always, but vary where it sits (folder tab, stamp, screen) so it reads as a brand mark, not a template frame.
 - Safe area (1080x1920): keep text and faces out of the top 250 px, bottom 450 px and right 120 px. Verify in each app.
