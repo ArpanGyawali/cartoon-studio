@@ -1,0 +1,254 @@
+{
+  "case": 2,
+  "title": "Case #002: The Brown M&M's Clause (storyboard)",
+  "script": "episodes/002-brown-mms/script-v1.md (v1.2)",
+  "note": "15 scenes. Scenes 4, 10 and 12 each have two sequential full-frame beats, drawn as separate stills (04/04b, 10/10b, 12/12b).",
+  "scenes": [
+    {
+      "id": "01",
+      "time": "0-3",
+      "place": "story",
+      "beat": "HOOK: a stagehand sorts brown candy out of a mountain with tweezers",
+      "voice": "NARRATOR: \"A rock band banned brown M&M's. / Diva... or genius?\"",
+      "caption": {
+        "kind": "question",
+        "text": "Banned: brown M&M's.\nDiva or genius?",
+        "size": 74
+      },
+      "gag": "The loupe magnifies his eye hugely as he glares at one brown candy",
+      "motion": "Frame 0: candy is already pouring onto the peak (rattle SFX). He lifts one brown candy in the tweezers, the loupe eye narrows, then *tink* into the BROWN tin. Stamp USA · EARLY 1980s sits bottom-left from frame 0."
+    },
+    {
+      "id": "02",
+      "time": "3-7",
+      "place": "office",
+      "beat": "Mr. Sure's guess, with air guitar; Proof side-eyes",
+      "voice": "MR. SURE: \"Diva. Rock stars. Obviously.\" / PROOF: \"He's sure. Open the file.\"",
+      "caption": {
+        "kind": "guess",
+        "text": "Diva demand. Obviously."
+      },
+      "gag": "The air guitar ends with him knocking his own mug over",
+      "motion": "Hair flip, curl springs up, three strums on the ghost guitar (dashed outline fades with each strum); the last windmill clips the #1 mug: it tips, coffee spreads. Proof side-eyes, ears half flat, says the handover; push into the wall screen (it shows the hook)."
+    },
+    {
+      "id": "03",
+      "time": "7-13",
+      "place": "story",
+      "beat": "The convoy arrives; a rider the size of a phone book lands on the promoter's desk",
+      "voice": "NARRATOR: \"Van Halen's giant rock show came with a rider: / forty-plus pages of rules.\"",
+      "caption": {
+        "kind": "fact",
+        "text": "40+ pages of rules.",
+        "active": "40+"
+      },
+      "gag": "The promoter's coffee jumps out of its cup and lands back in it",
+      "motion": "Trucks lit like a Christmas tree roll past the window; the last one tips its trailer and the rider flies in (dashed arc). WHUMP: the desk top bows, the legs buckle, the coffee hangs in the air in the shape of the cup for 6 frames, then drops back in. Promoter's arms go up."
+    },
+    {
+      "id": "04",
+      "time": "13-17.5",
+      "place": "story",
+      "beat": "Speeding down the pages: POWER, RIGGING, WEIGHT... then forks and bananas",
+      "voice": "NARRATOR: \"And on page forty, under 'Munchies'...\"",
+      "caption": {
+        "kind": "none",
+        "text": ""
+      },
+      "gag": "The guilty three-prong fork slinks out of frame; the half banana tries to hide",
+      "motion": "Fast vertical scroll; each heading and its icon holds 6-8 frames with a smear, so POWER / RIGGING / WEIGHT read (they pay off in scene 12). On 'four prongs' the fork tiptoes off right; on 'Whole bananas' the half banana ducks behind the page edge."
+    },
+    {
+      "id": "04b",
+      "time": "17.5-19.5",
+      "place": "story",
+      "beat": "Record-scratch stop on PAGE 40: MUNCHIES; the candy line glows",
+      "voice": "NARRATOR: \"...M&M's. Warning: absolutely no brown ones.\"",
+      "caption": {
+        "kind": "fact",
+        "text": "NO BROWN ONES.",
+        "active": "BROWN"
+      },
+      "gag": "Record-scratch stop (skid marks on the page); the one underlined line glows",
+      "motion": "The scroll screeches to a stop (SKRRT, skid marks, 3-frame overshoot and settle). The highlighter glow wipes in across the M&M's line and the red underline draws on 'NO BROWN ONES' as the narrator says it. First caption page: Page 40. \"Munchies.\""
+    },
+    {
+      "id": "05",
+      "time": "19.5-21.5",
+      "place": "office",
+      "beat": "Mr. Sure, triumphant: \"Told you. Diva.\"",
+      "voice": "MR. SURE: \"Told you. Diva.\"",
+      "caption": {
+        "kind": "guess",
+        "text": "Told you. Diva."
+      },
+      "gag": "Proof slowly slides his knocked-over mug off the desk with one paw",
+      "motion": "Two-shot punch-in. He jabs a finger, curl boings. Without looking away from him, Proof eases the tipped mug over the front edge of the desk; it drops out of frame on the cut (crash is heard under scene 6)."
+    },
+    {
+      "id": "06",
+      "time": "21.5-27.5",
+      "place": "story",
+      "beat": "Back to the stagehand; the mountain is bigger; a TAN candy stops him",
+      "voice": "NARRATOR: \"So somebody sorted them. By hand. / Back then, there was a tan one too.\"",
+      "caption": {
+        "kind": "fact",
+        "text": "Every brown one. By hand.",
+        "active": "brown"
+      },
+      "gag": "The tan-candy panic: brown? not brown? He puts it back. Takes it out again",
+      "motion": "Closer than the hook. He lifts the tan candy, freezes, holds it to the lamp, the loupe eye flicks between candy and swatch card (BROWN?), one sweat drop rolls. He puts it back on the pile. Beat. Takes it out again."
+    },
+    {
+      "id": "07",
+      "time": "27.5-34",
+      "place": "story",
+      "beat": "Pueblo, 1980: the student crew laughs at the candy line; it becomes a paper plane",
+      "voice": "NARRATOR: \"Pueblo, Colorado. The student crew reportedly laughed at the candy line... / and passed it on.\"",
+      "caption": {
+        "kind": "fact",
+        "text": "Pueblo, 1980. They laughed.",
+        "active": "laughed."
+      },
+      "gag": "The paper-plane loop-the-loop into the bin",
+      "motion": "1 s sepia establishing shot of the gym doors (GymDoors set) with the place stamp, then inside: the page goes hand to hand down the line, each student cracks up in turn; the caterer folds it and throws; the plane loops once and drops into the bin (REPORTED stamp lands on 'reportedly')."
+    },
+    {
+      "id": "08",
+      "time": "34-36.5",
+      "place": "story",
+      "beat": "Backstage candy bowl; a spotlight snaps on; one brown candy on top",
+      "voice": "NARRATOR: \"The brown ones stayed.\"",
+      "caption": {
+        "kind": "none",
+        "text": ""
+      },
+      "gag": "Two small glints on the brown candy catch the spotlight: it seems to look back at you",
+      "motion": "Slow push in on a dim bowl. Spotlight snaps on (clunk) with the dun-dun sting; the two glints on the brown candy slide a few px toward camera like eyes. Hold one beat in silence after the line."
+    },
+    {
+      "id": "09",
+      "time": "36.5-40",
+      "place": "story",
+      "beat": "Dressing room food fight; the stagehand opens the door, sees it, closes it",
+      "voice": "NARRATOR: \"Backstage: a food fight. / Lasagna met wall.\"",
+      "caption": {
+        "kind": "fact",
+        "text": "Food fight. Lasagna on the walls.",
+        "active": "Lasagna"
+      },
+      "gag": "The door closing in silence",
+      "motion": "Band as big-haired silhouettes; a cushion bursts into feathers; the lasagna does one slow, perfect slide down the wall. The door opens, the stagehand looks (one slow blink through the loupe), and quietly pulls the door shut; the click is the only sound."
+    },
+    {
+      "id": "10",
+      "time": "40-42",
+      "place": "office",
+      "beat": "Mr. Sure: the stage fell through the floor! Proof stamps it ALLEGED",
+      "voice": "MR. SURE: \"Then the stage fell through the floor!\"",
+      "caption": {
+        "kind": "guess",
+        "text": "Stage fell through the floor!"
+      },
+      "gag": "The stamp thud flattens his curl",
+      "motion": "Arms fly wide, eyes huge, the cloud pops in. Proof brings the rubber stamp down: ALLEGED slams onto the cloud (thud, camera shake) and the shock flattens his curl like a pancake; it springs half back."
+    },
+    {
+      "id": "10b",
+      "time": "42-43.5",
+      "place": "story",
+      "beat": "Quick cut: the gym floor with one modest dent",
+      "voice": "(no line; the thud rings out)",
+      "caption": {
+        "kind": "fact",
+        "text": "Floor: dented.",
+        "active": "dented."
+      },
+      "gag": "The caretaker measures the dent, then shrugs",
+      "motion": "Hard cut. The caretaker lays his ruler across the dent, straightens up, looks at camera, shrugs (shoulders up, moustache twitch). REPORTED stamp lands. The sign THE DENT wobbles once."
+    },
+    {
+      "id": "11",
+      "time": "43.5-46.5",
+      "place": "story",
+      "beat": "A ROCK CONCERT poster on the gym door; BANNED slams onto it",
+      "voice": "NARRATOR: \"Days later, the university banned rock concerts.\"",
+      "caption": {
+        "kind": "fact",
+        "text": "Rock concerts: BANNED.",
+        "active": "BANNED."
+      },
+      "gag": "The guitarist drawn on the poster quietly puts his guitar down",
+      "motion": "Poster guitarist is mid-power-chord. BANNED slams on (thud, the poster's pins jump). He looks up at the stamp, then very gently lowers his guitar to the floor and stands with his hands behind his back."
+    },
+    {
+      "id": "12",
+      "time": "46.5-51",
+      "place": "story",
+      "beat": "REVEAL: the singer holds up a brown candy; it goes off like a warning light",
+      "voice": "NARRATOR: \"The band says it was a test. / Brown candy meant nobody read the rules closely.\"",
+      "caption": {
+        "kind": "fact",
+        "text": "The band says: it was a test.",
+        "active": "test."
+      },
+      "gag": "The candy-as-siren",
+      "motion": "A generic big-haired singer (no real likeness) turns the candy in his fingers like a jeweller; on 'test' it starts flashing: red and yellow beams rotate, WHOOP. Second caption page: Brown = nobody read the rules. Source tag stays on."
+    },
+    {
+      "id": "12b",
+      "time": "51-54.5",
+      "place": "story",
+      "beat": "CALLBACK: power, rigging, weight re-checked by torchlight; three green ticks",
+      "voice": "NARRATOR: \"So they re-checked everything.\"",
+      "caption": {
+        "kind": "fact",
+        "text": "Brown = nobody read the rules.",
+        "active": "Brown"
+      },
+      "gag": "The torch beam finds the beam; tick, tick, tick",
+      "motion": "The three icons from scene 4 pop up one by one as the stagehand's torch swings: plug (tick), chain and truss overhead (tick), WEIGHT LIMIT sign (tick). Each tick lands with a small ding, 10 frames apart."
+    },
+    {
+      "id": "13",
+      "time": "54.5-55.7",
+      "place": "story",
+      "beat": "PUNCHLINE, silent 36-frame hold: the crew's road case",
+      "voice": "(silence)",
+      "caption": {
+        "kind": "none",
+        "text": ""
+      },
+      "gag": "The jar of brown candy, filed with the real safety gear, labelled SAFETY EQUIPMENT",
+      "motion": "Case doors swing open over 6 frames, then nothing moves for 36 frames except a slow 4% push toward the jar. No caption, no sound."
+    },
+    {
+      "id": "14",
+      "time": "55.7-59.5",
+      "place": "story",
+      "beat": "Old scales: TEST against JOKE; they settle level",
+      "voice": "NARRATOR: \"Skeptics say it might just have been a joke.\"",
+      "caption": {
+        "kind": "fact",
+        "text": "Or just a joke? Maybe both.",
+        "active": "both."
+      },
+      "gag": "The scales settle dead level, with a tiny ding",
+      "motion": "JOKE drops first (a rubber chicken lands), the scales swing past level twice, then settle dead level: ding."
+    },
+    {
+      "id": "15",
+      "time": "59.5-66.5",
+      "place": "office",
+      "beat": "Half right? The cloud half deflates; Proof chalks half a tick, then wipes it off",
+      "voice": "MR. SURE: \"So... half right?\" / PROOF: \"Real rule. Page forty. Filed under 'Munchies.'\"",
+      "caption": {
+        "kind": "fact",
+        "text": "Real rule. Page forty. Filed under 'Munchies.'",
+        "active": "'Munchies.'"
+      },
+      "gag": "The half-deflated cloud; the half point wiped off by her tail",
+      "motion": "One continuous shot. He perks up, holds the tally board up hopefully; his guess cloud floats back and only HALF deflates (pfff). Proof, on the folder (CASE #002, next: Cleopatra met iPhones?), chalks half a tick beside SURE while giving the verdict. Beat. Her tail swings up and wipes it off. Board reads SURE 0 - PROOF 2. Cut within 1.5 s; loop to the hook."
+    }
+  ]
+}

@@ -1,0 +1,732 @@
+{
+ "N01": [
+  {
+   "seed": 303,
+   "tempo": 0.96,
+   "wer": 0.0,
+   "speech": 4.1,
+   "wpm": 190,
+   "heard": "This rock band made venues pick out every brown M &M by hand."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.979,
+   "wer": 0.0,
+   "speech": 4.1,
+   "wpm": 190,
+   "heard": "This rock band made venues pick out every Brown M &M by hand."
+  },
+  {
+   "seed": 101,
+   "tempo": 0.87,
+   "wer": 0.0,
+   "speech": 4.09,
+   "wpm": 191,
+   "heard": "This rock band made venues pick out every Brown M &M by hand."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 4.02,
+   "wpm": 194,
+   "heard": "This rock band made venues pick out every Brown M &M by hand."
+  },
+  {
+   "seed": 202,
+   "tempo": 0.865,
+   "wer": 0.0,
+   "speech": 4.26,
+   "wpm": 183,
+   "heard": "This rock band made venues pick out every Brown M &M, by hand."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 3.87,
+   "wpm": 202,
+   "heard": "This rock band made venues pick out every brown M &M by hand."
+  }
+ ],
+ "S01": [
+  {
+   "seed": 303,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.59,
+   "wpm": 75,
+   "heard": "Diva, obviously."
+  },
+  {
+   "seed": 707,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.65,
+   "wpm": 73,
+   "heard": "Diva obviously"
+  },
+  {
+   "seed": 909,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.44,
+   "wpm": 83,
+   "heard": "Diva, obviously."
+  },
+  {
+   "seed": 101,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.38,
+   "wpm": 87,
+   "heard": "Diva, obviously."
+  },
+  {
+   "seed": 606,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.37,
+   "wpm": 88,
+   "heard": "Diva, obviously."
+  },
+  {
+   "seed": 202,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.31,
+   "wpm": 92,
+   "heard": "Diva, obviously."
+  },
+  {
+   "seed": 1010,
+   "tempo": null,
+   "wer": 0.5,
+   "speech": 1.39,
+   "wpm": 86,
+   "heard": "Viva, obviously!"
+  },
+  {
+   "seed": 808,
+   "tempo": null,
+   "wer": 1.5,
+   "speech": 1.98,
+   "wpm": 61,
+   "heard": "So, D .Va, obviously."
+  },
+  {
+   "seed": 505,
+   "tempo": null,
+   "wer": 2.0,
+   "speech": 2.42,
+   "wpm": 50,
+   "heard": "D .Va, obviously. I cannot -"
+  },
+  {
+   "seed": 404,
+   "tempo": null,
+   "wer": 3.0,
+   "speech": 1.67,
+   "wpm": 72,
+   "heard": "D .Va, I'll be there soon."
+  }
+ ],
+ "N02": [
+  {
+   "seed": 101,
+   "tempo": 0.88,
+   "wer": 0.0,
+   "speech": 1.58,
+   "wpm": 190,
+   "heard": "The band called it safety."
+  },
+  {
+   "seed": 303,
+   "tempo": 0.906,
+   "wer": 0.0,
+   "speech": 1.58,
+   "wpm": 190,
+   "heard": "The band called it safety."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 1.51,
+   "wpm": 199,
+   "heard": "The band called it safety."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 1.43,
+   "wpm": 210,
+   "heard": "The band called it safety."
+  },
+  {
+   "seed": 202,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 1.42,
+   "wpm": 211,
+   "heard": "The band called it safety."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 1.27,
+   "wpm": 236,
+   "heard": "The band called it safety."
+  }
+ ],
+ "N03": [
+  {
+   "seed": 606,
+   "tempo": 0.901,
+   "wer": 0.0,
+   "speech": 5.68,
+   "wpm": 190,
+   "heard": "Van Halen had a monster stage show and a contract to match more than 40 pages of rules."
+  },
+  {
+   "seed": 101,
+   "tempo": 0.901,
+   "wer": 0.0,
+   "speech": 5.62,
+   "wpm": 192,
+   "heard": "Van Halen had a monster stage show and a contract to match more than 40 pages of rules."
+  },
+  {
+   "seed": 202,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 5.62,
+   "wpm": 192,
+   "heard": "Van Halen had a monster stage show and a contract to match more than 40 pages of rules."
+  },
+  {
+   "seed": 303,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 5.29,
+   "wpm": 204,
+   "heard": "Van Halen had a monster stage show and a contract to match more than 40 pages of rules."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 5.16,
+   "wpm": 209,
+   "heard": "Van Halen had a monster stage show and a contract to match, more than 40 pages of rules."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 5.02,
+   "wpm": 215,
+   "heard": "Van Halen had a monster stage show and a contract to match, more than 40 pages of rules."
+  }
+ ],
+ "N04": [
+  {
+   "seed": 303,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 5.99,
+   "wpm": 170,
+   "heard": "Power. Rigging. Weight limits. Even the forks needed four prongs. Then page 40. Munchies. No brown M &Ms."
+  },
+  {
+   "seed": 606,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 6.04,
+   "wpm": 169,
+   "heard": "power, rigging, weight limits, even the forks needed four prongs. Then page 40, munchies, no brown M &Ms."
+  },
+  {
+   "seed": 101,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 6.07,
+   "wpm": 168,
+   "heard": "Power. Rigging. Weight limits. Even the forks needed four prongs. Then page 40. Munchies. No brown M &Ms."
+  },
+  {
+   "seed": 202,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 6.32,
+   "wpm": 161,
+   "heard": "power, rigging, weight limits, even the forks needed four prongs, then page 40, munchies, no brown M &Ms."
+  },
+  {
+   "seed": 404,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 7.25,
+   "wpm": 141,
+   "heard": "power, rigging, weight limits. Even the forks needed four prongs. Then, page 40, munchies, no brown M &Ms."
+  },
+  {
+   "seed": 505,
+   "tempo": 1.1,
+   "wer": 0.118,
+   "speech": 6.15,
+   "wpm": 166,
+   "heard": "power, rigging, weight limits, even the forks need of four prongs, then page 40, munchies, no brown M &Ms."
+  }
+ ],
+ "N05": [
+  {
+   "seed": 505,
+   "tempo": 0.868,
+   "wer": 0.0,
+   "speech": 3.14,
+   "wpm": 191,
+   "heard": "and M &Ms came in tan too. Good luck sorting those!"
+  },
+  {
+   "seed": 303,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 2.72,
+   "wpm": 221,
+   "heard": "And M &Ms came in tan too. Good luck sorting those."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 2.66,
+   "wpm": 226,
+   "heard": "And M &Ms came in tan too, good luck sorting those."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.85,
+   "wer": 0.1,
+   "speech": 2.82,
+   "wpm": 213,
+   "heard": "and M &M's Kim in Tan too, good luck sorting those!"
+  },
+  {
+   "seed": 101,
+   "tempo": 0.85,
+   "wer": 0.1,
+   "speech": 2.81,
+   "wpm": 214,
+   "heard": "and M &Ms came in town too. Good luck sorting those."
+  },
+  {
+   "seed": 202,
+   "tempo": 0.85,
+   "wer": 0.1,
+   "speech": 2.55,
+   "wpm": 235,
+   "heard": "and M &M's came in town too. Good luck sorting those."
+  }
+ ],
+ "N06": [
+  {
+   "seed": 101,
+   "tempo": 1.024,
+   "wer": 0.0,
+   "speech": 7.28,
+   "wpm": 190,
+   "heard": "1980, a college gym in Pueblo, Colorado, got the contract. The crew reportedly laughed at the candy rule. The brown ones stayed."
+  },
+  {
+   "seed": 303,
+   "tempo": 0.859,
+   "wer": 0.0,
+   "speech": 7.26,
+   "wpm": 190,
+   "heard": "1980, a college gym in Pueblo, Colorado got the contract. The crew reportedly laughed at the candy rule. The brown ones stayed."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.914,
+   "wer": 0.0,
+   "speech": 7.26,
+   "wpm": 190,
+   "heard": "1980, a college gym in Pueblo, Colorado got the contract. The crew reportedly laughed at the candy rule. The brown ones stayed."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.869,
+   "wer": 0.0,
+   "speech": 7.27,
+   "wpm": 190,
+   "heard": "1980, a college gym in Pueblo, Colorado, got the contract. The crew reportedly laughed at the candy rule. The brown ones stayed."
+  },
+  {
+   "seed": 202,
+   "tempo": 0.944,
+   "wer": 0.043,
+   "speech": 7.27,
+   "wpm": 190,
+   "heard": "In 1980, a college gym in Pueblo, Colorado got the contract. The crew reportedly laughed at the candy rule. The brown ones stayed."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.85,
+   "wer": 0.043,
+   "speech": 7.0,
+   "wpm": 197,
+   "heard": "In 1980, a college gym in Pueblo, Colorado got the contract. The crew reportedly laughed at the candy rule. The brown ones stayed."
+  }
+ ],
+ "N07": [
+  {
+   "seed": 404,
+   "tempo": 0.97,
+   "wer": 0.0,
+   "speech": 2.52,
+   "wpm": 190,
+   "heard": "Backstage, a food fight. Lasagna on the walls."
+  },
+  {
+   "seed": 101,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 2.47,
+   "wpm": 194,
+   "heard": "Backstage, a food fight. Lasagna on the walls."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.978,
+   "wer": 0.0,
+   "speech": 2.59,
+   "wpm": 185,
+   "heard": "Backstage, a food fight. Lasagna on the walls."
+  },
+  {
+   "seed": 303,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 2.45,
+   "wpm": 196,
+   "heard": "Backstage, a food fight, lasagna on the walls."
+  },
+  {
+   "seed": 505,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 2.72,
+   "wpm": 176,
+   "heard": "Backstage, a food fight, lasagna on the walls."
+  },
+  {
+   "seed": 202,
+   "tempo": 1.1,
+   "wer": 0.125,
+   "speech": 2.67,
+   "wpm": 180,
+   "heard": "Backstage, a FU fight. Lasagna on the walls."
+  }
+ ],
+ "S02": [
+  {
+   "seed": 202,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.28,
+   "wpm": 132,
+   "heard": "Relax, they'll just eat them."
+  },
+  {
+   "seed": 101,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.26,
+   "wpm": 133,
+   "heard": "Relax! They'll just eat them."
+  },
+  {
+   "seed": 303,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.17,
+   "wpm": 138,
+   "heard": "Relax, they'll just eat them."
+  },
+  {
+   "seed": 808,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 2.64,
+   "wpm": 114,
+   "heard": "Relax, they'll just eat them."
+  },
+  {
+   "seed": 606,
+   "tempo": null,
+   "wer": 0.2,
+   "speech": 2.46,
+   "wpm": 122,
+   "heard": "Relatorages! They'll just eat them."
+  },
+  {
+   "seed": 707,
+   "tempo": null,
+   "wer": 0.2,
+   "speech": 2.0,
+   "wpm": 150,
+   "heard": "Relax, I'll just eat them."
+  },
+  {
+   "seed": 505,
+   "tempo": null,
+   "wer": 0.6,
+   "speech": 2.34,
+   "wpm": 128,
+   "heard": "Relive my blood! They'll just eat them."
+  },
+  {
+   "seed": 404,
+   "tempo": null,
+   "wer": 1.2,
+   "speech": 5.06,
+   "wpm": 59,
+   "heard": "So tentai back and this inveation. Relax! They'll just eat them."
+  }
+ ],
+ "N08": [
+  {
+   "seed": 303,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 2.24,
+   "wpm": 187,
+   "heard": "Days later, the university banned rock concerts."
+  },
+  {
+   "seed": 505,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 2.32,
+   "wpm": 181,
+   "heard": "Days later, the university banned rock concerts."
+  },
+  {
+   "seed": 404,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 2.34,
+   "wpm": 179,
+   "heard": "Days later, the university banned rock concerts."
+  },
+  {
+   "seed": 606,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 2.49,
+   "wpm": 169,
+   "heard": "Days later, the university banned rock concerts."
+  },
+  {
+   "seed": 101,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 2.59,
+   "wpm": 162,
+   "heard": "Days later, the university banned rock concerts."
+  },
+  {
+   "seed": 202,
+   "tempo": 1.1,
+   "wer": 0.0,
+   "speech": 2.6,
+   "wpm": 162,
+   "heard": "Days later, the university banned rock concerts."
+  }
+ ],
+ "N09": [
+  {
+   "seed": 101,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 9.41,
+   "wpm": 191,
+   "heard": "The band says it was a test. A brown M &M meant someone might have skipped the rules, including the ones about power and weight, so they checked everything again."
+  },
+  {
+   "seed": 202,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 9.38,
+   "wpm": 192,
+   "heard": "The band says it was a test. A brown M &M meant someone might have skipped the rules, including the ones about power and weight. So they checked everything again."
+  },
+  {
+   "seed": 404,
+   "tempo": 0.855,
+   "wer": 0.0,
+   "speech": 9.59,
+   "wpm": 188,
+   "heard": "The band says it was a test. A brown M &M meant someone might have skipped the rules, including the ones about power and weight. So they checked everything again."
+  },
+  {
+   "seed": 606,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 8.89,
+   "wpm": 202,
+   "heard": "The band says it was a test. A brown M &M meant someone might have skipped the rules, including the ones about power and weight. So they checked everything again."
+  },
+  {
+   "seed": 505,
+   "tempo": 0.85,
+   "wer": 0.0,
+   "speech": 8.71,
+   "wpm": 207,
+   "heard": "The band says it was a test. A brown M &M meant someone might have skipped the rules, including the ones about power and weight. So they checked everything again."
+  },
+  {
+   "seed": 303,
+   "tempo": 0.85,
+   "wer": 0.033,
+   "speech": 8.71,
+   "wpm": 207,
+   "heard": "The ban says it was a test. A brown M &M meant someone might have skipped the rules, including the ones about power and weight, so they checked everything again."
+  }
+ ],
+ "S03": [
+  {
+   "seed": 808,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.53,
+   "wpm": 196,
+   "heard": "Or, they just hated Brown."
+  },
+  {
+   "seed": 202,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.52,
+   "wpm": 197,
+   "heard": "Or, they just hated Brown."
+  },
+  {
+   "seed": 707,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.61,
+   "wpm": 186,
+   "heard": "Or, they just hated Brown."
+  },
+  {
+   "seed": 101,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.41,
+   "wpm": 213,
+   "heard": "Or, they just hated Brown."
+  },
+  {
+   "seed": 303,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.41,
+   "wpm": 213,
+   "heard": "Or, they just hated Brown."
+  },
+  {
+   "seed": 404,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.68,
+   "wpm": 179,
+   "heard": "Or, they just hated Brown."
+  },
+  {
+   "seed": 505,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 1.68,
+   "wpm": 179,
+   "heard": "Or, they just hated Brown."
+  },
+  {
+   "seed": 606,
+   "tempo": null,
+   "wer": 0.4,
+   "speech": 1.4,
+   "wpm": 214,
+   "heard": "Or, they just hate it, Brown."
+  }
+ ],
+ "P01": [
+  {
+   "seed": 808,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.57,
+   "wpm": 151,
+   "heard": "Real Rule, page 40, right next to the pretzels."
+  },
+  {
+   "seed": 202,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.55,
+   "wpm": 152,
+   "heard": "Real Rule, page 40, right next to the pretzels."
+  },
+  {
+   "seed": 404,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.49,
+   "wpm": 155,
+   "heard": "Real Rule, page 40, right next to the pretzels."
+  },
+  {
+   "seed": 101,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.65,
+   "wpm": 148,
+   "heard": "Real Rule, page 40, right next to the pretzels."
+  },
+  {
+   "seed": 606,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.48,
+   "wpm": 155,
+   "heard": "Real Rule, page 40, right next to the pretzels."
+  },
+  {
+   "seed": 707,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.69,
+   "wpm": 146,
+   "heard": "Real rule, page 40, right next to the pretzels."
+  },
+  {
+   "seed": 303,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.73,
+   "wpm": 145,
+   "heard": "Real Rule, page 40, right next to the pretzels."
+  },
+  {
+   "seed": 505,
+   "tempo": null,
+   "wer": 0.0,
+   "speech": 3.32,
+   "wpm": 163,
+   "heard": "Real Rule, page 40, right next to the pretzels."
+  }
+ ]
+}

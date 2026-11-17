@@ -1,0 +1,57 @@
+{
+ "narrator": {
+  "median_f0": 93.3,
+  "per_line": [
+   101.8,
+   73.0,
+   90.9,
+   97.5,
+   93.1,
+   83.4,
+   85.3,
+   80.3,
+   93.6,
+   79.2,
+   106.9,
+   60.0,
+   106.3,
+   102.4,
+   91.5,
+   110.4,
+   100.0,
+   100.3
+  ],
+  "pooled_frame_median_f0": 95.2
+ },
+ "mr_sure": {
+  "median_f0": 151.6,
+  "per_line": [
+   137.4,
+   165.8,
+   173.7,
+   119.3
+  ],
+  "pooled_frame_median_f0": 154.7
+ },
+ "proof": {
+  "median_f0": 197.2,
+  "per_line": [
+   201.8,
+   192.7
+  ],
+  "pooled_frame_median_f0": 196.1
+ },
+ "pooled_gaps_st": {
+  "mr_sure-narrator": 8.41,
+  "proof-mr_sure": 4.11,
+  "proof-narrator": 12.51
+ },
+ "gaps_st": {
+  "mr_sure-narrator": 8.4,
+  "proof-mr_sure": 4.55,
+  "proof-narrator": 12.96
+ },
+ "narrator_speech_s": 42.26,
+ "narrator_file_s": 46.22,
+ "missing": []
+}

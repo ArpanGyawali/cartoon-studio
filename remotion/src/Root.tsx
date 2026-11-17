@@ -8,6 +8,9 @@ import { Case001 } from "./episodes/E001/Case001";
 import { Case001v2Storyboard, STORYBOARD_FRAMES } from "./episodes/E001v2/Storyboard";
 import { Case001v2, CASE001V2_FRAMES } from "./episodes/E001v2/reel/Case001v2";
 import { Case001v2Cover } from "./episodes/E001v2/Cover";
+import { Case002Storyboard, CASE002_STORYBOARD_FRAMES } from "./episodes/E002/Storyboard";
+import { Case002, CASE002_FRAMES } from "./episodes/E002/reel/Case002";
+import { Case002Cover } from "./episodes/E002/Cover";
 
 // Default format: 1080x1920 at 30 fps (reels). Long videos: 1920x1080 at 30 fps.
 export const RemotionRoot: React.FC = () => {
@@ -69,6 +72,28 @@ export const RemotionRoot: React.FC = () => {
           id="Case001v2Storyboard"
           component={Case001v2Storyboard}
           durationInFrames={STORYBOARD_FRAMES}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ showSafeZone: false }}
+        />
+      </Folder>
+      <Folder name="Case002">
+        <Still id="Case002Cover" component={Case002Cover} width={1080} height={1920} defaultProps={{ guides: false }} />
+        <Composition
+          id="Case002"
+          component={Case002}
+          durationInFrames={CASE002_FRAMES}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ showSafeZone: false }}
+        />
+        {/* storyboard: one key frame per beat (frame N = SCENE_DEFS[N]); render as an image sequence */}
+        <Composition
+          id="Case002Storyboard"
+          component={Case002Storyboard}
+          durationInFrames={CASE002_STORYBOARD_FRAMES}
           fps={30}
           width={1080}
           height={1920}

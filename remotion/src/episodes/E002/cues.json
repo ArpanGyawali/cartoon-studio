@@ -1,0 +1,1497 @@
+{
+ "case": 2,
+ "fps": 30,
+ "total": 1686,
+ "seconds": 56.2,
+ "version": "v2 (script-v2.md)",
+ "note": "frames are global, 30 fps; beats = one full-frame shot each; cues: file = path under public/, level = linear gain before the ~9 dB duck under speech; voice WAVs in public/episodes/002/voice_v2/",
+ "hold": {
+  "from": 1448,
+  "to": 1484
+ },
+ "beats": [
+  {
+   "id": "b01",
+   "scene": 1,
+   "place": "story",
+   "name": "hook: tweezers and the candy mountain",
+   "from": 0,
+   "to": 125
+  },
+  {
+   "id": "b02",
+   "scene": 2,
+   "place": "story",
+   "name": "Mr. Sure pops in: Diva. Obviously.",
+   "from": 125,
+   "to": 186
+  },
+  {
+   "id": "b02b",
+   "scene": 3,
+   "place": "story",
+   "name": "the DANGER tin",
+   "from": 186,
+   "to": 237
+  },
+  {
+   "id": "b03a",
+   "scene": 4,
+   "place": "story",
+   "name": "the convoy",
+   "from": 237,
+   "to": 302
+  },
+  {
+   "id": "b03b",
+   "scene": 4,
+   "place": "story",
+   "name": "the rider lands",
+   "from": 302,
+   "to": 413
+  },
+  {
+   "id": "b04a",
+   "scene": 5,
+   "place": "story",
+   "name": "power, rigging, weight... forks",
+   "from": 413,
+   "to": 523
+  },
+  {
+   "id": "b04b",
+   "scene": 5,
+   "place": "story",
+   "name": "page 40: no brown ones",
+   "from": 523,
+   "to": 598
+  },
+  {
+   "id": "b06",
+   "scene": 6,
+   "place": "story",
+   "name": "the tan one",
+   "from": 598,
+   "to": 697
+  },
+  {
+   "id": "b07",
+   "scene": 7,
+   "place": "story",
+   "name": "Pueblo: the contract, they laughed",
+   "from": 697,
+   "to": 890
+  },
+  {
+   "id": "b08",
+   "scene": 7,
+   "place": "story",
+   "name": "the brown ones stayed",
+   "from": 890,
+   "to": 920
+  },
+  {
+   "id": "b08b",
+   "scene": 8,
+   "place": "story",
+   "name": "Mr. Sure: Relax. They'll just eat them.",
+   "from": 920,
+   "to": 997
+  },
+  {
+   "id": "b09",
+   "scene": 9,
+   "place": "story",
+   "name": "food fight",
+   "from": 997,
+   "to": 1081
+  },
+  {
+   "id": "b11",
+   "scene": 10,
+   "place": "story",
+   "name": "BANNED",
+   "from": 1081,
+   "to": 1152
+  },
+  {
+   "id": "b12a",
+   "scene": 11,
+   "place": "story",
+   "name": "it was a test",
+   "from": 1152,
+   "to": 1297
+  },
+  {
+   "id": "b12b",
+   "scene": 11,
+   "place": "story",
+   "name": "re-checked",
+   "from": 1297,
+   "to": 1442
+  },
+  {
+   "id": "b13",
+   "scene": 12,
+   "place": "story",
+   "name": "punchline: SAFETY EQUIPMENT (silent hold)",
+   "from": 1442,
+   "to": 1484
+  },
+  {
+   "id": "b15",
+   "scene": 13,
+   "place": "office",
+   "name": "office: verdict, mug, tally",
+   "from": 1484,
+   "to": 1686
+  }
+ ],
+ "marks": {
+  "b01": {
+   "len": 125,
+   "drop": 104,
+   "tink": 114,
+   "pick": 132,
+   "back": 144
+  },
+  "b02": {
+   "len": 61,
+   "s01": 5,
+   "lean": 0,
+   "shades": 5,
+   "cloud": 9,
+   "pawIn": 42,
+   "tap": 54
+  },
+  "b02b": {
+   "len": 51,
+   "n02": -6,
+   "drop": 27,
+   "say": 2
+  },
+  "b03a": {
+   "len": 65
+  },
+  "b03b": {
+   "len": 111,
+   "whump": 35
+  },
+  "b04a": {
+   "len": 110,
+   "heads": [
+    3,
+    15,
+    30,
+    56
+   ],
+   "fork": 70
+  },
+  "b04b": {
+   "len": 75,
+   "skrrt": 10,
+   "glow": 47,
+   "underline": 51
+  },
+  "b06": {
+   "len": 99,
+   "freeze": 33,
+   "card": 39,
+   "sweat": 51,
+   "hover": 69,
+   "back": 81
+  },
+  "b07": {
+   "len": 193,
+   "stamp": 4,
+   "contract": 84,
+   "inside": 115,
+   "reported": 122,
+   "pass": [
+    124,
+    133,
+    142,
+    151
+   ],
+   "thrown": 163,
+   "bin": 187
+  },
+  "b08": {
+   "len": 30,
+   "spot": 2,
+   "dun": -4,
+   "glint": 28
+  },
+  "b08b": {
+   "len": 77,
+   "s02": 3,
+   "say": 5,
+   "cloud": 7,
+   "wave": 47
+  },
+  "b09": {
+   "len": 84,
+   "splat": 29,
+   "burst": 45,
+   "open": 42,
+   "blink": 56,
+   "close": 71,
+   "click": 83
+  },
+  "b11": {
+   "len": 71,
+   "stamp": 37,
+   "lookUp": 43,
+   "lower": 45
+  },
+  "b12a": {
+   "len": 145,
+   "siren": 52,
+   "tag": 39
+  },
+  "b12b": {
+   "len": 145,
+   "ticks": [
+    47,
+    64,
+    106
+   ]
+  },
+  "b13": {
+   "len": 42,
+   "open": 6
+  },
+  "b15": {
+   "len": 202,
+   "cloud": 0,
+   "s03": 8,
+   "perk": 6,
+   "deflate": 49,
+   "p01": 60,
+   "p01say": 62,
+   "p01end": 170,
+   "page": 50,
+   "flick": 154,
+   "plop": 163,
+   "chalk": 172
+  }
+ },
+ "voice": [
+  {
+   "id": "N01",
+   "beat": "b01",
+   "file": "N01.wav",
+   "speaker": "narrator",
+   "text": "This rock band made venues pick out every brown M&M. By hand.",
+   "start": 0,
+   "end": 135,
+   "frames": 135,
+   "speechFrom": 3,
+   "speechTo": 127
+  },
+  {
+   "id": "S01",
+   "beat": "b02",
+   "file": "S01.wav",
+   "speaker": "mr_sure",
+   "text": "Diva. Obviously.",
+   "start": 130,
+   "end": 184,
+   "frames": 54,
+   "speechFrom": 132,
+   "speechTo": 180
+  },
+  {
+   "id": "N02",
+   "beat": "b02b",
+   "file": "N02.wav",
+   "speaker": "narrator",
+   "text": "The band called it safety.",
+   "start": 180,
+   "end": 242,
+   "frames": 62,
+   "speechFrom": 188,
+   "speechTo": 235
+  },
+  {
+   "id": "N03",
+   "beat": "b03a",
+   "file": "N03.wav",
+   "speaker": "narrator",
+   "text": "Van Halen had a monster stage show, and a contract to match: more than forty pages of rules.",
+   "start": 238,
+   "end": 416,
+   "frames": 178,
+   "speechFrom": 240,
+   "speechTo": 411
+  },
+  {
+   "id": "N04",
+   "beat": "b04a",
+   "file": "N04.wav",
+   "speaker": "narrator",
+   "text": "Power. Rigging. Weight limits. Even the forks needed four prongs. Then page forty: Munchies. No brown M&M's.",
+   "start": 414,
+   "end": 604,
+   "frames": 190,
+   "speechFrom": 416,
+   "speechTo": 596
+  },
+  {
+   "id": "N05",
+   "beat": "b06",
+   "file": "N05.wav",
+   "speaker": "narrator",
+   "text": "And M&M's came in tan, too. Good luck sorting those.",
+   "start": 596,
+   "end": 698,
+   "frames": 102,
+   "speechFrom": 601,
+   "speechTo": 695
+  },
+  {
+   "id": "N06",
+   "beat": "b07",
+   "file": "N06.wav",
+   "speaker": "narrator",
+   "text": "1980: a college gym in Pueblo, Colorado, got the contract. The crew reportedly laughed at the candy rule. The brown ones stayed.",
+   "start": 695,
+   "end": 921,
+   "frames": 226,
+   "speechFrom": 700,
+   "speechTo": 918
+  },
+  {
+   "id": "N07",
+   "beat": "b09",
+   "file": "N07.wav",
+   "speaker": "narrator",
+   "text": "Backstage: a food fight. Lasagna on the walls.",
+   "start": 996,
+   "end": 1080,
+   "frames": 84,
+   "speechFrom": 1000,
+   "speechTo": 1076
+  },
+  {
+   "id": "S02",
+   "beat": "b08b",
+   "file": "S02.wav",
+   "speaker": "mr_sure",
+   "text": "Relax. They'll just eat them.",
+   "start": 923,
+   "end": 998,
+   "frames": 75,
+   "speechFrom": 925,
+   "speechTo": 994
+  },
+  {
+   "id": "N08",
+   "beat": "b11",
+   "file": "N08.wav",
+   "speaker": "narrator",
+   "text": "Days later, the university banned rock concerts.",
+   "start": 1078,
+   "end": 1156,
+   "frames": 78,
+   "speechFrom": 1083,
+   "speechTo": 1150
+  },
+  {
+   "id": "N09",
+   "beat": "b12a",
+   "file": "N09.wav",
+   "speaker": "narrator",
+   "text": "The band says it was a test. A brown M&M meant someone might have skipped the rules... including the ones about power and weight. So they checked everything again.",
+   "start": 1147,
+   "end": 1441,
+   "frames": 294,
+   "speechFrom": 1155,
+   "speechTo": 1438
+  },
+  {
+   "id": "S03",
+   "beat": "b15",
+   "file": "S03.wav",
+   "speaker": "mr_sure",
+   "text": "Or... they just hated brown.",
+   "start": 1492,
+   "end": 1544,
+   "frames": 52,
+   "speechFrom": 1494,
+   "speechTo": 1541
+  },
+  {
+   "id": "P01",
+   "beat": "b15",
+   "file": "P01.wav",
+   "speaker": "proof",
+   "text": "Real rule. Page forty. Right next to the pretzels.",
+   "start": 1544,
+   "end": 1657,
+   "frames": 113,
+   "speechFrom": 1546,
+   "speechTo": 1654
+  }
+ ],
+ "cues": [
+  {
+   "frame": 0,
+   "beat": "b01",
+   "scene": 1,
+   "cue": "candy pour rattle from frame 0",
+   "file": "episodes/002/sfx/candy_pour.wav",
+   "level": 0.6,
+   "maxFrames": 1448
+  },
+  {
+   "frame": 0,
+   "beat": "b01",
+   "scene": 1,
+   "cue": "voice:N01",
+   "file": "episodes/002/voice_v2/N01.wav",
+   "note": "narrator: This rock band made venues pick out every brown M&M. By hand. (speech 3-127)"
+  },
+  {
+   "frame": 40,
+   "beat": "b01",
+   "scene": 1,
+   "cue": "pour continues",
+   "file": "episodes/002/sfx/candy_pour.wav",
+   "level": 0.35,
+   "maxFrames": 40
+  },
+  {
+   "frame": 110,
+   "beat": "b01",
+   "scene": 1,
+   "cue": "tweezers tink",
+   "file": "episodes/002/sfx/tweezers_tink.wav",
+   "level": 0.6,
+   "maxFrames": 1338
+  },
+  {
+   "frame": 116,
+   "beat": "b01",
+   "scene": 1,
+   "cue": "brown candy into the BROWN tin",
+   "file": "episodes/002/sfx/tin_ping.wav",
+   "level": 0.55,
+   "maxFrames": 1332
+  },
+  {
+   "frame": 125,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "Mr. Sure leans into the frame",
+   "file": "sfx/whoosh.wav",
+   "level": 0.3,
+   "maxFrames": 1323
+  },
+  {
+   "frame": 130,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "sunglasses flip down",
+   "file": "sfx/pen_click.wav",
+   "level": 0.5,
+   "maxFrames": 1318
+  },
+  {
+   "frame": 130,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "voice:S01",
+   "file": "episodes/002/voice_v2/S01.wav",
+   "note": "mr_sure: Diva. Obviously. (speech 132-180)"
+  },
+  {
+   "frame": 134,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "GUESS cloud pops",
+   "file": "sfx/pop.wav",
+   "level": 0.4,
+   "maxFrames": 1314
+  },
+  {
+   "frame": 136,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "wrong-answer buzz (signature) on the first GUESS cloud",
+   "file": "sfx/wrong_buzz.wav",
+   "level": 0.5,
+   "maxFrames": 1312
+  },
+  {
+   "frame": 179,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "paw taps the sunglasses off",
+   "file": "episodes/002/sfx/shades_tap.wav",
+   "level": 0.7,
+   "maxFrames": 1269
+  },
+  {
+   "frame": 180,
+   "beat": "b02b",
+   "scene": 3,
+   "cue": "voice:N02",
+   "file": "episodes/002/voice_v2/N02.wav",
+   "note": "narrator: The band called it safety. (speech 188-235)"
+  },
+  {
+   "frame": 182,
+   "beat": "b02",
+   "scene": 2,
+   "cue": "cat chirp (signature)",
+   "file": "sfx/cat_chirp.wav",
+   "level": 0.85,
+   "maxFrames": 1266
+  },
+  {
+   "frame": 190,
+   "beat": "b02b",
+   "scene": 3,
+   "cue": "grips the brown candy like a grenade",
+   "file": "episodes/002/sfx/tweezers_tink.wav",
+   "level": 0.45,
+   "maxFrames": 1258
+  },
+  {
+   "frame": 215,
+   "beat": "b02b",
+   "scene": 3,
+   "cue": "candy into the DANGER tin",
+   "file": "episodes/002/sfx/tin_ping.wav",
+   "level": 0.6,
+   "maxFrames": 1233
+  },
+  {
+   "frame": 237,
+   "beat": "b03a",
+   "scene": 4,
+   "cue": "convoy rumble",
+   "file": "episodes/002/sfx/truck_rumble.wav",
+   "level": 0.45,
+   "maxFrames": 71
+  },
+  {
+   "frame": 238,
+   "beat": "b03a",
+   "scene": 4,
+   "cue": "voice:N03",
+   "file": "episodes/002/voice_v2/N03.wav",
+   "note": "narrator: Van Halen had a monster stage show, and a contract to match: more than forty pages of rules. (speech 240-411)"
+  },
+  {
+   "frame": 280,
+   "beat": "b03a",
+   "scene": 4,
+   "cue": "air brake as the convoy arrives",
+   "file": "episodes/002/sfx/air_brake.wav",
+   "level": 0.4,
+   "maxFrames": 1168
+  },
+  {
+   "frame": 337,
+   "beat": "b03b",
+   "scene": 4,
+   "cue": "WHUMP: rider on the desk, legs buckle",
+   "file": "episodes/002/sfx/whump_buckle.wav",
+   "level": 0.85,
+   "maxFrames": 1111
+  },
+  {
+   "frame": 359,
+   "beat": "b03b",
+   "scene": 4,
+   "cue": "coffee drops back into its cup",
+   "file": "sfx/v2_plink.wav",
+   "level": 0.45,
+   "maxFrames": 1089
+  },
+  {
+   "frame": 413,
+   "beat": "b04a",
+   "scene": 5,
+   "cue": "page riffle",
+   "file": "episodes/002/sfx/page_flip_run.wav",
+   "level": 0.35,
+   "maxFrames": 110
+  },
+  {
+   "frame": 414,
+   "beat": "b04a",
+   "scene": 5,
+   "cue": "voice:N04",
+   "file": "episodes/002/voice_v2/N04.wav",
+   "note": "narrator: Power. Rigging. Weight limits. Even the forks needed four prongs. Then page forty: Munchies. No brown M&M's. (speech 416-596)"
+  },
+  {
+   "frame": 427,
+   "beat": "b04a",
+   "scene": 5,
+   "cue": "heading holds",
+   "file": "sfx/tick_soft.wav",
+   "level": 0.3,
+   "maxFrames": 1021
+  },
+  {
+   "frame": 442,
+   "beat": "b04a",
+   "scene": 5,
+   "cue": "heading holds",
+   "file": "sfx/tick_soft.wav",
+   "level": 0.3,
+   "maxFrames": 1006
+  },
+  {
+   "frame": 468,
+   "beat": "b04a",
+   "scene": 5,
+   "cue": "heading holds",
+   "file": "sfx/tick_soft.wav",
+   "level": 0.3,
+   "maxFrames": 980
+  },
+  {
+   "frame": 483,
+   "beat": "b04a",
+   "scene": 5,
+   "cue": "the three-prong fork slinks off",
+   "file": "episodes/002/sfx/slink.wav",
+   "level": 0.55,
+   "maxFrames": 965
+  },
+  {
+   "frame": 533,
+   "beat": "b04b",
+   "scene": 5,
+   "cue": "record-scratch stop on page 40",
+   "file": "episodes/002/sfx/record_scratch.wav",
+   "level": 0.6,
+   "maxFrames": 915
+  },
+  {
+   "frame": 570,
+   "beat": "b04b",
+   "scene": 5,
+   "cue": "highlighter squeak",
+   "file": "sfx/v2_squeak.wav",
+   "level": 0.25,
+   "maxFrames": 878
+  },
+  {
+   "frame": 574,
+   "beat": "b04b",
+   "scene": 5,
+   "cue": "red underline swipe",
+   "file": "sfx/whoosh.wav",
+   "level": 0.25,
+   "maxFrames": 874
+  },
+  {
+   "frame": 596,
+   "beat": "b06",
+   "scene": 6,
+   "cue": "voice:N05",
+   "file": "episodes/002/voice_v2/N05.wav",
+   "note": "narrator: And M&M's came in tan, too. Good luck sorting those. (speech 601-695)"
+  },
+  {
+   "frame": 631,
+   "beat": "b06",
+   "scene": 6,
+   "cue": "freeze: the tan one",
+   "file": "sfx/v2_plink.wav",
+   "level": 0.4,
+   "maxFrames": 817
+  },
+  {
+   "frame": 667,
+   "beat": "b06",
+   "scene": 6,
+   "cue": "puts it back",
+   "file": "sfx/tick_soft.wav",
+   "level": 0.35,
+   "maxFrames": 781
+  },
+  {
+   "frame": 679,
+   "beat": "b06",
+   "scene": 6,
+   "cue": "takes it out again",
+   "file": "sfx/tick_soft.wav",
+   "level": 0.35,
+   "maxFrames": 769
+  },
+  {
+   "frame": 695,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "voice:N06",
+   "file": "episodes/002/voice_v2/N06.wav",
+   "note": "narrator: 1980: a college gym in Pueblo, Colorado, got the contract. The crew reportedly laughed at the candy rule. The brown ones stayed. (speech 700-918)"
+  },
+  {
+   "frame": 701,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "place stamp PUEBLO, COLORADO 1980 (soft)",
+   "file": "sfx/stamp_thud.wav",
+   "level": 0.4,
+   "maxFrames": 747
+  },
+  {
+   "frame": 781,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "the contract slaps onto the gym door",
+   "file": "sfx/v2_slap.wav",
+   "level": 0.45,
+   "maxFrames": 667
+  },
+  {
+   "frame": 812,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "gym room tone",
+   "file": "episodes/002/sfx/gym_roomtone.wav",
+   "level": 0.25,
+   "maxFrames": 78
+  },
+  {
+   "frame": 819,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "REPORTED (stamp thud)",
+   "file": "sfx/stamp_thud.wav",
+   "level": 0.75,
+   "maxFrames": 629
+  },
+  {
+   "frame": 826,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "student 1 laughs",
+   "file": "episodes/002/sfx/crew_laugh_1.wav",
+   "level": 0.94,
+   "maxFrames": 622
+  },
+  {
+   "frame": 835,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "student 2 laughs",
+   "file": "episodes/002/sfx/crew_laugh_2.wav",
+   "level": 0.68,
+   "maxFrames": 613
+  },
+  {
+   "frame": 844,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "student 3 laughs",
+   "file": "episodes/002/sfx/crew_laugh_3.wav",
+   "level": 0.91,
+   "maxFrames": 604
+  },
+  {
+   "frame": 853,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "student 4 laughs",
+   "file": "episodes/002/sfx/crew_laugh_4.wav",
+   "level": 0.57,
+   "maxFrames": 595
+  },
+  {
+   "frame": 860,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "paper plane loop",
+   "file": "episodes/002/sfx/plane_whoosh_loop.wav",
+   "level": 0.5,
+   "maxFrames": 588
+  },
+  {
+   "frame": 884,
+   "beat": "b07",
+   "scene": 7,
+   "cue": "plane lands in the bin",
+   "file": "episodes/002/sfx/bin_clang.wav",
+   "level": 0.6,
+   "maxFrames": 564
+  },
+  {
+   "frame": 886,
+   "beat": "b08",
+   "scene": 7,
+   "cue": "dun-dun (second hit on 'stayed')",
+   "file": "episodes/002/sfx/dun_dun.wav",
+   "level": 0.75,
+   "maxFrames": 562
+  },
+  {
+   "frame": 892,
+   "beat": "b08",
+   "scene": 7,
+   "cue": "spotlight clunk",
+   "file": "sfx/pen_click.wav",
+   "level": 0.45,
+   "maxFrames": 556
+  },
+  {
+   "frame": 918,
+   "beat": "b08",
+   "scene": 7,
+   "cue": "glint",
+   "file": "sfx/tick_soft.wav",
+   "level": 0.3,
+   "maxFrames": 530
+  },
+  {
+   "frame": 920,
+   "beat": "b08b",
+   "scene": 8,
+   "cue": "Mr. Sure pops in beside the bowl",
+   "file": "sfx/whoosh.wav",
+   "level": 0.3,
+   "maxFrames": 528
+  },
+  {
+   "frame": 923,
+   "beat": "b08b",
+   "scene": 8,
+   "cue": "voice:S02",
+   "file": "episodes/002/voice_v2/S02.wav",
+   "note": "mr_sure: Relax. They'll just eat them. (speech 925-994)"
+  },
+  {
+   "frame": 927,
+   "beat": "b08b",
+   "scene": 8,
+   "cue": "GUESS cloud pops",
+   "file": "sfx/pop.wav",
+   "level": 0.4,
+   "maxFrames": 521
+  },
+  {
+   "frame": 994,
+   "beat": "b09",
+   "scene": 9,
+   "cue": "record scratch on the hard cut: the next shot proves him wrong",
+   "file": "episodes/002/sfx/record_scratch.wav",
+   "level": 0.55,
+   "maxFrames": 14
+  },
+  {
+   "frame": 996,
+   "beat": "b09",
+   "scene": 9,
+   "cue": "voice:N07",
+   "file": "episodes/002/voice_v2/N07.wav",
+   "note": "narrator: Backstage: a food fight. Lasagna on the walls. (speech 1000-1076)"
+  },
+  {
+   "frame": 1026,
+   "beat": "b09",
+   "scene": 9,
+   "cue": "lasagna splat",
+   "file": "episodes/002/sfx/splat.wav",
+   "level": 0.7,
+   "maxFrames": 422
+  },
+  {
+   "frame": 1030,
+   "beat": "b09",
+   "scene": 9,
+   "cue": "slow lasagna slide",
+   "file": "episodes/002/sfx/slide_squelch.wav",
+   "level": 0.35,
+   "maxFrames": 418
+  },
+  {
+   "frame": 1039,
+   "beat": "b09",
+   "scene": 9,
+   "cue": "door creak; latch click on the cut",
+   "file": "episodes/002/sfx/door_creak_click.wav",
+   "level": 0.7,
+   "maxFrames": 409
+  },
+  {
+   "frame": 1042,
+   "beat": "b09",
+   "scene": 9,
+   "cue": "cushion bursts into feathers",
+   "file": "episodes/002/sfx/cushion_pop_feathers.wav",
+   "level": 0.55,
+   "maxFrames": 406
+  },
+  {
+   "frame": 1078,
+   "beat": "b11",
+   "scene": 10,
+   "cue": "voice:N08",
+   "file": "episodes/002/voice_v2/N08.wav",
+   "note": "narrator: Days later, the university banned rock concerts. (speech 1083-1150)"
+  },
+  {
+   "frame": 1081,
+   "beat": "b11",
+   "scene": 10,
+   "cue": "tinny guitar from the poster, cut by the stamp",
+   "file": "episodes/002/sfx/air_guitar_twang.wav",
+   "level": 0.4,
+   "maxFrames": 37
+  },
+  {
+   "frame": 1118,
+   "beat": "b11",
+   "scene": 10,
+   "cue": "BANNED (stamp thud)",
+   "file": "sfx/stamp_thud.wav",
+   "level": 0.9,
+   "maxFrames": 330
+  },
+  {
+   "frame": 1142,
+   "beat": "b11",
+   "scene": 10,
+   "cue": "guitar set down",
+   "file": "sfx/tick_soft.wav",
+   "level": 0.35,
+   "maxFrames": 306
+  },
+  {
+   "frame": 1147,
+   "beat": "b12a",
+   "scene": 11,
+   "cue": "voice:N09",
+   "file": "episodes/002/voice_v2/N09.wav",
+   "note": "narrator: The band says it was a test. A brown M&M meant someone might have skipped the rules... including the ones about power and weight. So they checked everything again. (speech 1155-1438)"
+  },
+  {
+   "frame": 1204,
+   "beat": "b12a",
+   "scene": 11,
+   "cue": "the candy becomes a warning light",
+   "file": "episodes/002/sfx/siren_whoop.wav",
+   "level": 0.55,
+   "maxFrames": 244
+  },
+  {
+   "frame": 1344,
+   "beat": "b12b",
+   "scene": 11,
+   "cue": "power: tick",
+   "file": "episodes/002/sfx/check_tick_1.wav",
+   "level": 0.6,
+   "maxFrames": 104
+  },
+  {
+   "frame": 1361,
+   "beat": "b12b",
+   "scene": 11,
+   "cue": "weight: tick",
+   "file": "episodes/002/sfx/check_tick_2.wav",
+   "level": 0.6,
+   "maxFrames": 87
+  },
+  {
+   "frame": 1403,
+   "beat": "b12b",
+   "scene": 11,
+   "cue": "rigging / everything: tick",
+   "file": "episodes/002/sfx/check_tick_3.wav",
+   "level": 0.6,
+   "maxFrames": 45
+  },
+  {
+   "frame": 1438,
+   "beat": "b13",
+   "scene": 12,
+   "cue": "case latches (two snaps), then SILENCE for the hold",
+   "file": "episodes/002/sfx/case_latches.wav",
+   "level": 0.7,
+   "maxFrames": 10
+  },
+  {
+   "frame": 1448,
+   "beat": "b13",
+   "scene": 12,
+   "cue": "PUNCHLINE HOLD: silence",
+   "note": "36 frames, no caption, no SFX"
+  },
+  {
+   "frame": 1484,
+   "beat": "b15",
+   "scene": 13,
+   "cue": "his guess cloud floats back",
+   "file": "sfx/v2_flutter.wav",
+   "level": 0.3
+  },
+  {
+   "frame": 1492,
+   "beat": "b15",
+   "scene": 13,
+   "cue": "voice:S03",
+   "file": "episodes/002/voice_v2/S03.wav",
+   "note": "mr_sure: Or... they just hated brown. (speech 1494-1541)"
+  },
+  {
+   "frame": 1533,
+   "beat": "b15",
+   "scene": 13,
+   "cue": "the cloud half deflates",
+   "file": "episodes/002/sfx/balloon_wheeze.wav",
+   "level": 0.55
+  },
+  {
+   "frame": 1544,
+   "beat": "b15",
+   "scene": 13,
+   "cue": "voice:P01",
+   "file": "episodes/002/voice_v2/P01.wav",
+   "note": "proof: Real rule. Page forty. Right next to the pretzels. (speech 1546-1654)"
+  },
+  {
+   "frame": 1638,
+   "beat": "b15",
+   "scene": 13,
+   "cue": "Proof flicks a brown candy",
+   "file": "sfx/tick_soft.wav",
+   "level": 0.5
+  },
+  {
+   "frame": 1647,
+   "beat": "b15",
+   "scene": 13,
+   "cue": "plop into his mug",
+   "file": "episodes/002/sfx/candy_plop.wav",
+   "level": 0.7
+  },
+  {
+   "frame": 1649,
+   "beat": "b15",
+   "scene": 13,
+   "cue": "coffee splash onto his sunglasses",
+   "file": "episodes/002/sfx/coffee_splash.wav",
+   "level": 0.55
+  },
+  {
+   "frame": 1656,
+   "beat": "b15",
+   "scene": 13,
+   "cue": "chalk: PROOF 2",
+   "file": "sfx/v2_chalk.wav",
+   "level": 0.6
+  },
+  {
+   "frame": 1670,
+   "beat": "b15",
+   "scene": 13,
+   "cue": "cat chirp (signature), then cut",
+   "file": "sfx/cat_chirp.wav",
+   "level": 0.7
+  }
+ ],
+ "captions": [
+  {
+   "from": 1,
+   "to": 41,
+   "line": "N01",
+   "text": "This rock band made",
+   "keys": []
+  },
+  {
+   "from": 41,
+   "to": 85,
+   "line": "N01",
+   "text": "venues pick out every",
+   "keys": [
+    "every"
+   ]
+  },
+  {
+   "from": 85,
+   "to": 107,
+   "line": "N01",
+   "text": "brown M&M.",
+   "keys": [
+    "brown"
+   ]
+  },
+  {
+   "from": 107,
+   "to": 134,
+   "line": "N01",
+   "text": "By hand.",
+   "keys": [
+    "By",
+    "hand."
+   ]
+  },
+  {
+   "from": 178,
+   "to": 188,
+   "line": "N02",
+   "text": "The",
+   "keys": []
+  },
+  {
+   "from": 188,
+   "to": 236,
+   "line": "N02",
+   "text": "band called it safety.",
+   "keys": [
+    "safety."
+   ]
+  },
+  {
+   "from": 236,
+   "to": 268,
+   "line": "N03",
+   "text": "Van Halen had a",
+   "keys": []
+  },
+  {
+   "from": 268,
+   "to": 302,
+   "line": "N03",
+   "text": "monster stage show,",
+   "keys": [
+    "monster"
+   ]
+  },
+  {
+   "from": 302,
+   "to": 335,
+   "line": "N03",
+   "text": "and a contract to",
+   "keys": []
+  },
+  {
+   "from": 335,
+   "to": 378,
+   "line": "N03",
+   "text": "match: more than forty",
+   "keys": [
+    "forty"
+   ]
+  },
+  {
+   "from": 378,
+   "to": 414,
+   "line": "N03",
+   "text": "pages of rules.",
+   "keys": [
+    "pages"
+   ]
+  },
+  {
+   "from": 414,
+   "to": 441,
+   "line": "N04",
+   "text": "Power. Rigging.",
+   "keys": [
+    "Power.",
+    "Rigging."
+   ]
+  },
+  {
+   "from": 441,
+   "to": 467,
+   "line": "N04",
+   "text": "Weight limits.",
+   "keys": [
+    "Weight"
+   ]
+  },
+  {
+   "from": 467,
+   "to": 502,
+   "line": "N04",
+   "text": "Even the forks needed",
+   "keys": []
+  },
+  {
+   "from": 502,
+   "to": 523,
+   "line": "N04",
+   "text": "four prongs.",
+   "keys": [
+    "prongs."
+   ]
+  },
+  {
+   "from": 523,
+   "to": 568,
+   "line": "N04",
+   "text": "Then page forty: Munchies.",
+   "keys": [
+    "forty:"
+   ]
+  },
+  {
+   "from": 568,
+   "to": 599,
+   "line": "N04",
+   "text": "No brown M&M's.",
+   "keys": [
+    "No",
+    "brown",
+    "M&M's."
+   ]
+  },
+  {
+   "from": 599,
+   "to": 629,
+   "line": "N05",
+   "text": "And M&M's came in",
+   "keys": []
+  },
+  {
+   "from": 629,
+   "to": 647,
+   "line": "N05",
+   "text": "tan, too.",
+   "keys": [
+    "tan,"
+   ]
+  },
+  {
+   "from": 647,
+   "to": 693,
+   "line": "N05",
+   "text": "Good luck sorting those.",
+   "keys": [
+    "Good",
+    "luck"
+   ]
+  },
+  {
+   "from": 693,
+   "to": 743,
+   "line": "N06",
+   "text": "1980: a college gym",
+   "keys": [
+    "1980:"
+   ]
+  },
+  {
+   "from": 743,
+   "to": 779,
+   "line": "N06",
+   "text": "in Pueblo, Colorado,",
+   "keys": [
+    "Pueblo,"
+   ]
+  },
+  {
+   "from": 779,
+   "to": 810,
+   "line": "N06",
+   "text": "got the contract.",
+   "keys": []
+  },
+  {
+   "from": 812,
+   "to": 847,
+   "line": "N06",
+   "text": "The crew reportedly laughed",
+   "keys": [
+    "laughed"
+   ]
+  },
+  {
+   "from": 847,
+   "to": 878,
+   "line": "N06",
+   "text": "at the candy rule.",
+   "keys": []
+  },
+  {
+   "from": 878,
+   "to": 889,
+   "line": "N06",
+   "text": "The brown",
+   "keys": []
+  },
+  {
+   "from": 889,
+   "to": 917,
+   "line": "N06",
+   "text": "ones stayed.",
+   "keys": [
+    "stayed."
+   ]
+  },
+  {
+   "from": 994,
+   "to": 1040,
+   "line": "N07",
+   "text": "Backstage: a food fight.",
+   "keys": [
+    "food",
+    "fight."
+   ]
+  },
+  {
+   "from": 1040,
+   "to": 1076,
+   "line": "N07",
+   "text": "Lasagna on the walls.",
+   "keys": [
+    "Lasagna"
+   ]
+  },
+  {
+   "from": 1076,
+   "to": 1086,
+   "line": "N08",
+   "text": "Days",
+   "keys": []
+  },
+  {
+   "from": 1086,
+   "to": 1126,
+   "line": "N08",
+   "text": "later, the university banned",
+   "keys": [
+    "banned"
+   ]
+  },
+  {
+   "from": 1126,
+   "to": 1153,
+   "line": "N08",
+   "text": "rock concerts.",
+   "keys": []
+  },
+  {
+   "from": 1153,
+   "to": 1180,
+   "line": "N09",
+   "text": "The band says it",
+   "keys": []
+  },
+  {
+   "from": 1180,
+   "to": 1200,
+   "line": "N09",
+   "text": "was a test.",
+   "keys": [
+    "a",
+    "test."
+   ]
+  },
+  {
+   "from": 1200,
+   "to": 1229,
+   "line": "N09",
+   "text": "A brown M&M meant",
+   "keys": []
+  },
+  {
+   "from": 1229,
+   "to": 1278,
+   "line": "N09",
+   "text": "someone might have skipped",
+   "keys": []
+  },
+  {
+   "from": 1278,
+   "to": 1297,
+   "line": "N09",
+   "text": "the rules...",
+   "keys": [
+    "the",
+    "rules..."
+   ]
+  },
+  {
+   "from": 1297,
+   "to": 1342,
+   "line": "N09",
+   "text": "including the ones about",
+   "keys": []
+  },
+  {
+   "from": 1342,
+   "to": 1374,
+   "line": "N09",
+   "text": "power and weight.",
+   "keys": [
+    "power",
+    "weight."
+   ]
+  },
+  {
+   "from": 1374,
+   "to": 1401,
+   "line": "N09",
+   "text": "So they checked",
+   "keys": []
+  },
+  {
+   "from": 1401,
+   "to": 1445,
+   "line": "N09",
+   "text": "everything again.",
+   "keys": [
+    "everything",
+    "again."
+   ]
+  },
+  {
+   "from": 1490,
+   "to": 1517,
+   "line": "S03",
+   "text": "Or... they just",
+   "keys": []
+  },
+  {
+   "from": 1517,
+   "to": 1542,
+   "line": "S03",
+   "text": "hated brown.",
+   "keys": []
+  },
+  {
+   "from": 1542,
+   "to": 1576,
+   "line": "P01",
+   "text": "Real rule.",
+   "keys": []
+  },
+  {
+   "from": 1582,
+   "to": 1611,
+   "line": "P01",
+   "text": "Page forty.",
+   "keys": [
+    "Page",
+    "forty."
+   ]
+  },
+  {
+   "from": 1615,
+   "to": 1633,
+   "line": "P01",
+   "text": "Right next to",
+   "keys": []
+  },
+  {
+   "from": 1633,
+   "to": 1658,
+   "line": "P01",
+   "text": "the pretzels.",
+   "keys": [
+    "pretzels."
+   ]
+  }
+ ]
+}

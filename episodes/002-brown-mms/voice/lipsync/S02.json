@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/episodes/002-brown-mms/voice/final/S02.wav",
+    "duration": 1.53
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.04, "value": "X" },
+    { "start": 0.04, "end": 0.10, "value": "B" },
+    { "start": 0.10, "end": 0.22, "value": "E" },
+    { "start": 0.22, "end": 0.64, "value": "F" },
+    { "start": 0.64, "end": 0.80, "value": "X" },
+    { "start": 0.80, "end": 1.11, "value": "B" },
+    { "start": 1.11, "end": 1.19, "value": "A" },
+    { "start": 1.19, "end": 1.38, "value": "C" },
+    { "start": 1.38, "end": 1.53, "value": "X" }
+  ]
+}
