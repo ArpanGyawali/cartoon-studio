@@ -13,11 +13,22 @@ import { Case002, CASE002_FRAMES } from "./episodes/E002/reel/Case002";
 import { Case002Cover } from "./episodes/E002/Cover";
 import { Case003, CASE003_FRAMES } from "./episodes/E003/reel/Case003";
 import { Case003Cover } from "./episodes/E003/Cover";
+import { SketchStyleBoard } from "./sketch/StyleBoard";
+import { Sketch004Storyboard, SKETCH004_STORYBOARD_FRAMES } from "./episodes/E004/Storyboard";
+import { Sketch004, SKETCH004_FRAMES } from "./episodes/E004/reel/Sketch004";
 
 // Default format: 1080x1920 at 30 fps (reels). Long videos: 1920x1080 at 30 fps.
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Sketch">
+        <Still id="SketchStyleA" component={SketchStyleBoard} width={1080} height={1920} defaultProps={{ styleId: "A" as const }} />
+        <Still id="SketchStyleB" component={SketchStyleBoard} width={1080} height={1920} defaultProps={{ styleId: "B" as const }} />
+        <Still id="SketchStyleC" component={SketchStyleBoard} width={1080} height={1920} defaultProps={{ styleId: "C" as const }} />
+        <Composition id="Sketch004" component={Sketch004} durationInFrames={SKETCH004_FRAMES} fps={30} width={1080} height={1920} />
+        <Composition id="Sketch004Storyboard" component={Sketch004Storyboard} durationInFrames={SKETCH004_STORYBOARD_FRAMES} fps={30} width={1080} height={1920} />
+        <Still id="SketchStyleD" component={SketchStyleBoard} width={1080} height={1920} defaultProps={{ styleId: "D" as const }} />
+      </Folder>
       <Folder name="Kit">
         <Composition
           id="KitPreview"

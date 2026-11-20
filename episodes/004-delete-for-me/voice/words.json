@@ -1,0 +1,182 @@
+{
+ "son_01": {
+  "duration": 2.48,
+  "words": [
+   {
+    "text": "No",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "no",
+    "start": 0.32,
+    "end": 0.52
+   },
+   {
+    "text": "no.",
+    "start": 0.52,
+    "end": 0.78
+   },
+   {
+    "text": "Delete.",
+    "start": 0.96,
+    "end": 1.18
+   },
+   {
+    "text": "Delete.",
+    "start": 1.52,
+    "end": 1.68
+   },
+   {
+    "text": "DELETE!",
+    "start": 2.02,
+    "end": 2.38
+   }
+  ]
+ },
+ "mum_01": {
+  "duration": 4.01,
+  "words": [
+   {
+    "text": "Beta.",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "Why",
+    "start": 1.12,
+    "end": 1.34
+   },
+   {
+    "text": "is",
+    "start": 1.34,
+    "end": 1.58
+   },
+   {
+    "text": "there",
+    "start": 1.58,
+    "end": 1.74
+   },
+   {
+    "text": "a",
+    "start": 1.74,
+    "end": 1.92
+   },
+   {
+    "text": "beach",
+    "start": 1.92,
+    "end": 2.14
+   },
+   {
+    "text": "photo",
+    "start": 2.14,
+    "end": 2.6
+   },
+   {
+    "text": "in",
+    "start": 2.6,
+    "end": 2.96
+   },
+   {
+    "text": "the",
+    "start": 2.96,
+    "end": 3.1
+   },
+   {
+    "text": "family",
+    "start": 3.1,
+    "end": 3.38
+   },
+   {
+    "text": "group?",
+    "start": 3.38,
+    "end": 3.74
+   }
+  ]
+ },
+ "son_02": {
+  "duration": 1.82,
+  "words": [
+   {
+    "text": "There",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "isn't.",
+    "start": 0.28,
+    "end": 0.82
+   },
+   {
+    "text": "I",
+    "start": 1.06,
+    "end": 1.18
+   },
+   {
+    "text": "deleted",
+    "start": 1.18,
+    "end": 1.5
+   },
+   {
+    "text": "it.",
+    "start": 1.5,
+    "end": 1.76
+   }
+  ]
+ },
+ "mum_02a": {
+  "duration": 0.94,
+  "words": [
+   {
+    "text": "From",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "your",
+    "start": 0.28,
+    "end": 0.46
+   },
+   {
+    "text": "phone.",
+    "start": 0.46,
+    "end": 0.72
+   }
+  ]
+ },
+ "mum_02b": {
+  "duration": 1.32,
+  "words": [
+   {
+    "text": "Not",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "from",
+    "start": 0.32,
+    "end": 0.58
+   },
+   {
+    "text": "ours.",
+    "start": 0.58,
+    "end": 0.94
+   }
+  ]
+ },
+ "son_03": {
+  "duration": 0.81,
+  "words": [
+   {
+    "text": "...My",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "boss?",
+    "start": 0.26,
+    "end": 0.54
+   }
+  ]
+ }
+}

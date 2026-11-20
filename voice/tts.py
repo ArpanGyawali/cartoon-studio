@@ -20,6 +20,10 @@ REFS_DIR = Path(os.environ.get("CV_REFS_DIR", "/data/gpfs/projects/punim0406/car
 MANIFEST = REFS_DIR / "refs_manifest.json"
 SR = 24000
 KOKORO_ENGLISH = ("af_", "am_", "bf_", "bm_")
+# Kokoro v1.0 Hindi voices (Case #004 Son/Mum). Their refs are rendered with the ENGLISH G2P (--lang a|b):
+# the Hindi voice embedding speaking English text. Added 2026-11-20 (episodes/004-delete-for-me/voice/VOICE.md).
+KOKORO_HINDI = ("hf_", "hm_")
+ROLES = ("sure", "narrator", "proof", "son", "mum")
 
 
 def die(msg, code=2):
@@ -48,7 +52,7 @@ def verify_ref(ref):
     p = Path(ref).resolve()
     if p.parent != REFS_DIR:
         die(f"ref {p} is not inside {REFS_DIR}")
-    if not re.fullmatch(r"ref_(sure|narrator|proof)_(af|am|bf|bm)_[a-z]+\.wav", p.name):
+    if not re.fullmatch(r"ref_(sure|narrator|proof|son|mum)_(af|am|bf|bm|hf|hm)_[a-z]+\.wav", p.name):
         die(f"ref name {p.name} is not ref_<role>_<kokoro voice>.wav")
     if not p.is_file():
         die(f"ref {p} does not exist")
@@ -64,11 +68,15 @@ def verify_ref(ref):
 def cmd_ref(a):
     import numpy as np, soundfile as sf
     from kokoro import KPipeline
-    if not a.voice.startswith(KOKORO_ENGLISH):
+    lang = a.lang or a.voice[0]
+    if a.voice.startswith(KOKORO_HINDI):
+        if lang not in ("a", "b"):
+            die(f"{a.voice}: Hindi voices are only used with the English G2P (--lang a or b)")
+    elif not a.voice.startswith(KOKORO_ENGLISH):
         die(f"{a.voice} is not a Kokoro English voice")
     REFS_DIR.mkdir(parents=True, exist_ok=True)
     out = REFS_DIR / f"ref_{a.role}_{a.voice}.wav"
-    pipe = KPipeline(lang_code=a.voice[0], repo_id="hexgrad/Kokoro-82M", device="cpu")
+    pipe = KPipeline(lang_code=lang, repo_id="hexgrad/Kokoro-82M", device="cpu")
     parts = []
     for _, _, audio in pipe(a.text, voice=a.voice, speed=a.speed):
         parts += [audio.numpy() if hasattr(audio, "numpy") else np.asarray(audio), np.zeros(int(0.25 * SR), dtype=np.float32)]
@@ -76,7 +84,7 @@ def cmd_ref(a):
     y = 0.89 * y / max(1e-6, float(np.abs(y).max()))
     sf.write(out, y, SR, subtype="PCM_16")
     man = load_manifest()
-    man[out.name] = dict(engine="kokoro", model="hexgrad/Kokoro-82M", voice=a.voice, lang=a.voice[0], speed=a.speed,
+    man[out.name] = dict(engine="kokoro", model="hexgrad/Kokoro-82M", voice=a.voice, lang=lang, speed=a.speed,
                          role=a.role, text=a.text, seconds=round(len(y) / SR, 2), sha256=sha256(out),
                          created=time.strftime("%Y-%m-%dT%H:%M:%S"))
     MANIFEST.write_text(json.dumps(man, indent=1))
@@ -185,8 +193,9 @@ def run_jobs(path):
 def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
-    r = sp.add_parser("ref"); r.add_argument("--role", choices=["sure", "narrator", "proof"], required=True)
+    r = sp.add_parser("ref"); r.add_argument("--role", choices=list(ROLES), required=True)
     r.add_argument("--voice", required=True); r.add_argument("--text", required=True); r.add_argument("--speed", type=float, default=1.0)
+    r.add_argument("--lang", choices=["a", "b"], default=None, help="Kokoro G2P (default: the voice's own; required a|b for hf_/hm_ voices)")
     c = sp.add_parser("check-ref"); c.add_argument("ref")
     l = sp.add_parser("line")
     for k, d in [("--ref", None), ("--text", None), ("--out", None)]:

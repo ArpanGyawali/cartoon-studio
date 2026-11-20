@@ -1,0 +1,28 @@
+{
+ "final": {
+  "son_01": {"voice": "hm_psi", "var": "c", "seed": 505},
+  "mum_01": {"voice": "hf_alpha", "var": "c", "seed": 101},
+  "son_02": {"voice": "hm_psi", "var": "a", "seed": 303},
+  "mum_02a": {"voice": "hf_alpha", "var": "a", "seed": 101},
+  "mum_02b": {"voice": "hf_alpha", "var": "a", "seed": 404},
+  "son_03": {"voice": "hm_psi", "var": "a", "seed": 303}
+ },
+ "alt": [
+  {"line": "son_01", "voice": "hm_psi", "var": "d", "seed": 505},
+  {"line": "son_01", "voice": "hm_psi", "var": "c", "seed": 707},
+  {"line": "son_02", "voice": "hm_psi", "var": "a", "seed": 101},
+  {"line": "son_03", "voice": "hm_psi", "var": "a", "seed": 404},
+  {"line": "son_01", "voice": "hm_omega", "var": "d", "seed": 303},
+  {"line": "son_02", "voice": "hm_omega", "var": "a", "seed": 101},
+  {"line": "son_03", "voice": "hm_omega", "var": "a", "seed": 101},
+  {"line": "mum_01", "voice": "hf_alpha", "var": "c", "seed": 606},
+  {"line": "mum_02a", "voice": "hf_alpha", "var": "a", "seed": 404},
+  {"line": "mum_02b", "voice": "hf_alpha", "var": "a", "seed": 202},
+  {"line": "mum_01", "voice": "bf_emma", "var": "a", "seed": 101},
+  {"line": "mum_02a", "voice": "bf_emma", "var": "a", "seed": 101},
+  {"line": "mum_02b", "voice": "bf_emma", "var": "a", "seed": 303},
+  {"line": "mum_01", "voice": "hf_beta", "var": "c", "seed": 303},
+  {"line": "mum_02a", "voice": "hf_beta", "var": "a", "seed": 404},
+  {"line": "mum_02b", "voice": "hf_beta", "var": "a", "seed": 303}
+ ]
+}
