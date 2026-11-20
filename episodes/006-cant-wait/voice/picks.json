@@ -1,0 +1,289 @@
+{
+ "final": {
+  "boy_00": {
+   "src_line": "boy_00L",
+   "voice": "am_eric",
+   "var": "l2",
+   "seed": 303
+  },
+  "girl_00": {
+   "voice": "af_sarah",
+   "var": "b",
+   "seed": 303
+  },
+  "boy_00b": {
+   "src_line": "boy_00bL",
+   "voice": "am_eric",
+   "var": "l2",
+   "seed": 606
+  },
+  "girl_01": {
+   "voice": "af_sarah",
+   "var": "e",
+   "seed": 101
+  },
+  "boy_01": {
+   "src_line": "boy_01N",
+   "voice": "am_eric",
+   "var": "r3",
+   "seed": 303
+  },
+  "girl_02": {
+   "voice": "af_sarah",
+   "var": "a",
+   "seed": 404
+  },
+  "boy_02": {
+   "src_line": "boy_02s",
+   "voice": "am_eric",
+   "var": "a",
+   "seed": 1
+  },
+  "boy_03": {
+   "src_line": "boy_03N",
+   "voice": "am_eric",
+   "var": "x1",
+   "seed": 1
+  },
+  "girl_03": {
+   "voice": "af_sarah",
+   "var": "d",
+   "seed": 505
+  },
+  "girl_04": {
+   "voice": "af_sarah",
+   "var": "b",
+   "seed": 101
+  },
+  "boy_04": {
+   "voice": "am_eric",
+   "var": "b",
+   "seed": 505
+  },
+  "boy_05": {
+   "src_line": "boy_05",
+   "voice": "am_eric",
+   "var": "c",
+   "seed": 505
+  }
+ },
+ "alt": [
+  {
+   "line": "boy_00",
+   "voice": "am_eric",
+   "var": "b",
+   "seed": 606
+  },
+  {
+   "line": "boy_00b",
+   "voice": "am_eric",
+   "var": "b",
+   "seed": 404
+  },
+  {
+   "line": "boy_01",
+   "voice": "am_eric",
+   "var": "b",
+   "seed": 202
+  },
+  {
+   "line": "boy_03",
+   "voice": "am_eric",
+   "var": "e",
+   "seed": 404
+  },
+  {
+   "line": "boy_02",
+   "voice": "am_eric",
+   "var": "m",
+   "seed": 1
+  },
+  {
+   "line": "boy_00L",
+   "voice": "am_eric",
+   "var": "l1",
+   "seed": 707
+  },
+  {
+   "line": "boy_00bL",
+   "voice": "am_eric",
+   "var": "l2",
+   "seed": 505
+  },
+  {
+   "line": "boy_01N",
+   "voice": "am_eric",
+   "var": "r3",
+   "seed": 101
+  },
+  {
+   "line": "boy_01N",
+   "voice": "am_eric",
+   "var": "r1",
+   "seed": 808
+  },
+  {
+   "line": "boy_03N",
+   "voice": "am_eric",
+   "var": "a",
+   "seed": 202
+  },
+  {
+   "line": "boy_03N",
+   "voice": "am_eric",
+   "var": "b",
+   "seed": 404
+  },
+  {
+   "line": "boy_05",
+   "voice": "am_eric",
+   "var": "c",
+   "seed": 303
+  },
+  {
+   "line": "boy_05",
+   "voice": "am_eric",
+   "var": "b",
+   "seed": 101
+  },
+  {
+   "line": "boy_00",
+   "voice": "am_eric",
+   "var": "a",
+   "seed": 303
+  },
+  {
+   "line": "boy_00b",
+   "voice": "am_eric",
+   "var": "b",
+   "seed": 202
+  },
+  {
+   "line": "girl_00",
+   "voice": "af_sarah",
+   "var": "d",
+   "seed": 606
+  },
+  {
+   "line": "girl_01",
+   "voice": "af_sarah",
+   "var": "d",
+   "seed": 101
+  },
+  {
+   "line": "boy_01",
+   "voice": "am_eric",
+   "var": "b",
+   "seed": 505
+  },
+  {
+   "line": "girl_02",
+   "voice": "af_sarah",
+   "var": "b",
+   "seed": 303
+  },
+  {
+   "line": "boy_02",
+   "voice": "am_eric",
+   "var": "c",
+   "seed": 101
+  },
+  {
+   "line": "boy_02",
+   "voice": "am_eric",
+   "var": "x2",
+   "seed": 2
+  },
+  {
+   "line": "boy_03",
+   "voice": "am_eric",
+   "var": "f",
+   "seed": 808
+  },
+  {
+   "line": "girl_03",
+   "voice": "af_sarah",
+   "var": "f",
+   "seed": 808
+  },
+  {
+   "line": "girl_04",
+   "voice": "af_sarah",
+   "var": "a",
+   "seed": 404
+  },
+  {
+   "line": "boy_04",
+   "voice": "am_eric",
+   "var": "a",
+   "seed": 606
+  },
+  {
+   "line": "boy_00",
+   "voice": "am_liam",
+   "var": "b",
+   "seed": 404
+  },
+  {
+   "line": "boy_00b",
+   "voice": "am_liam",
+   "var": "b",
+   "seed": 101
+  },
+  {
+   "line": "boy_01",
+   "voice": "am_liam",
+   "var": "b",
+   "seed": 505
+  },
+  {
+   "line": "boy_02",
+   "voice": "am_liam",
+   "var": "m",
+   "seed": 1
+  },
+  {
+   "line": "boy_03",
+   "voice": "am_liam",
+   "var": "d",
+   "seed": 707
+  },
+  {
+   "line": "boy_04",
+   "voice": "am_liam",
+   "var": "b",
+   "seed": 101
+  },
+  {
+   "line": "girl_00",
+   "voice": "af_nova",
+   "var": "b",
+   "seed": 303
+  },
+  {
+   "line": "girl_01",
+   "voice": "af_nova",
+   "var": "b",
+   "seed": 303
+  },
+  {
+   "line": "girl_02",
+   "voice": "af_nova",
+   "var": "b",
+   "seed": 202
+  },
+  {
+   "line": "girl_03",
+   "voice": "af_nova",
+   "var": "b",
+   "seed": 505
+  },
+  {
+   "line": "girl_04",
+   "voice": "af_nova",
+   "var": "a",
+   "seed": 101
+  }
+ ],
+ "_note": "v1.2 (2026-11-21): final keys are the output names; src_line is the take's line id in voice_006.py LINES. The v1.1 finals of boy_00/00b/01/02/03 are the first five alt entries."
+}

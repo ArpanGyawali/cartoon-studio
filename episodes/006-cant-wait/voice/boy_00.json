@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/episodes/006-cant-wait/voice/boy_00.wav",
+    "duration": 0.99
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.08, "value": "X" },
+    { "start": 0.08, "end": 0.19, "value": "C" },
+    { "start": 0.19, "end": 0.40, "value": "B" },
+    { "start": 0.40, "end": 0.54, "value": "F" },
+    { "start": 0.54, "end": 0.82, "value": "D" },
+    { "start": 0.82, "end": 0.89, "value": "B" },
+    { "start": 0.89, "end": 0.99, "value": "X" }
+  ]
+}
