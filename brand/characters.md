@@ -65,4 +65,4 @@ Rules:
 
 ## Guests
 - Real public figures: flat caricatures with 2-3 signature features (hair, glasses, jacket). Keep a library in remotion/src/rigs/guests/.
-- Objects and animals from the story can talk. Real people get captions, never voices (see the Voice rule in CLAUDE.md).
+- Objects and animals from the story can talk. Real people get captions, never voices, in Shorts; long-form films may voice them with synthetic voices (see the Voice and Real people rules in CLAUDE.md).

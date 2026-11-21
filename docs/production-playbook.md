@@ -136,3 +136,18 @@ Final: `renders/case002/case002-v2.2-final.mp4`, 56.2 s, -14 LUFS. Script `episo
 
 ## 12. Reusable library (remotion/src)
 Rigs: MrSure (badge, curl mood meter, count/sip poses), Proof (talking mouth, poses incl. chalk), Emu, EmuFlop, Farmer, GenericSoldier, Official, Rabbit. Sets: NightOffice, WheatField1932, Interior1932. Props: ArmyTruck1932, FarmProps, StageProps, Case001Props, CaseFolder, GeneralHat. Text: QuestionCard, CaptionPill, GuessCloud, Stamp (approved, withdrawn, reported, alleged, case), ThoughtBubble. Camera: Camera (punch-in, whip, parallax, shake), StoryScreen.
+
+## 13. Long-form films (8-10 min, 1920x1080; decided 2026-11-21)
+Identity: **True story. Movie treatment. Comedy delivery.** One extraordinary true story told like a comedy movie. Shorts stay the discovery engine (3-5 a week); about one film a month (expect ~6 weeks for film one).
+- **Slate:** Mona Lisa theft (1911), Timothy Dexter, Operation Mincemeat (restrained: never joke about Glyndwr Michael), Great Diamond Hoax of 1872 (pending creator OK; backup Cardiff Giant), then Mr. Sure's first original mini-movie (not Dexter's "fool keeps winning" plot).
+- **Story gate:** 10+ developments that change what the viewer believes (a surprising fact is not a beat), 3+ major reversals, a midpoint twist, a payoff. No invented events to fill time. Minimum 8 min (mid-rolls); otherwise as long as the story needs.
+- **Shape (guide, not formula):** cold open 0-0:30 on the most absurd moment, characters, the plan, escalation, midpoint twist ~4:30-5:30, things get worse, final confrontation, ironic payoff.
+- **Packaging first:** title + thumbnail written before the script; if nobody would click, the story isn't ready. Use YouTube Test & Compare with 2-3 thumbnails.
+- **Cast:** historical characters carry the film, with synthetic voices and dramatised dialogue allowed (real quotes where they exist; invented lines must not add events or claims; "dramatised" in the description). The creator may record some voices live. Mr. Sure: at most one interruption, a setup the next shot disproves. Proof: sparing reality checks.
+- **Comedy:** from the events and in-world animation, not narrator gags. Every script line has a visual-gag column ([[quality-bar-funny]] bar).
+- **Gates:** fact-check -> beat list -> title/thumbnail -> script (approve) -> storyboard (approve) -> **rough cut**: stills timed to the real TTS voices, watched end to end; cut wherever it drags -> animation -> sound -> render-qa.
+- **Mid-rolls:** placed by hand right after a cliffhanger, before the reveal, ~3 per 9 min; never inside a punchline.
+- **Music:** a real score (CC0 or purchased); choose a library that whitelists the channel against Content ID before film one.
+- **Kit:** per-era 16:9 sets and crowd rigs plus stock types (inspector, banker, journalist, crowd), built once and reused.
+- **Shorts from the film:** 3-4 vertical reels, each re-hooked as a complete mini-story, linked to the film via the related-video link.
+- **Review after two films:** average percentage viewed >= 40% and thumbnail CTR >= 4-6%. If both films miss, change the format before film three.
