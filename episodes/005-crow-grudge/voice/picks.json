@@ -1,0 +1,219 @@
+{
+ "dave": "am_michael",
+ "final": {
+  "N01": {
+   "voice": "bm_fable",
+   "var": "a",
+   "seed": 808
+  },
+  "S01": {
+   "voice": "am_puck",
+   "var": "b",
+   "seed": 606
+  },
+  "D01": {
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 303
+  },
+  "D02": {
+   "voice": "am_michael",
+   "var": "a",
+   "seed": 505
+  },
+  "D03": {
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 202
+  },
+  "D04": {
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 606
+  },
+  "D05": {
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 404
+  },
+  "D06": {
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 404
+  },
+  "D07": {
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 303
+  },
+  "D08": {
+   "voice": "am_michael",
+   "var": "a",
+   "seed": 707
+  },
+  "P01": {
+   "voice": "af_heart",
+   "var": "b",
+   "seed": 1010
+  },
+  "S02": {
+   "voice": "am_puck",
+   "var": "b",
+   "seed": 505
+  },
+  "P02": {
+   "voice": "af_heart",
+   "var": "b",
+   "seed": 303
+  }
+ },
+ "alt": [
+  {
+   "line": "N01",
+   "voice": "bm_fable",
+   "var": "a",
+   "seed": 404,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "S01",
+   "voice": "am_puck",
+   "var": "b",
+   "seed": 404,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "D01",
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 505,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "D02",
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 101,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "D03",
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 606,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "D04",
+   "voice": "am_michael",
+   "var": "a",
+   "seed": 808,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "D05",
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 101,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "D06",
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 202,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "D07",
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 707,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "D08",
+   "voice": "am_michael",
+   "var": "b",
+   "seed": 404,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "P01",
+   "voice": "af_heart",
+   "var": "a",
+   "seed": 404,
+   "note": "second choice, same voice (one call; the first pick, but Whisper heard \"Crowe's\" on its re-master)"
+  },
+  {
+   "line": "S02",
+   "voice": "am_puck",
+   "var": "a",
+   "seed": 808,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "P02",
+   "voice": "af_heart",
+   "var": "a",
+   "seed": 202,
+   "note": "second choice, same voice"
+  },
+  {
+   "line": "D01",
+   "voice": "bm_lewis",
+   "var": "a",
+   "seed": 404,
+   "note": "runner-up Dave voice (bm_lewis), best take"
+  },
+  {
+   "line": "D02",
+   "voice": "bm_lewis",
+   "var": "b",
+   "seed": 404,
+   "note": "runner-up Dave voice (bm_lewis), best take"
+  },
+  {
+   "line": "D03",
+   "voice": "bm_lewis",
+   "var": "b",
+   "seed": 101,
+   "note": "runner-up Dave voice (bm_lewis), best take"
+  },
+  {
+   "line": "D04",
+   "voice": "bm_lewis",
+   "var": "b",
+   "seed": 303,
+   "note": "runner-up Dave voice (bm_lewis), best take"
+  },
+  {
+   "line": "D05",
+   "voice": "bm_lewis",
+   "var": "b",
+   "seed": 202,
+   "note": "runner-up Dave voice (bm_lewis), best take"
+  },
+  {
+   "line": "D06",
+   "voice": "bm_lewis",
+   "var": "b",
+   "seed": 101,
+   "note": "runner-up Dave voice (bm_lewis), best take"
+  },
+  {
+   "line": "D07",
+   "voice": "bm_lewis",
+   "var": "b",
+   "seed": 303,
+   "note": "runner-up Dave voice (bm_lewis), best take"
+  },
+  {
+   "line": "D08",
+   "voice": "bm_lewis",
+   "var": "a",
+   "seed": 707,
+   "note": "runner-up Dave voice (bm_lewis), best take"
+  }
+ ]
+}

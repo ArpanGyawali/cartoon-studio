@@ -21,6 +21,10 @@ export type CaseFolderProps = {
   cardOn?: "tab" | "stamp" | "label";
   /** Frame (relative) it slides/pops in. */
   at?: number;
+  /** Override the case mark (e.g. "FILE #005" for a fun-fact reel). */
+  label?: string;
+  /** Small line above the tease (default "NEXT CASE"). */
+  nextLabel?: string;
 };
 
 export const CaseFolder: React.FC<CaseFolderProps> = ({
@@ -32,6 +36,8 @@ export const CaseFolder: React.FC<CaseFolderProps> = ({
   rotate = -4,
   cardOn = "tab",
   at = 0,
+  label: labelOverride,
+  nextLabel = "NEXT CASE",
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -41,7 +47,7 @@ export const CaseFolder: React.FC<CaseFolderProps> = ({
   const W = 520;
   const H = 330;
   const k = width / W;
-  const label = caseLabel(caseNumber);
+  const label = labelOverride ?? caseLabel(caseNumber);
   // teases longer than ~18 characters do not fit one line: break after the first word
   const tw = tease.trim().split(/\s+/);
   const teaseLines = tease.length > 18 && tw.length > 1 ? [tw.slice(0, 2).join(" ").length <= 16 ? tw.slice(0, 2).join(" ") : tw[0], tw.slice(tw.slice(0, 2).join(" ").length <= 16 ? 2 : 1).join(" ")] : [tease];
@@ -91,7 +97,7 @@ export const CaseFolder: React.FC<CaseFolderProps> = ({
         ) : null}
         {/* the next-case tease, three words, big */}
         <text x={40} y={(teaseLines.length > 1 ? H - 150 : H - 112)} fontFamily={fonts.mono} fontWeight={800} fontSize={26} fill={palette.deskDark}>
-          NEXT CASE
+          {nextLabel}
         </text>
         {teaseLines.map((l, i) => (
           <text key={i} x={40} y={teaseLines.length > 1 ? H - 88 + i * 58 : H - 40} fontFamily={fonts.display} fontWeight={800} fontSize={teaseLines.length > 1 ? 58 : tease.length > 16 ? 50 : 60} fill={colors.ink}>

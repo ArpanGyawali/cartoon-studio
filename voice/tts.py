@@ -23,7 +23,7 @@ KOKORO_ENGLISH = ("af_", "am_", "bf_", "bm_")
 # Kokoro v1.0 Hindi voices (Case #004 Son/Mum). Their refs are rendered with the ENGLISH G2P (--lang a|b):
 # the Hindi voice embedding speaking English text. Added 2026-11-20 (episodes/004-delete-for-me/voice/VOICE.md).
 KOKORO_HINDI = ("hf_", "hm_")
-ROLES = ("sure", "narrator", "proof", "son", "mum", "boy", "girl")  # boy/girl: Sketch #006 (2026-11-20)
+ROLES = ("sure", "narrator", "proof", "son", "mum", "boy", "girl", "dave")  # boy/girl: Sketch #006 (2026-11-20); dave: #005 (2026-11-21)
 
 
 def die(msg, code=2):
@@ -52,7 +52,7 @@ def verify_ref(ref):
     p = Path(ref).resolve()
     if p.parent != REFS_DIR:
         die(f"ref {p} is not inside {REFS_DIR}")
-    if not re.fullmatch(r"ref_(sure|narrator|proof|son|mum|boy|girl)_(af|am|bf|bm|hf|hm)_[a-z]+\.wav", p.name):
+    if not re.fullmatch(r"ref_(sure|narrator|proof|son|mum|boy|girl|dave)_(af|am|bf|bm|hf|hm)_[a-z]+\.wav", p.name):
         die(f"ref name {p.name} is not ref_<role>_<kokoro voice>.wav")
     if not p.is_file():
         die(f"ref {p} does not exist")

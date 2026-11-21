@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/episodes/005-crow-grudge/voice/D06.wav",
+    "duration": 0.97
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.17, "value": "X" },
+    { "start": 0.17, "end": 0.30, "value": "B" },
+    { "start": 0.30, "end": 0.51, "value": "C" },
+    { "start": 0.51, "end": 0.60, "value": "A" },
+    { "start": 0.60, "end": 0.80, "value": "E" },
+    { "start": 0.80, "end": 0.87, "value": "C" },
+    { "start": 0.87, "end": 0.97, "value": "X" }
+  ]
+}

@@ -3,6 +3,7 @@
 import React from "react";
 import { colors, fonts, palette } from "../theme";
 import { inked } from "../rigs/RigFrame";
+import { CavemanMask } from "./CavemanMask";
 
 /** Desk lamp: weighted base, two-part arm, cone shade aimed at the wall pool. (x, y) = base centre on the desk. */
 export const DeskLamp: React.FC<{ x: number; y: number; on?: boolean; mirror?: boolean }> = ({ x, y, on = true, mirror = false }) => (
@@ -140,7 +141,7 @@ export const Tally: React.FC<{ x: number; y: number; sure?: number; proof: numbe
   );
 };
 
-export type ShelfItem = "duck" | "globe" | "trophy" | "jar" | "crown" | "binders" | "bottle" | "feather";
+export type ShelfItem = "duck" | "globe" | "trophy" | "jar" | "crown" | "binders" | "bottle" | "feather" | "caveman";
 
 const ShelfThing: React.FC<{ kind: ShelfItem }> = ({ kind }) => {
   switch (kind) {
@@ -200,6 +201,14 @@ const ShelfThing: React.FC<{ kind: ShelfItem }> = ({ kind }) => {
         <g>
           <path d="M -18 0 L -18 -44 Q -18 -56 -8 -60 L -8 -76 L 8 -76 L 8 -60 Q 18 -56 18 -44 L 18 0 Z" {...inked("#7FA9A4")} />
           <rect x={-18} y={-30} width={36} height={18} fill="#C9B26A" />
+        </g>
+      );
+    case "caveman":
+      // Case #005 souvenir: a tiny rubber caveman mask on a stand
+      return (
+        <g>
+          <path d="M -6 0 L -6 -30 L 6 -30 L 6 0 Z" {...inked(palette.deskDark, 3)} />
+          <g transform="translate(-6 -64) scale(0.3)"><CavemanMask empty /></g>
         </g>
       );
     case "crown":

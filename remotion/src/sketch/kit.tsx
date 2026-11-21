@@ -68,6 +68,8 @@ export type Expr = {
   eyeScale: number;
   pupilScale: number;
   look: Pt; // -1..1, x + = facing direction
+  /** Optional separate look for the front eye (cross-eyed, wall-eyed). Defaults to `look`. */
+  lookFront?: Pt;
   brows: [Pt, Pt]; // [inner, outer] raise in eye heights; [back eye, front eye]
   mouth: MouthKind;
   tilt: number;
@@ -346,7 +348,7 @@ export const Head: React.FC<{ look: Look; expr: Expr; mouth?: MouthKind; overlay
       ) : (
         <>
           <Eye look={look} e={e} cx={e0} cy={ey} k={0.92} />
-          <Eye look={look} e={e} cx={e1} cy={ey} k={1} />
+          <Eye look={look} e={e.lookFront ? { ...e, look: e.lookFront } : e} cx={e1} cy={ey} k={1} />
         </>
       )}
       {look.glasses ? (

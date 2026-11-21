@@ -123,6 +123,8 @@ export type NightOfficeProps = {
   hide?: ("stamp" | "mug" | "tray" | "lamp" | "tally")[];
   /** Live picture on the story screen tile (rendered at full frame size, cover-fitted). */
   screenContent?: React.ReactNode;
+  /** Extra wall-plane art in set units (e.g. a window), drawn over the shelves. */
+  wallExtra?: React.ReactNode;
 };
 
 export const NightOffice: React.FC<NightOfficeProps> = ({
@@ -134,6 +136,7 @@ export const NightOffice: React.FC<NightOfficeProps> = ({
   lampOn = true,
   hide = [],
   screenContent,
+  wallExtra,
 }) => {
   const frame = useCurrentFrame();
   const P = SET.lampPool;
@@ -178,6 +181,7 @@ export const NightOffice: React.FC<NightOfficeProps> = ({
         )}
         <Shelf x={730} y={575} width={230} items={["binders", "bottle"]} />
         <Shelf x={730} y={740} width={230} items={shelf} />
+        {wallExtra}
       </Plane>
 
       {screenContent ? (

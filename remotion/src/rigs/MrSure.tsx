@@ -14,7 +14,7 @@ import type { MouthShape } from "../lib/lipsync";
 import { InkStroke, inked, RigFrame, type RigPlacement } from "./RigFrame";
 import { GeneralHat } from "../props/GeneralHat";
 
-export type SurePoseName = "resting" | "catchphrase" | "caughtOut" | "point" | "shrug" | "tieAdjust" | "count" | "sip" | "airGuitar" | "armsWide" | "present";
+export type SurePoseName = "resting" | "catchphrase" | "caughtOut" | "point" | "shrug" | "tieAdjust" | "count" | "sip" | "airGuitar" | "armsWide" | "present" | "armsFolded";
 export type BrowShape = "neutral" | "raised" | "smug" | "worried" | "sure";
 export type EyeShape = "open" | "half" | "wide" | "closed";
 
@@ -127,6 +127,13 @@ const DEFS: Record<SurePoseName, PoseDef> = {
     frontHand: pt(-36, 150), backHand: pt(118, -30), frontBend: 1, backBend: -1,
     frontFinger: 0, backFinger: 0, curlDroop: -6, tieFlip: -10, lid: 0.05, eyeScale: 1.08, brows: "raised", mouth: "B",
   },
+  // smug, arms folded across the chest, chin up (Case #005 "They'll forget in five seconds.")
+  armsFolded: {
+    lean: -5, squash: 1.01, headTilt: -8, sink: 0,
+    frontHand: pt(142, 62), backHand: pt(-58, 72),
+    frontElbow: pt(8, 96), backElbow: pt(52, 98),
+    frontFinger: 0, backFinger: 0, curlDroop: -10, tieFlip: 0, lid: 0.5, eyeScale: 1, brows: "smug", mouth: "X",
+  },
 };
 
 const resolve = (d: PoseDef): SurePose => {
@@ -156,6 +163,7 @@ export const SURE_POSES: Record<SurePoseName, SurePose> = {
   airGuitar: resolve(DEFS.airGuitar),
   armsWide: resolve(DEFS.armsWide),
   present: resolve(DEFS.present),
+  armsFolded: resolve(DEFS.armsFolded),
 };
 
 const lerpPt = (a: Pt, b: Pt, t: number) => pt(lerp(a.x, b.x, t), lerp(a.y, b.y, t));

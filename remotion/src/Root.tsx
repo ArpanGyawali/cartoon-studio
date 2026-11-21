@@ -18,6 +18,9 @@ import { Sketch004Storyboard, SKETCH004_STORYBOARD_FRAMES } from "./episodes/E00
 import { Sketch004, SKETCH004_FRAMES } from "./episodes/E004/reel/Sketch004";
 import { Sketch006Storyboard, SKETCH006_STORYBOARD_FRAMES } from "./episodes/E006/Storyboard";
 import { Sketch006, SKETCH006_FRAMES } from "./episodes/E006/reel/Sketch006";
+import { Episode005Storyboard, EPISODE005_STORYBOARD_FRAMES } from "./episodes/E005/Storyboard";
+import { Episode005, EPISODE005_FRAMES } from "./episodes/E005/reel/Episode005";
+import { SilhouetteE005 } from "./compositions/SilhouetteE005";
 
 // Default format: 1080x1920 at 30 fps (reels). Long videos: 1920x1080 at 30 fps.
 export const RemotionRoot: React.FC = () => {
@@ -31,6 +34,9 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="Sketch004Storyboard" component={Sketch004Storyboard} durationInFrames={SKETCH004_STORYBOARD_FRAMES} fps={30} width={1080} height={1920} />
         <Composition id="Sketch006" component={Sketch006} durationInFrames={SKETCH006_FRAMES} fps={30} width={1080} height={1920} />
         <Composition id="Sketch006Storyboard" component={Sketch006Storyboard} durationInFrames={SKETCH006_STORYBOARD_FRAMES} fps={30} width={1080} height={1920} />
+        <Composition id="Episode005" component={Episode005} durationInFrames={EPISODE005_FRAMES} fps={30} width={1080} height={1920} />
+        <Composition id="Episode005Storyboard" component={Episode005Storyboard} durationInFrames={EPISODE005_STORYBOARD_FRAMES} fps={30} width={1080} height={1920} />
+        <Still id="SilhouetteE005" component={SilhouetteE005} width={2620} height={2480} />
         <Still id="SketchStyleD" component={SketchStyleBoard} width={1080} height={1920} defaultProps={{ styleId: "D" as const }} />
       </Folder>
       <Folder name="Kit">
