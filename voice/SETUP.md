@@ -74,6 +74,19 @@ $PY voice/tts.py line --ref $CV/refs/ref_sure_am_puck.wav --text "Easy." --exagg
     --temperature 0.8 --seed 101 --out /some/dir/easy.wav                  # GPU (run in a Slurm job)
 $PY voice/tts.py jobs jobs.jsonl                                           # batch, resumable
 ```
+### Accent voices and blends (added 2026-11-23, Film F01 table read)
+- Besides the English voices (af_/am_/bf_/bm_) and the Hindi ones (hf_/hm_, #004), `tts.py ref` accepts Kokoro's
+  Italian (`im_nicola`, `if_sara`), French (`ff_siwis`) and Spanish (`em_alex`, `em_santa`, `ef_dora`) voices. Like the
+  Hindi voices they are only rendered on English text through the English G2P (`--lang a` or `--lang b`): a light accent.
+  The six `.pt` files were fetched at the pinned Kokoro revision by `films/F01-mona-lisa/voice/tableread.py refs`.
+- **Blends:** `--voice "im_nicola:60,am_adam:40"` mixes 2-3 voices' style vectors with whole-percent weights summing to
+  100 (Kokoro's own "a,b" form only averages equally). The ref is named `ref_<role>_mix_im_nicola60_am_adam40.wav` and
+  recorded in the manifest like any other ref (`voice` = the blend spec). Used to get several distinct Italian men out
+  of Kokoro's one Italian male, and French-accented men out of its one (female) French voice.
+- New roles: the F01 speaking parts (peruggia, geri, poggi, judge, prosecutor, lawyer, clerk, plumber, guard, chief,
+  beroud, official, newsboy, detective, magistrate, coworker, picasso). All guarantees are unchanged: refs only from
+  this script, sha256 manifest, hard fail, no fallback voice; existing refs and roles validate as before.
+
 Audition pipeline: `voice/audition/` (plan.json -> make_jobs.py -> run_audition.sh (GPU) -> score.sh (CPU)).
 Results: `voice/audition/RESULTS.md`.
 
@@ -99,6 +112,11 @@ spelling in the script, captions and manifests (`text`). Record the respelled fo
 | --- | --- | --- | --- |
 | emu | /ˈiː.mjuː/ EE-myoo | ee-mew | |
 | emus | /ˈiː.mjuːz/ EE-myooz | ee-mews | Case #001 N00: the seed-808 take said it wrong. A respelling round was stopped untested by ear (see `episodes/001-emu-war/voice-v2/VOICE.md`, N00) |
+| lire | /ˈliː.re/ LEE-reh | lee-reh | F01 table read: plain "lire" came out as one syllable ("lir"); "lee-reh" heard as "lire" (`films/F01-mona-lisa/voice/TABLEREAD.md`) |
+| yacht | /jɒt/ YOT | Yot | F01 table read (Mr. Sure): "Yacht." alone came out as "Faejig"; "Yot." clean on 2 of 2 seeds |
+| (all caps, e.g. WE'D) | | lowercase | F01: Chatterbox spelled caps out as letters ("doubly we'd"). Never send all-caps words; stress goes in the delivery |
+| (leading "...") | | strip it | F01: a line opening with "..." got a stray syllable ("Ah", "Gee", "Di-") on 3 of 6 lines. Keep the pause as a gap |
+| Rue de l'Hôpital Saint-Louis | roo duh loh-pee-TAHL san loo-EE | keep the real spelling | F01: the plain spelling came back right from ASR; the phonetic respelling made it worse. Ear check pending |
 
 Add a row whenever a word needs a respelling. Whisper usually writes the real spelling back, so the ASR scoring should
 treat the respelled forms as correct (as `n00.py`'s `norm_asr` does). ASR can't tell you whether the vowel is right: no

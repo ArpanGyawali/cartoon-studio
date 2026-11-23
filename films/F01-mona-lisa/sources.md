@@ -156,3 +156,32 @@ Sources for Film F01 (The Mona Lisa theft, 1911):
 5. The Week (Simon Kuper): https://theweek.com/articles/481790/stealing-mona-lisa
 6. The Collector (citing the Florence State Archive trial file): https://www.thecollector.com/man-who-stole-mona-lisa-vincenzo-peruggia/
 Wording note: This film is dramatised. Dialogue is invented in the style of the real people and does not add events the sources do not support. Where accounts disagree (how he got in, who helped him, his true motive) the film says "the story goes" or "he said". The famous forgery-ring story (Valfierno) rests on one 1932 magazine article and has no known evidence.
+
+## Addendum 2026-11-23: the Florence State Archive (primary documents)
+The archive's online exhibition "Io sono e mi chiamo Peruggia Vincenzo" was blocked during research and opened on 2026-11-23. It summarises the trial file (ASFi, Tribunale di Firenze, fascicoli penali n. 64/1914): interrogations, the police and psychiatric reports, letters, the sentences. It counts as a **primary-document source**. It is Peruggia's own account where it says "he declared"; the court findings are the court's.
+| Key | Page | URL |
+| --- | --- | --- |
+| ASFi-F | Il furto (the theft) | https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/vincenzo-peruggia-1 |
+| ASFi-A | L'arresto (the arrest) | https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/vincenzo-peruggia |
+| ASFi-V | I tentativi di vendita (sale attempts) | https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/i-tentativi-di-vendita-del-dipinto |
+| ASFi-I | Le indagini (the investigation) | https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/io-sono-e-mi-chiamo-peruggia-vincenzo/le-indagini |
+| ASFi-P | Il processo (the trial) | https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/io-sono-e-mi-chiamo-peruggia-vincenzo/il-processo |
+| ASFi-PV | I protagonisti: Peruggia (incl. the psychiatric report) | https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/vincenzo-peruggia-3 |
+| ASFi-IT | La Gioconda in Italia | https://archiviodistatofirenze.cultura.gov.it/asfi/mostre/io-sono-e-mi-chiamo-peruggia-vincenzo/monna-lisa-in-italia |
+
+| ID | Claim | Source | Status |
+| --- | --- | --- | --- |
+| A1 | He said he walked in shortly after 7 through the workers' entrance, took her off the wall, unscrewed the frame on the nearest service stair and left it there, carried the panel wrapped in his work smock, and tried to open the ground-floor service-stair door by unscrewing the handle | ASFi-F (his statement) | confirmed (as his account; the closet version stays hedged, S15) |
+| A2 | A museum worker, unaware, opened that door with his key; the worker testified he found the handle unscrewed from the inside and a workman sitting on a step | ASFi-F, ASFi-P (prosecutor citing French evidence) | confirmed |
+| A3 | He then crossed the ground-floor rooms and left by the Porte Jean Goujon onto the Quai du Louvre; a witness saw a man at about 7:30 on the Quai with a parcel the size of the painting throw something into a ditch | ASFi-F, ASFi-P | confirmed |
+| A4 | He hid it first in a storeroom next to his room used as a woodshed; it stayed in his room some months unprotected; fearing damp, he left it for a time with a friend (Vincenzo Lancellotti, who confirmed it), until he built a wooden case for it | ASFi-F, ASFi-I | confirmed |
+| A5 | That morning he arrived late at his job in Rue du Bourg Tibourg, saying he'd been out partying the night before | ASFi-F | confirmed |
+| A6 | Colleagues treated him with coldness and dislike (his account to the psychiatrist) | ASFi-PV | confirmed (as his account) |
+| A7 | He first thought of Raphael's "La Belle Jardinière", but it was too big; he chose the Mona Lisa that morning because it was smaller, easier to take and hide | ASFi-PV | confirmed (as his account) |
+| A8 | To the psychiatrist: "I was sure I could expect a nice reward from Italy"; "a thief, yes, I felt one, but after all I'd stolen our own things... and the French had been thieves too" | ASFi-PV | confirmed (quoted from the report) |
+| A9 | He believed he could not be prosecuted once across the border; he didn't know Italian law covered crimes committed abroad | ASFi-PV, ASFi-P | confirmed |
+| A10 | July 1913, London: per his interrogations he went to ask advice in a country he thought neutral; at the Duveen brothers' shop in Old Bond Street he told the whole story and was advised to return it to the Louvre. The court held the London trip proved a sale attempt | ASFi-V, ASFi-P | confirmed (both sides) |
+| A11 | 5 Oct 1913 letter to a politician asking the "Leonardo da Vinci Society" to pay him for his expenses; 24 Nov 1913 letter to Geri signed "Leonard V.", offering first refusal and a 25% discount on (supposed) foreign rivals; 25 Nov 1913 a very similar offer to Corvisieri, a dealer in Rome. Every letter repeats both Italy and payment | ASFi-A, ASFi-V | confirmed |
+| A12 | Arrived in Florence 10 Dec, Hotel Tripoli, visited Geri's shop that afternoon; 11 Dec 3:15 p.m. Geri and Poggi at the hotel; Poggi, citing poor light, proposed taking it to the Uffizi; arrested on the afternoon of Friday 12 Dec while waiting for Geri | ASFi-A | confirmed |
+| A13 | The investigating judge (ruling of 25 Jan 1914): "neither a fanatical patriot nor an imbecile"; the trial court (5 June 1914): profit proven by the letters to his father and the London attempt, and by negotiating with two dealers at once; 1 year 15 days (5 June 1914); appeal 27/29 July 1914: 7 months 8 days, already served | ASFi-P | confirmed |
+| A14 | Italy: shown at the Uffizi 14-18 Dec, Rome 21 Dec (handed to the French ambassador), Milan 29-30 Dec with scuffles from the crowds; Geri received an education-ministry rosette and the 25,000 offered by the Friends of the Louvre | ASFi-IT | confirmed (second source for S54's reward; the lawsuit is still single-origin) |

@@ -1,0 +1,2971 @@
+{
+ "total": 548.54,
+ "pure_speech": 297.54,
+ "speech_back_to_back": 304.79,
+ "tight": 355.79,
+ "speakers": {
+  "peruggia": {
+   "lines": 12,
+   "speech": 29.7,
+   "f0": 77.5,
+   "words": 103
+  },
+  "plumber": {
+   "lines": 2,
+   "speech": 1.5,
+   "f0": 119.8,
+   "words": 6
+  },
+  "narrator": {
+   "lines": 47,
+   "speech": 203.4,
+   "f0": 113.6,
+   "words": 663
+  },
+  "guard": {
+   "lines": 3,
+   "speech": 2.4,
+   "f0": 113.9,
+   "words": 6
+  },
+  "coworker": {
+   "lines": 1,
+   "speech": 1.3,
+   "f0": 167.3,
+   "words": 2
+  },
+  "official": {
+   "lines": 1,
+   "speech": 4.1,
+   "f0": 146.9,
+   "words": 14
+  },
+  "chief": {
+   "lines": 1,
+   "speech": 3.4,
+   "f0": 141.5,
+   "words": 12
+  },
+  "beroud": {
+   "lines": 1,
+   "speech": 1.0,
+   "f0": 0.0,
+   "words": 3
+  },
+  "newsboy": {
+   "lines": 1,
+   "speech": 5.6,
+   "f0": 185.1,
+   "words": 13
+  },
+  "sure": {
+   "lines": 1,
+   "speech": 4.8,
+   "f0": 141.9,
+   "words": 8
+  },
+  "magistrate": {
+   "lines": 1,
+   "speech": 2.4,
+   "f0": 126.4,
+   "words": 7
+  },
+  "picasso": {
+   "lines": 1,
+   "speech": 1.3,
+   "f0": 152.9,
+   "words": 6
+  },
+  "detective": {
+   "lines": 1,
+   "speech": 1.5,
+   "f0": 108.1,
+   "words": 6
+  },
+  "geri": {
+   "lines": 5,
+   "speech": 11.1,
+   "f0": 102.7,
+   "words": 33
+  },
+  "poggi": {
+   "lines": 2,
+   "speech": 3.3,
+   "f0": 101.7,
+   "words": 14
+  },
+  "clerk": {
+   "lines": 1,
+   "speech": 3.4,
+   "f0": 230.5,
+   "words": 12
+  },
+  "judge": {
+   "lines": 2,
+   "speech": 2.3,
+   "f0": 118.4,
+   "words": 8
+  },
+  "prosecutor": {
+   "lines": 2,
+   "speech": 7.0,
+   "f0": 106.8,
+   "words": 25
+  },
+  "lawyer": {
+   "lines": 1,
+   "speech": 2.9,
+   "f0": 115.2,
+   "words": 10
+  }
+ },
+ "rows": [
+  {
+   "row": 1,
+   "act": "COLD OPEN",
+   "planned_start": 0,
+   "start": 0.0,
+   "slot": 4,
+   "hold": 0.0,
+   "spoken": 0.0,
+   "dur": 4,
+   "overrun": -4.0,
+   "lines": []
+  },
+  {
+   "row": 2,
+   "act": "COLD OPEN",
+   "planned_start": 4,
+   "start": 4.0,
+   "slot": 2,
+   "hold": 0.0,
+   "spoken": 0.0,
+   "dur": 2,
+   "overrun": -2.0,
+   "lines": []
+  },
+  {
+   "row": 3,
+   "act": "COLD OPEN",
+   "planned_start": 6,
+   "start": 6.0,
+   "slot": 2,
+   "hold": 0.0,
+   "spoken": 0.0,
+   "dur": 2,
+   "overrun": -2.0,
+   "lines": []
+  },
+  {
+   "row": 4,
+   "act": "COLD OPEN",
+   "planned_start": 8,
+   "start": 8.0,
+   "slot": 3,
+   "hold": 0.0,
+   "spoken": 1.93,
+   "dur": 3,
+   "overrun": -1.07,
+   "lines": [
+    {
+     "id": "r04_plumber",
+     "speaker": "plumber",
+     "start": 8.0,
+     "dur": 0.89,
+     "wer": 0.0,
+     "wpm": 217,
+     "tempo": null,
+     "take": "r04_plumber__a__s101.wav"
+    },
+    {
+     "id": "r04_peruggia",
+     "speaker": "peruggia",
+     "start": 9.14,
+     "dur": 0.79,
+     "wer": 0.0,
+     "wpm": 247,
+     "tempo": null,
+     "take": "r04_peruggia__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 5,
+   "act": "COLD OPEN",
+   "planned_start": 11,
+   "start": 11.0,
+   "slot": 3,
+   "hold": 0.0,
+   "spoken": 0.75,
+   "dur": 3,
+   "overrun": -2.25,
+   "lines": [
+    {
+     "id": "r05_plumber",
+     "speaker": "plumber",
+     "start": 11.0,
+     "dur": 0.75,
+     "wer": 0.0,
+     "wpm": 261,
+     "tempo": null,
+     "take": "r05_plumber__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "act": "COLD OPEN",
+   "planned_start": 14,
+   "start": 14.0,
+   "slot": 3,
+   "hold": 0.67,
+   "spoken": 0.0,
+   "dur": 3,
+   "overrun": -2.33,
+   "lines": []
+  },
+  {
+   "row": 7,
+   "act": "COLD OPEN",
+   "planned_start": 17,
+   "start": 17.0,
+   "slot": 5,
+   "hold": 0.0,
+   "spoken": 4.1,
+   "dur": 5,
+   "overrun": -0.9,
+   "lines": [
+    {
+     "id": "r07_narrator",
+     "speaker": "narrator",
+     "start": 17.0,
+     "dur": 2.24,
+     "wer": 0.0,
+     "wpm": 220,
+     "tempo": 0.85,
+     "take": "r07_narrator__a__s101.wav"
+    },
+    {
+     "id": "r07_narrator2",
+     "speaker": "narrator",
+     "start": 19.64,
+     "dur": 1.46,
+     "wer": 0.0,
+     "wpm": 214,
+     "tempo": 0.85,
+     "take": "r07_narrator2__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "act": "COLD OPEN",
+   "planned_start": 22,
+   "start": 22.0,
+   "slot": 5,
+   "hold": 0.0,
+   "spoken": 4.18,
+   "dur": 5,
+   "overrun": -0.82,
+   "lines": [
+    {
+     "id": "r08_guard",
+     "speaker": "guard",
+     "start": 22.0,
+     "dur": 0.81,
+     "wer": 0.0,
+     "wpm": 80,
+     "tempo": null,
+     "take": "r08_guard__a__s101.wav"
+    },
+    {
+     "id": "r08_narrator",
+     "speaker": "narrator",
+     "start": 23.06,
+     "dur": 3.12,
+     "wer": 0.0,
+     "wpm": 216,
+     "tempo": 0.85,
+     "take": "r08_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 9,
+   "act": "COLD OPEN",
+   "planned_start": 27,
+   "start": 27.0,
+   "slot": 7,
+   "hold": 0.0,
+   "spoken": 9.68,
+   "dur": 9.68,
+   "overrun": 2.68,
+   "lines": [
+    {
+     "id": "r09_narrator",
+     "speaker": "narrator",
+     "start": 27.0,
+     "dur": 8.26,
+     "wer": 0.0,
+     "wpm": 190,
+     "tempo": 0.945,
+     "take": "r09_narrator__a__s101.wav"
+    },
+    {
+     "id": "r09_narrator2",
+     "speaker": "narrator",
+     "start": 35.66,
+     "dur": 1.02,
+     "wer": 0.0,
+     "wpm": 188,
+     "tempo": 1.056,
+     "take": "r09_narrator2__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 10,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 34,
+   "start": 36.68,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 5.84,
+   "dur": 8,
+   "overrun": -2.16,
+   "lines": [
+    {
+     "id": "r10_narrator",
+     "speaker": "narrator",
+     "start": 36.68,
+     "dur": 4.22,
+     "wer": 0.182,
+     "wpm": 159,
+     "tempo": 1.1,
+     "take": "r10_narrator__a__s101.wav"
+    },
+    {
+     "id": "r10_coworker",
+     "speaker": "coworker",
+     "start": 41.15,
+     "dur": 1.37,
+     "wer": 0.0,
+     "wpm": 92,
+     "tempo": null,
+     "take": "r10_coworker__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 11,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 42,
+   "start": 44.68,
+   "slot": 6,
+   "hold": 1.0,
+   "spoken": 1.92,
+   "dur": 6,
+   "overrun": -3.08,
+   "lines": [
+    {
+     "id": "r11_peruggia",
+     "speaker": "peruggia",
+     "start": 44.68,
+     "dur": 1.92,
+     "wer": 0.0,
+     "wpm": 129,
+     "tempo": null,
+     "take": "r11_peruggia__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 12,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 48,
+   "start": 50.68,
+   "slot": 7,
+   "hold": 0.0,
+   "spoken": 5.15,
+   "dur": 7,
+   "overrun": -1.85,
+   "lines": [
+    {
+     "id": "r12_narrator",
+     "speaker": "narrator",
+     "start": 50.68,
+     "dur": 5.15,
+     "wer": 0.0,
+     "wpm": 212,
+     "tempo": 0.85,
+     "take": "r12_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 13,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 55,
+   "start": 57.68,
+   "slot": 17,
+   "hold": 0.0,
+   "spoken": 13.31,
+   "dur": 17,
+   "overrun": -3.69,
+   "lines": [
+    {
+     "id": "r13_narrator",
+     "speaker": "narrator",
+     "start": 57.68,
+     "dur": 13.31,
+     "wer": 0.047,
+     "wpm": 190,
+     "tempo": 0.927,
+     "take": "r13_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 14,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 72,
+   "start": 74.68,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 7.17,
+   "dur": 8,
+   "overrun": -0.83,
+   "lines": [
+    {
+     "id": "r14_narrator",
+     "speaker": "narrator",
+     "start": 74.68,
+     "dur": 2.8,
+     "wer": 0.0,
+     "wpm": 197,
+     "tempo": 0.86,
+     "take": "r14_narrator__a__s101.wav"
+    },
+    {
+     "id": "r14_official",
+     "speaker": "official",
+     "start": 77.73,
+     "dur": 4.12,
+     "wer": 0.0,
+     "wpm": 207,
+     "tempo": null,
+     "take": "r14_official__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 15,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 80,
+   "start": 82.68,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 5.52,
+   "dur": 8,
+   "overrun": -2.48,
+   "lines": [
+    {
+     "id": "r15_narrator",
+     "speaker": "narrator",
+     "start": 82.68,
+     "dur": 5.52,
+     "wer": 0.176,
+     "wpm": 176,
+     "tempo": 1.1,
+     "take": "r15_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 16,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 88,
+   "start": 90.68,
+   "slot": 4,
+   "hold": 0.0,
+   "spoken": 0.0,
+   "dur": 4,
+   "overrun": -4.0,
+   "lines": []
+  },
+  {
+   "row": 17,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 92,
+   "start": 94.68,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 0.0,
+   "dur": 8,
+   "overrun": -8.0,
+   "lines": []
+  },
+  {
+   "row": 18,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 100,
+   "start": 102.68,
+   "slot": 7,
+   "hold": 0.0,
+   "spoken": 1.85,
+   "dur": 7,
+   "overrun": -5.15,
+   "lines": [
+    {
+     "id": "r18_narrator",
+     "speaker": "narrator",
+     "start": 102.68,
+     "dur": 1.85,
+     "wer": 0.0,
+     "wpm": 201,
+     "tempo": 0.85,
+     "take": "r18_narrator__b__s202.wav"
+    }
+   ]
+  },
+  {
+   "row": 19,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 107,
+   "start": 109.68,
+   "slot": 9,
+   "hold": 0.0,
+   "spoken": 0.0,
+   "dur": 9,
+   "overrun": -9.0,
+   "lines": []
+  },
+  {
+   "row": 20,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 116,
+   "start": 118.68,
+   "slot": 7,
+   "hold": 0.0,
+   "spoken": 3.57,
+   "dur": 7,
+   "overrun": -3.43,
+   "lines": [
+    {
+     "id": "r20_narrator",
+     "speaker": "narrator",
+     "start": 118.68,
+     "dur": 1.63,
+     "wer": 0.0,
+     "wpm": 153,
+     "tempo": 1.1,
+     "take": "r20_narrator__a__s101.wav"
+    },
+    {
+     "id": "r20_narrator2",
+     "speaker": "narrator",
+     "start": 120.81,
+     "dur": 1.44,
+     "wer": 0.0,
+     "wpm": 217,
+     "tempo": 0.85,
+     "take": "r20_narrator2__b__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 123,
+   "start": 125.68,
+   "slot": 9,
+   "hold": 0.0,
+   "spoken": 7.15,
+   "dur": 9,
+   "overrun": -1.85,
+   "lines": [
+    {
+     "id": "r21_narrator",
+     "speaker": "narrator",
+     "start": 125.68,
+     "dur": 7.15,
+     "wer": 0.0,
+     "wpm": 212,
+     "tempo": 0.85,
+     "take": "r21_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 22,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 132,
+   "start": 134.68,
+   "slot": 4,
+   "hold": 0.0,
+   "spoken": 0.0,
+   "dur": 4,
+   "overrun": -4.0,
+   "lines": []
+  },
+  {
+   "row": 23,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 136,
+   "start": 138.68,
+   "slot": 6,
+   "hold": 0.0,
+   "spoken": 3.5,
+   "dur": 6,
+   "overrun": -2.5,
+   "lines": [
+    {
+     "id": "r23_chief",
+     "speaker": "chief",
+     "start": 138.68,
+     "dur": 3.5,
+     "wer": 0.0,
+     "wpm": 209,
+     "tempo": null,
+     "take": "r23_chief__b__s202.wav"
+    }
+   ]
+  },
+  {
+   "row": 24,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 142,
+   "start": 144.68,
+   "slot": 6,
+   "hold": 0.0,
+   "spoken": 1.4,
+   "dur": 6,
+   "overrun": -4.6,
+   "lines": [
+    {
+     "id": "r24_narrator",
+     "speaker": "narrator",
+     "start": 144.68,
+     "dur": 1.4,
+     "wer": 0.0,
+     "wpm": 179,
+     "tempo": 1.1,
+     "take": "r24_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 25,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 148,
+   "start": 150.68,
+   "slot": 5,
+   "hold": 0.0,
+   "spoken": 2.09,
+   "dur": 5,
+   "overrun": -2.91,
+   "lines": [
+    {
+     "id": "r25_beroud",
+     "speaker": "beroud",
+     "start": 150.68,
+     "dur": 1.03,
+     "wer": 0.0,
+     "wpm": 186,
+     "tempo": null,
+     "take": "r25_beroud__a__s101.wav"
+    },
+    {
+     "id": "r25_guard",
+     "speaker": "guard",
+     "start": 151.96,
+     "dur": 0.81,
+     "wer": 0.0,
+     "wpm": 80,
+     "tempo": null,
+     "take": "r25_guard__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 26,
+   "act": "ACT 1: THE JOB",
+   "planned_start": 153,
+   "start": 155.68,
+   "slot": 9,
+   "hold": 0.0,
+   "spoken": 2.7,
+   "dur": 9,
+   "overrun": -6.3,
+   "lines": [
+    {
+     "id": "r26_guard",
+     "speaker": "guard",
+     "start": 155.68,
+     "dur": 1.0,
+     "wer": 0.0,
+     "wpm": 255,
+     "tempo": null,
+     "take": "r26_guard__b__s202.wav"
+    },
+    {
+     "id": "r26_narrator",
+     "speaker": "narrator",
+     "start": 156.93,
+     "dur": 1.45,
+     "wer": 0.0,
+     "wpm": 216,
+     "tempo": 0.85,
+     "take": "r26_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 27,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 162,
+   "start": 164.68,
+   "slot": 15,
+   "hold": 0.0,
+   "spoken": 8.57,
+   "dur": 15,
+   "overrun": -6.43,
+   "lines": [
+    {
+     "id": "r27_narrator",
+     "speaker": "narrator",
+     "start": 164.68,
+     "dur": 8.57,
+     "wer": 0.0,
+     "wpm": 190,
+     "tempo": 1.033,
+     "take": "r27_narrator__b__s202.wav"
+    }
+   ]
+  },
+  {
+   "row": 28,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 177,
+   "start": 179.68,
+   "slot": 7,
+   "hold": 0.0,
+   "spoken": 5.64,
+   "dur": 7,
+   "overrun": -1.36,
+   "lines": [
+    {
+     "id": "r28_newsboy",
+     "speaker": "newsboy",
+     "start": 179.68,
+     "dur": 5.64,
+     "wer": 0.0,
+     "wpm": 140,
+     "tempo": null,
+     "take": "r28_newsboy__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 29,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 184,
+   "start": 186.68,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 5.64,
+   "dur": 8,
+   "overrun": -2.36,
+   "lines": [
+    {
+     "id": "r29_narrator",
+     "speaker": "narrator",
+     "start": 186.68,
+     "dur": 5.64,
+     "wer": 0.05,
+     "wpm": 215,
+     "tempo": 0.85,
+     "take": "r29_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 30,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 192,
+   "start": 194.68,
+   "slot": 12,
+   "hold": 0.0,
+   "spoken": 7.32,
+   "dur": 12,
+   "overrun": -4.68,
+   "lines": [
+    {
+     "id": "r30_narrator",
+     "speaker": "narrator",
+     "start": 194.68,
+     "dur": 7.32,
+     "wer": 0.043,
+     "wpm": 190,
+     "tempo": 0.892,
+     "take": "r30_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 31,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 204,
+   "start": 206.68,
+   "slot": 5,
+   "hold": 0.0,
+   "spoken": 3.61,
+   "dur": 5,
+   "overrun": -1.39,
+   "lines": [
+    {
+     "id": "r31_narrator",
+     "speaker": "narrator",
+     "start": 206.68,
+     "dur": 3.61,
+     "wer": 0.0,
+     "wpm": 152,
+     "tempo": 1.1,
+     "take": "r31_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 32,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 209,
+   "start": 211.68,
+   "slot": 4,
+   "hold": 0.0,
+   "spoken": 4.86,
+   "dur": 4.86,
+   "overrun": 0.86,
+   "lines": [
+    {
+     "id": "r32_sure",
+     "speaker": "sure",
+     "start": 211.68,
+     "dur": 4.86,
+     "wer": 0.0,
+     "wpm": 100,
+     "tempo": null,
+     "take": "r32_sure__b__s202.wav"
+    }
+   ]
+  },
+  {
+   "row": 33,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 213,
+   "start": 216.54,
+   "slot": 7,
+   "hold": 0.0,
+   "spoken": 2.19,
+   "dur": 7,
+   "overrun": -4.81,
+   "lines": [
+    {
+     "id": "r33_narrator",
+     "speaker": "narrator",
+     "start": 216.54,
+     "dur": 2.19,
+     "wer": 0.286,
+     "wpm": 197,
+     "tempo": 1.1,
+     "take": "r33_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 34,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 220,
+   "start": 223.54,
+   "slot": 6,
+   "hold": 0.0,
+   "spoken": 3.22,
+   "dur": 6,
+   "overrun": -2.78,
+   "lines": [
+    {
+     "id": "r34_narrator",
+     "speaker": "narrator",
+     "start": 223.54,
+     "dur": 3.22,
+     "wer": 0.0,
+     "wpm": 190,
+     "tempo": 1.044,
+     "take": "r34_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 35,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 226,
+   "start": 229.54,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 6.33,
+   "dur": 8,
+   "overrun": -1.67,
+   "lines": [
+    {
+     "id": "r35_narrator",
+     "speaker": "narrator",
+     "start": 229.54,
+     "dur": 6.33,
+     "wer": 0.1,
+     "wpm": 191,
+     "tempo": 0.85,
+     "take": "r35_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 36,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 234,
+   "start": 237.54,
+   "slot": 9,
+   "hold": 0.0,
+   "spoken": 6.34,
+   "dur": 9,
+   "overrun": -2.66,
+   "lines": [
+    {
+     "id": "r36_narrator",
+     "speaker": "narrator",
+     "start": 237.54,
+     "dur": 6.34,
+     "wer": 0.0,
+     "wpm": 210,
+     "tempo": 0.85,
+     "take": "r36_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 37,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 243,
+   "start": 246.54,
+   "slot": 7,
+   "hold": 1.0,
+   "spoken": 4.03,
+   "dur": 7,
+   "overrun": -1.97,
+   "lines": [
+    {
+     "id": "r37_magistrate",
+     "speaker": "magistrate",
+     "start": 246.54,
+     "dur": 2.43,
+     "wer": 0.0,
+     "wpm": 177,
+     "tempo": null,
+     "take": "r37_magistrate__a__s101.wav"
+    },
+    {
+     "id": "r37_picasso",
+     "speaker": "picasso",
+     "start": 249.22,
+     "dur": 1.35,
+     "wer": 0.0,
+     "wpm": 279,
+     "tempo": null,
+     "take": "r37_picasso__b__s303.wav"
+    }
+   ]
+  },
+  {
+   "row": 38,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 250,
+   "start": 253.54,
+   "slot": 5,
+   "hold": 0.0,
+   "spoken": 3.79,
+   "dur": 5,
+   "overrun": -1.21,
+   "lines": [
+    {
+     "id": "r38_narrator",
+     "speaker": "narrator",
+     "start": 253.54,
+     "dur": 3.79,
+     "wer": 0.0,
+     "wpm": 193,
+     "tempo": 0.85,
+     "take": "r38_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 39,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 255,
+   "start": 258.54,
+   "slot": 10,
+   "hold": 0.0,
+   "spoken": 6.26,
+   "dur": 10,
+   "overrun": -3.74,
+   "lines": [
+    {
+     "id": "r39_narrator",
+     "speaker": "narrator",
+     "start": 258.54,
+     "dur": 6.26,
+     "wer": 0.0,
+     "wpm": 194,
+     "tempo": 0.85,
+     "take": "r39_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 40,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 265,
+   "start": 268.54,
+   "slot": 6,
+   "hold": 0.0,
+   "spoken": 4.39,
+   "dur": 6,
+   "overrun": -1.61,
+   "lines": [
+    {
+     "id": "r40_narrator",
+     "speaker": "narrator",
+     "start": 268.54,
+     "dur": 4.39,
+     "wer": 0.067,
+     "wpm": 208,
+     "tempo": 0.85,
+     "take": "r40_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 41,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 271,
+   "start": 274.54,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 3.3,
+   "dur": 8,
+   "overrun": -4.7,
+   "lines": [
+    {
+     "id": "r41_detective",
+     "speaker": "detective",
+     "start": 274.54,
+     "dur": 1.55,
+     "wer": 0.0,
+     "wpm": 242,
+     "tempo": null,
+     "take": "r41_detective__a__s101.wav"
+    },
+    {
+     "id": "r41_peruggia",
+     "speaker": "peruggia",
+     "start": 276.34,
+     "dur": 1.5,
+     "wer": 0.0,
+     "wpm": 125,
+     "tempo": null,
+     "take": "r41_peruggia__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 42,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 279,
+   "start": 282.54,
+   "slot": 7,
+   "hold": 0.0,
+   "spoken": 0.98,
+   "dur": 7,
+   "overrun": -6.02,
+   "lines": [
+    {
+     "id": "r42_narrator",
+     "speaker": "narrator",
+     "start": 282.54,
+     "dur": 0.98,
+     "wer": 0.0,
+     "wpm": 196,
+     "tempo": 0.85,
+     "take": "r42_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 43,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 286,
+   "start": 289.54,
+   "slot": 9,
+   "hold": 0.0,
+   "spoken": 5.8,
+   "dur": 9,
+   "overrun": -3.2,
+   "lines": [
+    {
+     "id": "r43_narrator",
+     "speaker": "narrator",
+     "start": 289.54,
+     "dur": 2.26,
+     "wer": 0.0,
+     "wpm": 191,
+     "tempo": 0.85,
+     "take": "r43_narrator__a__s101.wav"
+    },
+    {
+     "id": "r43_peruggia",
+     "speaker": "peruggia",
+     "start": 292.05,
+     "dur": 3.29,
+     "wer": 0.0,
+     "wpm": 223,
+     "tempo": null,
+     "take": "r43_peruggia__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 44,
+   "act": "ACT 2: THE HUNT",
+   "planned_start": 295,
+   "start": 298.54,
+   "slot": 15,
+   "hold": 1.5,
+   "spoken": 11.35,
+   "dur": 15,
+   "overrun": -2.15,
+   "lines": [
+    {
+     "id": "r44_narrator",
+     "speaker": "narrator",
+     "start": 298.54,
+     "dur": 8.05,
+     "wer": 0.034,
+     "wpm": 218,
+     "tempo": 0.85,
+     "take": "r44_narrator__a__s101.wav"
+    },
+    {
+     "id": "r44_narrator2",
+     "speaker": "narrator",
+     "start": 306.99,
+     "dur": 2.9,
+     "wer": 0.0,
+     "wpm": 190,
+     "tempo": 0.945,
+     "take": "r44_narrator2__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 45,
+   "act": "ACT 3: STUCK",
+   "planned_start": 310,
+   "start": 313.54,
+   "slot": 5,
+   "hold": 0.0,
+   "spoken": 1.2,
+   "dur": 5,
+   "overrun": -3.8,
+   "lines": [
+    {
+     "id": "r45_narrator",
+     "speaker": "narrator",
+     "start": 313.54,
+     "dur": 1.2,
+     "wer": 0.0,
+     "wpm": 211,
+     "tempo": 0.85,
+     "take": "r45_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 46,
+   "act": "ACT 3: STUCK",
+   "planned_start": 315,
+   "start": 318.54,
+   "slot": 7,
+   "hold": 0.0,
+   "spoken": 3.06,
+   "dur": 7,
+   "overrun": -3.94,
+   "lines": [
+    {
+     "id": "r46_narrator",
+     "speaker": "narrator",
+     "start": 318.54,
+     "dur": 3.06,
+     "wer": 0.0,
+     "wpm": 220,
+     "tempo": 0.85,
+     "take": "r46_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 47,
+   "act": "ACT 3: STUCK",
+   "planned_start": 322,
+   "start": 325.54,
+   "slot": 9,
+   "hold": 0.0,
+   "spoken": 3.5,
+   "dur": 9,
+   "overrun": -5.5,
+   "lines": [
+    {
+     "id": "r47_narrator",
+     "speaker": "narrator",
+     "start": 325.54,
+     "dur": 3.5,
+     "wer": 0.0,
+     "wpm": 192,
+     "tempo": 0.852,
+     "take": "r47_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 48,
+   "act": "ACT 3: STUCK",
+   "planned_start": 331,
+   "start": 334.54,
+   "slot": 13,
+   "hold": 0.0,
+   "spoken": 9.19,
+   "dur": 13,
+   "overrun": -3.81,
+   "lines": [
+    {
+     "id": "r48_narrator",
+     "speaker": "narrator",
+     "start": 334.54,
+     "dur": 2.94,
+     "wer": 0.0,
+     "wpm": 229,
+     "tempo": 0.85,
+     "take": "r48_narrator__a__s101.wav"
+    },
+    {
+     "id": "r48_peruggia",
+     "speaker": "peruggia",
+     "start": 337.73,
+     "dur": 6.0,
+     "wer": 0.0,
+     "wpm": 232,
+     "tempo": null,
+     "take": "r48_peruggia__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 49,
+   "act": "ACT 3: STUCK",
+   "planned_start": 344,
+   "start": 347.54,
+   "slot": 9,
+   "hold": 0.0,
+   "spoken": 2.39,
+   "dur": 9,
+   "overrun": -6.61,
+   "lines": [
+    {
+     "id": "r49_geri",
+     "speaker": "geri",
+     "start": 347.54,
+     "dur": 1.05,
+     "wer": 0.0,
+     "wpm": 242,
+     "tempo": null,
+     "take": "r49_geri__a__s101.wav"
+    },
+    {
+     "id": "r49_poggi",
+     "speaker": "poggi",
+     "start": 348.84,
+     "dur": 1.09,
+     "wer": 0.0,
+     "wpm": 233,
+     "tempo": null,
+     "take": "r49_poggi__b__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 50,
+   "act": "ACT 3: STUCK",
+   "planned_start": 353,
+   "start": 356.54,
+   "slot": 7,
+   "hold": 0.0,
+   "spoken": 2.0,
+   "dur": 7,
+   "overrun": -5.0,
+   "lines": [
+    {
+     "id": "r50_peruggia",
+     "speaker": "peruggia",
+     "start": 356.54,
+     "dur": 2.0,
+     "wer": 0.0,
+     "wpm": 247,
+     "tempo": null,
+     "take": "r50_peruggia__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 51,
+   "act": "ACT 3: STUCK",
+   "planned_start": 360,
+   "start": 363.54,
+   "slot": 10,
+   "hold": 0.0,
+   "spoken": 6.02,
+   "dur": 10,
+   "overrun": -3.98,
+   "lines": [
+    {
+     "id": "r51_geri",
+     "speaker": "geri",
+     "start": 363.54,
+     "dur": 0.78,
+     "wer": 0.0,
+     "wpm": 250,
+     "tempo": null,
+     "take": "r51_geri__a__s101.wav"
+    },
+    {
+     "id": "r51_peruggia",
+     "speaker": "peruggia",
+     "start": 364.57,
+     "dur": 2.53,
+     "wer": 0.167,
+     "wpm": 146,
+     "tempo": null,
+     "take": "r51_peruggia__b__s101.wav"
+    },
+    {
+     "id": "r51_gerib",
+     "speaker": "geri",
+     "start": 367.35,
+     "dur": 2.21,
+     "wer": 0.0,
+     "wpm": 167,
+     "tempo": null,
+     "take": "r51_gerib__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 52,
+   "act": "ACT 3: STUCK",
+   "planned_start": 370,
+   "start": 373.54,
+   "slot": 6,
+   "hold": 0.0,
+   "spoken": 3.2,
+   "dur": 6,
+   "overrun": -2.8,
+   "lines": [
+    {
+     "id": "r52_narrator",
+     "speaker": "narrator",
+     "start": 373.54,
+     "dur": 3.2,
+     "wer": 0.0,
+     "wpm": 191,
+     "tempo": 1.022,
+     "take": "r52_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 53,
+   "act": "ACT 3: STUCK",
+   "planned_start": 376,
+   "start": 379.54,
+   "slot": 10,
+   "hold": 0.0,
+   "spoken": 0.0,
+   "dur": 10,
+   "overrun": -10.0,
+   "lines": []
+  },
+  {
+   "row": 54,
+   "act": "ACT 3: STUCK",
+   "planned_start": 386,
+   "start": 389.54,
+   "slot": 14,
+   "hold": 0.0,
+   "spoken": 8.97,
+   "dur": 14,
+   "overrun": -5.03,
+   "lines": [
+    {
+     "id": "r54_geri",
+     "speaker": "geri",
+     "start": 389.54,
+     "dur": 5.52,
+     "wer": 0.077,
+     "wpm": 143,
+     "tempo": null,
+     "take": "r54_geri__a__s101.wav"
+    },
+    {
+     "id": "r54_narrator",
+     "speaker": "narrator",
+     "start": 395.31,
+     "dur": 3.2,
+     "wer": 0.2,
+     "wpm": 191,
+     "tempo": 1.038,
+     "take": "r54_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 55,
+   "act": "ACT 3: STUCK",
+   "planned_start": 400,
+   "start": 403.54,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 4.44,
+   "dur": 8,
+   "overrun": -3.56,
+   "lines": [
+    {
+     "id": "r55_poggi",
+     "speaker": "poggi",
+     "start": 403.54,
+     "dur": 2.34,
+     "wer": 0.0,
+     "wpm": 263,
+     "tempo": null,
+     "take": "r55_poggi__a__s101.wav"
+    },
+    {
+     "id": "r55_geri",
+     "speaker": "geri",
+     "start": 406.13,
+     "dur": 1.85,
+     "wer": 0.0,
+     "wpm": 235,
+     "tempo": null,
+     "take": "r55_geri__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 56,
+   "act": "ACT 3: STUCK",
+   "planned_start": 408,
+   "start": 411.54,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 3.41,
+   "dur": 8,
+   "overrun": -4.59,
+   "lines": [
+    {
+     "id": "r56_clerk",
+     "speaker": "clerk",
+     "start": 411.54,
+     "dur": 3.41,
+     "wer": 0.0,
+     "wpm": 215,
+     "tempo": null,
+     "take": "r56_clerk__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 57,
+   "act": "ACT 3: STUCK",
+   "planned_start": 416,
+   "start": 419.54,
+   "slot": 9,
+   "hold": 0.0,
+   "spoken": 5.72,
+   "dur": 9,
+   "overrun": -3.28,
+   "lines": [
+    {
+     "id": "r57_narrator",
+     "speaker": "narrator",
+     "start": 419.54,
+     "dur": 5.72,
+     "wer": 0.0,
+     "wpm": 191,
+     "tempo": 0.995,
+     "take": "r57_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 58,
+   "act": "ACT 3: STUCK",
+   "planned_start": 425,
+   "start": 428.54,
+   "slot": 7,
+   "hold": 0.0,
+   "spoken": 0.61,
+   "dur": 7,
+   "overrun": -6.39,
+   "lines": [
+    {
+     "id": "r58_peruggia",
+     "speaker": "peruggia",
+     "start": 428.54,
+     "dur": 0.61,
+     "wer": 0.0,
+     "wpm": 109,
+     "tempo": null,
+     "take": "r58_peruggia__b__s303.wav"
+    }
+   ]
+  },
+  {
+   "row": 59,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "planned_start": 432,
+   "start": 435.54,
+   "slot": 10,
+   "hold": 0.0,
+   "spoken": 5.41,
+   "dur": 10,
+   "overrun": -4.59,
+   "lines": [
+    {
+     "id": "r59_narrator",
+     "speaker": "narrator",
+     "start": 435.54,
+     "dur": 5.41,
+     "wer": 0.111,
+     "wpm": 191,
+     "tempo": 1.038,
+     "take": "r59_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 60,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "planned_start": 442,
+   "start": 445.54,
+   "slot": 6,
+   "hold": 0.0,
+   "spoken": 3.86,
+   "dur": 6,
+   "overrun": -2.14,
+   "lines": [
+    {
+     "id": "r60_narrator",
+     "speaker": "narrator",
+     "start": 445.54,
+     "dur": 3.86,
+     "wer": 0.143,
+     "wpm": 221,
+     "tempo": 0.85,
+     "take": "r60_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 61,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "planned_start": 448,
+   "start": 451.54,
+   "slot": 6,
+   "hold": 0.0,
+   "spoken": 3.53,
+   "dur": 6,
+   "overrun": -2.47,
+   "lines": [
+    {
+     "id": "r61_narrator",
+     "speaker": "narrator",
+     "start": 451.54,
+     "dur": 3.53,
+     "wer": 0.0,
+     "wpm": 190,
+     "tempo": 0.909,
+     "take": "r61_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 62,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "planned_start": 454,
+   "start": 457.54,
+   "slot": 6,
+   "hold": 0.0,
+   "spoken": 1.9,
+   "dur": 6,
+   "overrun": -4.1,
+   "lines": [
+    {
+     "id": "r62_narrator",
+     "speaker": "narrator",
+     "start": 457.54,
+     "dur": 1.9,
+     "wer": 0.0,
+     "wpm": 130,
+     "tempo": 1.1,
+     "take": "r62_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 63,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "planned_start": 460,
+   "start": 463.54,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 6.02,
+   "dur": 8,
+   "overrun": -1.98,
+   "lines": [
+    {
+     "id": "r63_judge",
+     "speaker": "judge",
+     "start": 463.54,
+     "dur": 1.41,
+     "wer": 0.0,
+     "wpm": 222,
+     "tempo": null,
+     "take": "r63_judge__b__s202.wav"
+    },
+    {
+     "id": "r63_peruggia",
+     "speaker": "peruggia",
+     "start": 465.2,
+     "dur": 4.36,
+     "wer": 0.0,
+     "wpm": 223,
+     "tempo": null,
+     "take": "r63_peruggia__b__s202.wav"
+    }
+   ]
+  },
+  {
+   "row": 64,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "planned_start": 468,
+   "start": 471.54,
+   "slot": 8,
+   "hold": 0.0,
+   "spoken": 4.64,
+   "dur": 8,
+   "overrun": -3.36,
+   "lines": [
+    {
+     "id": "r64_prosecutor",
+     "speaker": "prosecutor",
+     "start": 471.54,
+     "dur": 4.64,
+     "wer": 0.125,
+     "wpm": 210,
+     "tempo": null,
+     "take": "r64_prosecutor__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 65,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "planned_start": 476,
+   "start": 479.54,
+   "slot": 14,
+   "hold": 0.0,
+   "spoken": 12.06,
+   "dur": 14,
+   "overrun": -1.94,
+   "lines": [
+    {
+     "id": "r65_judge",
+     "speaker": "judge",
+     "start": 479.54,
+     "dur": 1.05,
+     "wer": 0.0,
+     "wpm": 182,
+     "tempo": null,
+     "take": "r65_judge__b__s303.wav"
+    },
+    {
+     "id": "r65_peruggia",
+     "speaker": "peruggia",
+     "start": 480.84,
+     "dur": 2.19,
+     "wer": 0.0,
+     "wpm": 254,
+     "tempo": null,
+     "take": "r65_peruggia__a__s101.wav"
+    },
+    {
+     "id": "r65_prosecutor",
+     "speaker": "prosecutor",
+     "start": 483.28,
+     "dur": 2.48,
+     "wer": 0.0,
+     "wpm": 223,
+     "tempo": null,
+     "take": "r65_prosecutor__a__s101.wav"
+    },
+    {
+     "id": "r65_peruggiab",
+     "speaker": "peruggia",
+     "start": 486.01,
+     "dur": 3.27,
+     "wer": 0.0,
+     "wpm": 243,
+     "tempo": null,
+     "take": "r65_peruggiab__a__s101.wav"
+    },
+    {
+     "id": "r65_peruggia2",
+     "speaker": "peruggia",
+     "start": 489.68,
+     "dur": 1.92,
+     "wer": 0.0,
+     "wpm": 161,
+     "tempo": null,
+     "take": "r65_peruggia2__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 66,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "planned_start": 490,
+   "start": 493.54,
+   "slot": 5,
+   "hold": 0.0,
+   "spoken": 2.97,
+   "dur": 5,
+   "overrun": -2.03,
+   "lines": [
+    {
+     "id": "r66_lawyer",
+     "speaker": "lawyer",
+     "start": 493.54,
+     "dur": 2.97,
+     "wer": 0.0,
+     "wpm": 206,
+     "tempo": null,
+     "take": "r66_lawyer__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 67,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "planned_start": 495,
+   "start": 498.54,
+   "slot": 13,
+   "hold": 1.5,
+   "spoken": 9.81,
+   "dur": 13,
+   "overrun": -1.69,
+   "lines": [
+    {
+     "id": "r67_narrator",
+     "speaker": "narrator",
+     "start": 498.54,
+     "dur": 8.58,
+     "wer": 0.0,
+     "wpm": 190,
+     "tempo": 0.86,
+     "take": "r67_narrator__a__s101.wav"
+    },
+    {
+     "id": "r67_narrator2",
+     "speaker": "narrator",
+     "start": 507.52,
+     "dur": 0.83,
+     "wer": 0.0,
+     "wpm": 156,
+     "tempo": 1.1,
+     "take": "r67_narrator2__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 68,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "planned_start": 508,
+   "start": 511.54,
+   "slot": 12,
+   "hold": 0.0,
+   "spoken": 6.77,
+   "dur": 12,
+   "overrun": -5.23,
+   "lines": [
+    {
+     "id": "r68_narrator",
+     "speaker": "narrator",
+     "start": 511.54,
+     "dur": 6.77,
+     "wer": 0.0,
+     "wpm": 188,
+     "tempo": 0.852,
+     "take": "r68_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 69,
+   "act": "PAYOFF",
+   "planned_start": 520,
+   "start": 523.54,
+   "slot": 13,
+   "hold": 0.0,
+   "spoken": 9.13,
+   "dur": 13,
+   "overrun": -3.87,
+   "lines": [
+    {
+     "id": "r69_narrator",
+     "speaker": "narrator",
+     "start": 523.54,
+     "dur": 9.13,
+     "wer": 0.0,
+     "wpm": 192,
+     "tempo": 0.85,
+     "take": "r69_narrator__a__s101.wav"
+    }
+   ]
+  },
+  {
+   "row": 70,
+   "act": "PAYOFF",
+   "planned_start": 533,
+   "start": 536.54,
+   "slot": 12,
+   "hold": 0.0,
+   "spoken": 9.55,
+   "dur": 12,
+   "overrun": -2.45,
+   "lines": [
+    {
+     "id": "r70_narrator",
+     "speaker": "narrator",
+     "start": 536.54,
+     "dur": 9.55,
+     "wer": 0.0,
+     "wpm": 202,
+     "tempo": 0.85,
+     "take": "r70_narrator__a__s101.wav"
+    }
+   ]
+  }
+ ],
+ "best": {
+  "r04_peruggia": {
+   "file": "r04_peruggia__a__s101.wav",
+   "wer": 0.0,
+   "heard": "it fell off.",
+   "names": {},
+   "wpm": 247,
+   "raw_wpm": 247,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.73,
+   "f0": 60.9
+  },
+  "r04_plumber": {
+   "file": "r04_plumber__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Lost your knob?",
+   "names": {},
+   "wpm": 217,
+   "raw_wpm": 217,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.83,
+   "f0": 117.6
+  },
+  "r05_plumber": {
+   "file": "r05_plumber__a__s101.wav",
+   "wer": 0.0,
+   "heard": "There you go!",
+   "names": {},
+   "wpm": 261,
+   "raw_wpm": 261,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.69,
+   "f0": 122.1
+  },
+  "r07_narrator2": {
+   "file": "r07_narrator2__a__s101.wav",
+   "wer": 0.0,
+   "heard": "The plumber held the door.",
+   "names": {},
+   "wpm": 214,
+   "raw_wpm": 250,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 1.4,
+   "f0": 95.2
+  },
+  "r07_narrator": {
+   "file": "r07_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "That man had just stolen the Mona Lisa.",
+   "names": {},
+   "wpm": 220,
+   "raw_wpm": 264,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 2.18,
+   "f0": 106.3
+  },
+  "r08_guard": {
+   "file": "r08_guard__a__s101.wav",
+   "wer": 0.0,
+   "heard": "photographers.",
+   "names": {},
+   "wpm": 80,
+   "raw_wpm": 80,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.75,
+   "f0": 113.9
+  },
+  "r08_narrator": {
+   "file": "r08_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "And nobody noticed she was gone for more than a day.",
+   "names": {},
+   "wpm": 216,
+   "raw_wpm": 255,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 3.06,
+   "f0": 144.4
+  },
+  "r09_narrator2": {
+   "file": "r09_narrator2__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Hold that thought.",
+   "names": {},
+   "wpm": 188,
+   "raw_wpm": 180,
+   "tempo": 1.056,
+   "max_gap": 0.0,
+   "speech": 0.96,
+   "f0": 60.0
+  },
+  "r09_narrator": {
+   "file": "r09_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "This is the clumsiest perfect crime in history, and the strangest question, why do it? Hero? Thief? Or a man who just wanted to get rich?",
+   "names": {},
+   "wpm": 190,
+   "raw_wpm": 201,
+   "tempo": 0.945,
+   "max_gap": 0.58,
+   "speech": 8.2,
+   "f0": 125.0
+  },
+  "r10_coworker": {
+   "file": "r10_coworker__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Oi, macaroni!",
+   "names": {
+    "Macaroni": "ok"
+   },
+   "wpm": 92,
+   "raw_wpm": 92,
+   "tempo": null,
+   "max_gap": 0.3,
+   "speech": 1.31,
+   "f0": 167.3
+  },
+  "r10_narrator": {
+   "file": "r10_narrator__a__s101.wav",
+   "wer": 0.182,
+   "heard": "Meet Vincenzo Perugia, Italian 5 '3 house painter in Paris.",
+   "names": {
+    "Peruggia": "ok",
+    "Vincenzo": "ok"
+   },
+   "wpm": 159,
+   "raw_wpm": 144,
+   "tempo": 1.1,
+   "max_gap": 0.18,
+   "speech": 4.16,
+   "f0": 125.0
+  },
+  "r11_peruggia": {
+   "file": "r11_peruggia__a__s101.wav",
+   "wer": 0.0,
+   "heard": "The best paintings, Italian.",
+   "names": {},
+   "wpm": 129,
+   "raw_wpm": 129,
+   "tempo": null,
+   "max_gap": 0.56,
+   "speech": 1.86,
+   "f0": 75.4
+  },
+  "r12_narrator": {
+   "file": "r12_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "He'd even worked at the Louvre on its new glass cases, which meant he knew a few things.",
+   "names": {
+    "Louvre": "ok"
+   },
+   "wpm": 212,
+   "raw_wpm": 249,
+   "tempo": 0.85,
+   "max_gap": 0.4,
+   "speech": 5.09,
+   "f0": 115.9
+  },
+  "r13_narrator": {
+   "file": "r13_narrator__a__s101.wav",
+   "wer": 0.047,
+   "heard": "Mondays, the museum was closed. Inside, only staff, in white smocks. In 1911, a white smock was a high -vis best. Put one on, and nobody asks. The paintings hung on four hooks, and the photographers took them away whenever they liked.",
+   "names": {},
+   "wpm": 190,
+   "raw_wpm": 205,
+   "tempo": 0.927,
+   "max_gap": 0.44,
+   "speech": 13.25,
+   "f0": 114.9
+  },
+  "r14_narrator": {
+   "file": "r14_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "One official, the story goes, put it like this.",
+   "names": {},
+   "wpm": 197,
+   "raw_wpm": 221,
+   "tempo": 0.86,
+   "max_gap": 0.32,
+   "speech": 2.74,
+   "f0": 86.6
+  },
+  "r14_official": {
+   "file": "r14_official__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Steal from the Louvre? You might as well steal the towers of Notre Dame.",
+   "names": {
+    "Louvre": "ok",
+    "Notre-Dame": "ok"
+   },
+   "wpm": 207,
+   "raw_wpm": 207,
+   "tempo": null,
+   "max_gap": 0.28,
+   "speech": 4.06,
+   "f0": 146.9
+  },
+  "r15_narrator": {
+   "file": "r15_narrator__a__s101.wav",
+   "wer": 0.176,
+   "heard": "Sunday, 20 August 1911. The story goes, he hid in a storage closet overnight.",
+   "names": {},
+   "wpm": 176,
+   "raw_wpm": 160,
+   "tempo": 1.1,
+   "max_gap": 0.7,
+   "speech": 5.46,
+   "f0": 122.8
+  },
+  "r18_narrator": {
+   "file": "r18_narrator__b__s202.wav",
+   "wer": 0.0,
+   "heard": "She was heavier than she looked.",
+   "names": {},
+   "wpm": 201,
+   "raw_wpm": 237,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 1.79,
+   "f0": 105.4
+  },
+  "r20_narrator2": {
+   "file": "r20_narrator2__b__s101.wav",
+   "wer": 0.0,
+   "heard": "You know who opened it.",
+   "names": {},
+   "wpm": 217,
+   "raw_wpm": 261,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 1.38,
+   "f0": 104.2
+  },
+  "r20_narrator": {
+   "file": "r20_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "One last door, locked.",
+   "names": {},
+   "wpm": 153,
+   "raw_wpm": 141,
+   "tempo": 1.1,
+   "max_gap": 0.18,
+   "speech": 1.57,
+   "f0": 114.3
+  },
+  "r21_narrator": {
+   "file": "r21_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "The doorknob ended up in a ditch and the guard at the exit. The story goes, he'd popped off to fetch a bucket of water.",
+   "names": {},
+   "wpm": 212,
+   "raw_wpm": 249,
+   "tempo": 0.85,
+   "max_gap": 0.7,
+   "speech": 7.09,
+   "f0": 102.7
+  },
+  "r23_chief": {
+   "file": "r23_chief__b__s202.wav",
+   "wer": 0.0,
+   "heard": "Ha! The bosses have taken her away. They think we'd steal her.",
+   "names": {},
+   "wpm": 209,
+   "raw_wpm": 209,
+   "tempo": null,
+   "max_gap": 0.38,
+   "speech": 3.44,
+   "f0": 141.5
+  },
+  "r24_narrator": {
+   "file": "r24_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Monday passed. Nobody asked.",
+   "names": {},
+   "wpm": 179,
+   "raw_wpm": 162,
+   "tempo": 1.1,
+   "max_gap": 0.22,
+   "speech": 1.34,
+   "f0": 106.3
+  },
+  "r25_beroud": {
+   "file": "r25_beroud__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Where is she?",
+   "names": {},
+   "wpm": 186,
+   "raw_wpm": 186,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.97,
+   "f0": 0.0
+  },
+  "r25_guard": {
+   "file": "r25_guard__a__s101.wav",
+   "wer": 0.0,
+   "heard": "photographers.",
+   "names": {},
+   "wpm": 80,
+   "raw_wpm": 80,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.75,
+   "f0": 113.9
+  },
+  "r26_guard": {
+   "file": "r26_guard__b__s202.wav",
+   "wer": 0.0,
+   "heard": "They don't have her.",
+   "names": {},
+   "wpm": 255,
+   "raw_wpm": 255,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.94,
+   "f0": 141.9
+  },
+  "r26_narrator": {
+   "file": "r26_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "The Mona Lisa was gone.",
+   "names": {},
+   "wpm": 216,
+   "raw_wpm": 252,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 1.39,
+   "f0": 113.6
+  },
+  "r27_narrator": {
+   "file": "r27_narrator__b__s202.wav",
+   "wer": 0.0,
+   "heard": "France lost its mind. The Louvre shut for a week. Sixty detectives. The borders? Checked. Ships searched all the way to New York. Newspapers offered huge rewards.",
+   "names": {
+    "Louvre": "ok"
+   },
+   "wpm": 190,
+   "raw_wpm": 184,
+   "tempo": 1.033,
+   "max_gap": 0.46,
+   "speech": 8.51,
+   "f0": 126.4
+  },
+  "r28_newsboy": {
+   "file": "r28_newsboy__a__s101.wav",
+   "wer": 0.0,
+   "heard": "What audacious criminal, what maniac collector, what insane lover has committed this abduction?",
+   "names": {},
+   "wpm": 140,
+   "raw_wpm": 140,
+   "tempo": null,
+   "max_gap": 0.32,
+   "speech": 5.58,
+   "f0": 185.1
+  },
+  "r29_narrator": {
+   "file": "r29_narrator__a__s101.wav",
+   "wer": 0.05,
+   "heard": "the police had a clue, a fingerprint on the glass. The great Alphonse Bertillon himself was on the case.",
+   "names": {
+    "Bertillon": "ok",
+    "Alphonse": "ok"
+   },
+   "wpm": 215,
+   "raw_wpm": 253,
+   "tempo": 0.85,
+   "max_gap": 0.48,
+   "speech": 5.58,
+   "f0": 114.6
+  },
+  "r30_narrator": {
+   "file": "r30_narrator__a__s101.wav",
+   "wer": 0.043,
+   "heard": "They fingerprinted the staff, no match. The story goes, Perugia's prints were already in police files from an old arrest, nobody found them.",
+   "names": {},
+   "wpm": 190,
+   "raw_wpm": 213,
+   "tempo": 0.892,
+   "max_gap": 0.54,
+   "speech": 7.26,
+   "f0": 112.0
+  },
+  "r31_narrator": {
+   "file": "r31_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Paris had theories. An American millionaire. A German plot.",
+   "names": {},
+   "wpm": 152,
+   "raw_wpm": 137,
+   "tempo": 1.1,
+   "max_gap": 0.56,
+   "speech": 3.55,
+   "f0": 113.6
+  },
+  "r32_sure": {
+   "file": "r32_sure__b__s202.wav",
+   "wer": 0.0,
+   "heard": "Obviously a criminal mastermind. Monocle. Yacht. Secret gallery.",
+   "names": {},
+   "wpm": 100,
+   "raw_wpm": 100,
+   "tempo": null,
+   "max_gap": 0.58,
+   "speech": 4.8,
+   "f0": 141.9
+  },
+  "r33_narrator": {
+   "file": "r33_narrator__a__s101.wav",
+   "wer": 0.286,
+   "heard": "One room, Rue de l 'Hopital Saint -Louis.",
+   "names": {
+    "Rue de l'Hôpital Saint-Louis": "l 'hopital"
+   },
+   "wpm": 197,
+   "raw_wpm": 169,
+   "tempo": 1.1,
+   "max_gap": 0.4,
+   "speech": 2.13,
+   "f0": 111.3
+  },
+  "r34_narrator": {
+   "file": "r34_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "But the police did arrest someone, the poet Guillaume Apollinaire.",
+   "names": {
+    "Apollinaire": "ok",
+    "Guillaume": "ok"
+   },
+   "wpm": 190,
+   "raw_wpm": 182,
+   "tempo": 1.044,
+   "max_gap": 0.36,
+   "speech": 3.16,
+   "f0": 117.9
+  },
+  "r35_narrator": {
+   "file": "r35_narrator__a__s101.wav",
+   "wer": 0.1,
+   "heard": "Years earlier, his secretary had stolen little stoneheads from the Louvre and sold some to his friend Pablo Picasso.",
+   "names": {
+    "Louvre": "ok",
+    "Picasso": "ok"
+   },
+   "wpm": 191,
+   "raw_wpm": 231,
+   "tempo": 0.85,
+   "max_gap": 0.28,
+   "speech": 6.27,
+   "f0": 110.0
+  },
+  "r36_narrator": {
+   "file": "r36_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "The story goes, the two friends dragged the statues to the river at midnight and couldn't bring themselves to throw them in.",
+   "names": {},
+   "wpm": 210,
+   "raw_wpm": 252,
+   "tempo": 0.85,
+   "max_gap": 0.76,
+   "speech": 6.28,
+   "f0": 106.3
+  },
+  "r37_magistrate": {
+   "file": "r37_magistrate__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Monsieur Picasso, do you know this man?",
+   "names": {
+    "Picasso": "ok",
+    "Monsieur": "ok"
+   },
+   "wpm": 177,
+   "raw_wpm": 177,
+   "tempo": null,
+   "max_gap": 0.38,
+   "speech": 2.37,
+   "f0": 126.4
+  },
+  "r37_picasso": {
+   "file": "r37_picasso__b__s303.wav",
+   "wer": 0.0,
+   "heard": "I have never seen this man.",
+   "names": {},
+   "wpm": 279,
+   "raw_wpm": 279,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 1.29,
+   "f0": 152.9
+  },
+  "r38_narrator": {
+   "file": "r38_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Both were cleared. Neither had anything to do with the Mona Lisa.",
+   "names": {},
+   "wpm": 193,
+   "raw_wpm": 226,
+   "tempo": 0.85,
+   "max_gap": 0.66,
+   "speech": 3.73,
+   "f0": 117.9
+  },
+  "r39_narrator": {
+   "file": "r39_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Meanwhile, Paris queued up to look at the empty wall. People left flowers. Franz Kafka came to see the nothing.",
+   "names": {
+    "Kafka": "ok"
+   },
+   "wpm": 194,
+   "raw_wpm": 227,
+   "tempo": 0.85,
+   "max_gap": 0.44,
+   "speech": 6.2,
+   "f0": 117.9
+  },
+  "r40_narrator": {
+   "file": "r40_narrator__a__s101.wav",
+   "wer": 0.067,
+   "heard": "Then the police knocked on Perugia's door. His name was on the glass company's list.",
+   "names": {},
+   "wpm": 208,
+   "raw_wpm": 244,
+   "tempo": 0.85,
+   "max_gap": 0.28,
+   "speech": 4.33,
+   "f0": 116.6
+  },
+  "r41_detective": {
+   "file": "r41_detective__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Where were you on Monday morning?",
+   "names": {},
+   "wpm": 242,
+   "raw_wpm": 242,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 1.49,
+   "f0": 108.1
+  },
+  "r41_peruggia": {
+   "file": "r41_peruggia__a__s101.wav",
+   "wer": 0.0,
+   "heard": "working. Another job.",
+   "names": {},
+   "wpm": 125,
+   "raw_wpm": 125,
+   "tempo": null,
+   "max_gap": 0.4,
+   "speech": 1.44,
+   "f0": 73.2
+  },
+  "r42_narrator": {
+   "file": "r42_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "They believed him.",
+   "names": {},
+   "wpm": 196,
+   "raw_wpm": 228,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 0.92,
+   "f0": 64.7
+  },
+  "r43_narrator": {
+   "file": "r43_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "That Christmas he wrote to his father.",
+   "names": {},
+   "wpm": 191,
+   "raw_wpm": 226,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 2.2,
+   "f0": 92.3
+  },
+  "r43_peruggia": {
+   "file": "r43_peruggia__a__s101.wav",
+   "wer": 0.0,
+   "heard": "I will make my fortune and it will arrive in one shot.",
+   "names": {},
+   "wpm": 223,
+   "raw_wpm": 223,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 3.23,
+   "f0": 75.2
+  },
+  "r44_narrator2": {
+   "file": "r44_narrator2__a__s101.wav",
+   "wer": 0.0,
+   "heard": "The perfect crime had become a very expensive tablecloth.",
+   "names": {},
+   "wpm": 190,
+   "raw_wpm": 201,
+   "tempo": 0.945,
+   "max_gap": 0.0,
+   "speech": 2.84,
+   "f0": 111.6
+  },
+  "r44_narrator": {
+   "file": "r44_narrator__a__s101.wav",
+   "wer": 0.034,
+   "heard": "that's when it hit him. He had the most wanted object on earth. He couldn't show it. He couldn't sell it. He couldn't even admit he had it.",
+   "names": {},
+   "wpm": 218,
+   "raw_wpm": 256,
+   "tempo": 0.85,
+   "max_gap": 0.3,
+   "speech": 7.99,
+   "f0": 128.6
+  },
+  "r45_narrator": {
+   "file": "r45_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Two years went by.",
+   "names": {},
+   "wpm": 211,
+   "raw_wpm": 247,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 1.14,
+   "f0": 93.1
+  },
+  "r46_narrator": {
+   "file": "r46_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "the Louvre gave up and hung a Raphael in her place.",
+   "names": {
+    "Louvre": "ok",
+    "Raphael": "ok"
+   },
+   "wpm": 220,
+   "raw_wpm": 258,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 3.0,
+   "f0": 112.0
+  },
+  "r47_narrator": {
+   "file": "r47_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "He tried London. The great dealers there didn't take him seriously.",
+   "names": {},
+   "wpm": 192,
+   "raw_wpm": 223,
+   "tempo": 0.852,
+   "max_gap": 0.58,
+   "speech": 3.44,
+   "f0": 104.8
+  },
+  "r48_narrator": {
+   "file": "r48_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Then he spotted an advert from an art dealer in Florence.",
+   "names": {
+    "Florence": "ok"
+   },
+   "wpm": 229,
+   "raw_wpm": 269,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 2.88,
+   "f0": 127.1
+  },
+  "r48_peruggia": {
+   "file": "r48_peruggia__a__s101.wav",
+   "wer": 0.0,
+   "heard": "The stolen work of Leonardo da Vinci is in my possession. It seems to belong to Italy, since its painter was an Italian.",
+   "names": {
+    "Leonardo": "ok",
+    "da Vinci": "ok"
+   },
+   "wpm": 232,
+   "raw_wpm": 232,
+   "tempo": null,
+   "max_gap": 0.32,
+   "speech": 5.94,
+   "f0": 81.0
+  },
+  "r49_geri": {
+   "file": "r49_geri__a__s101.wav",
+   "wer": 0.0,
+   "heard": "It's either a madman",
+   "names": {},
+   "wpm": 242,
+   "raw_wpm": 242,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.99,
+   "f0": 111.3
+  },
+  "r49_poggi": {
+   "file": "r49_poggi__b__s101.wav",
+   "wer": 0.0,
+   "heard": "or the Mona Lisa.",
+   "names": {},
+   "wpm": 233,
+   "raw_wpm": 233,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 1.03,
+   "f0": 96.4
+  },
+  "r50_peruggia": {
+   "file": "r50_peruggia__a__s101.wav",
+   "wer": 0.0,
+   "heard": "It's the real one. I took it myself.",
+   "names": {},
+   "wpm": 247,
+   "raw_wpm": 247,
+   "tempo": null,
+   "max_gap": 0.28,
+   "speech": 1.94,
+   "f0": 65.4
+  },
+  "r51_geri": {
+   "file": "r51_geri__a__s101.wav",
+   "wer": 0.0,
+   "heard": "And you want?",
+   "names": {},
+   "wpm": 250,
+   "raw_wpm": 250,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.72,
+   "f0": 98.6
+  },
+  "r51_gerib": {
+   "file": "r51_gerib__a__s101.wav",
+   "wer": 0.0,
+   "heard": "That's fine. That's not too high.",
+   "names": {},
+   "wpm": 167,
+   "raw_wpm": 167,
+   "tempo": null,
+   "max_gap": 0.36,
+   "speech": 2.15,
+   "f0": 78.7
+  },
+  "r51_peruggia": {
+   "file": "r51_peruggia__b__s101.wav",
+   "wer": 0.167,
+   "heard": "500 ,000 lire for expenses.",
+   "names": {
+    "lire": "ok"
+   },
+   "wpm": 146,
+   "raw_wpm": 146,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 2.47,
+   "f0": 86.3
+  },
+  "r52_narrator": {
+   "file": "r52_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Next day, Room 20, a cheap hotel near the station.",
+   "names": {},
+   "wpm": 191,
+   "raw_wpm": 186,
+   "tempo": 1.022,
+   "max_gap": 0.46,
+   "speech": 3.14,
+   "f0": 106.3
+  },
+  "r54_geri": {
+   "file": "r54_geri__a__s101.wav",
+   "wer": 0.077,
+   "heard": "To our astonished eyes, the divine Mona Lisa appeared, intact and marvelously preserved.",
+   "names": {},
+   "wpm": 143,
+   "raw_wpm": 143,
+   "tempo": null,
+   "max_gap": 0.32,
+   "speech": 5.46,
+   "f0": 107.5
+  },
+  "r54_narrator": {
+   "file": "r54_narrator__a__s101.wav",
+   "wer": 0.2,
+   "heard": "Jerry said, Perugia smiled, as if he'd painted it himself.",
+   "names": {
+    "Peruggia": "ok",
+    "Geri": "ok"
+   },
+   "wpm": 191,
+   "raw_wpm": 183,
+   "tempo": 1.038,
+   "max_gap": 0.24,
+   "speech": 3.14,
+   "f0": 110.0
+  },
+  "r55_geri": {
+   "file": "r55_geri__a__s101.wav",
+   "wer": 0.0,
+   "heard": "And may I say, what a patriot.",
+   "names": {},
+   "wpm": 235,
+   "raw_wpm": 235,
+   "tempo": null,
+   "max_gap": 0.28,
+   "speech": 1.79,
+   "f0": 102.7
+  },
+  "r55_poggi": {
+   "file": "r55_poggi__a__s101.wav",
+   "wer": 0.0,
+   "heard": "We'll need to take her to the museum for tests.",
+   "names": {},
+   "wpm": 263,
+   "raw_wpm": 263,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 2.28,
+   "f0": 106.9
+  },
+  "r56_clerk": {
+   "file": "r56_clerk__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Excuse me, where are you going with that? Is that hotel property?",
+   "names": {},
+   "wpm": 215,
+   "raw_wpm": 215,
+   "tempo": null,
+   "max_gap": 0.32,
+   "speech": 3.35,
+   "f0": 230.5
+  },
+  "r57_narrator": {
+   "file": "r57_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "At the Uffizi, Poggi checked the tiny cracks in the paint against the Louvre's photographs. A perfect match!",
+   "names": {
+    "Uffizi": "ok",
+    "Poggi": "ok"
+   },
+   "wpm": 191,
+   "raw_wpm": 191,
+   "tempo": 0.995,
+   "max_gap": 0.46,
+   "speech": 5.66,
+   "f0": 115.2
+  },
+  "r58_peruggia": {
+   "file": "r58_peruggia__b__s303.wav",
+   "wer": 0.0,
+   "heard": "Me.",
+   "names": {},
+   "wpm": 109,
+   "raw_wpm": 109,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.55,
+   "f0": 65.1
+  },
+  "r59_narrator": {
+   "file": "r59_narrator__a__s101.wav",
+   "wer": 0.111,
+   "heard": "Italy gave her back. On the 4th of January, 1914, she returned to the very same wall",
+   "names": {},
+   "wpm": 191,
+   "raw_wpm": 183,
+   "tempo": 1.038,
+   "max_gap": 0.62,
+   "speech": 5.35,
+   "f0": 122.8
+  },
+  "r60_narrator": {
+   "file": "r60_narrator__a__s101.wav",
+   "wer": 0.143,
+   "heard": "and more than 100 ,000 people came in two days to see her.",
+   "names": {},
+   "wpm": 221,
+   "raw_wpm": 258,
+   "tempo": 0.85,
+   "max_gap": 0.0,
+   "speech": 3.8,
+   "f0": 107.5
+  },
+  "r61_narrator": {
+   "file": "r61_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "the theft had turned a celebrated painting into a global celebrity.",
+   "names": {},
+   "wpm": 190,
+   "raw_wpm": 209,
+   "tempo": 0.909,
+   "max_gap": 0.0,
+   "speech": 3.47,
+   "f0": 111.3
+  },
+  "r62_narrator": {
+   "file": "r62_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "June 1914, the trial.",
+   "names": {},
+   "wpm": 130,
+   "raw_wpm": 118,
+   "tempo": 1.1,
+   "max_gap": 0.62,
+   "speech": 1.84,
+   "f0": 116.9
+  },
+  "r63_judge": {
+   "file": "r63_judge__b__s202.wav",
+   "wer": 0.0,
+   "heard": "Why did you take it?",
+   "names": {},
+   "wpm": 222,
+   "raw_wpm": 222,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 1.35,
+   "f0": 138.6
+  },
+  "r63_peruggia": {
+   "file": "r63_peruggia__b__s202.wav",
+   "wer": 0.0,
+   "heard": "For Italy, I saw it in a book, carts full of paintings, leaving Italy for France.",
+   "names": {},
+   "wpm": 223,
+   "raw_wpm": 223,
+   "tempo": null,
+   "max_gap": 0.42,
+   "speech": 4.3,
+   "f0": 87.8
+  },
+  "r64_prosecutor": {
+   "file": "r64_prosecutor__a__s101.wav",
+   "wer": 0.125,
+   "heard": "Leonardo brought it to France himself. King Francis I bought it, 400 years ago.",
+   "names": {
+    "Leonardo": "ok",
+    "Francis": "ok"
+   },
+   "wpm": 210,
+   "raw_wpm": 210,
+   "tempo": null,
+   "max_gap": 0.34,
+   "speech": 4.58,
+   "f0": 112.0
+  },
+  "r65_judge": {
+   "file": "r65_judge__b__s303.wav",
+   "wer": 0.0,
+   "heard": "And the money?",
+   "names": {},
+   "wpm": 182,
+   "raw_wpm": 182,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 0.99,
+   "f0": 98.3
+  },
+  "r65_peruggia2": {
+   "file": "r65_peruggia2__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Duveen didn't take me seriously.",
+   "names": {
+    "Duveen": "ok"
+   },
+   "wpm": 161,
+   "raw_wpm": 161,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 1.86,
+   "f0": 79.6
+  },
+  "r65_peruggia": {
+   "file": "r65_peruggia__a__s101.wav",
+   "wer": 0.0,
+   "heard": "No, sir. I never acted with that in mind.",
+   "names": {},
+   "wpm": 254,
+   "raw_wpm": 254,
+   "tempo": null,
+   "max_gap": 0.22,
+   "speech": 2.13,
+   "f0": 103.3
+  },
+  "r65_peruggiab": {
+   "file": "r65_peruggiab__a__s101.wav",
+   "wer": 0.0,
+   "heard": "Me? Sell the Mona Lisa to the English? Who says so? It's false!",
+   "names": {},
+   "wpm": 243,
+   "raw_wpm": 243,
+   "tempo": null,
+   "max_gap": 0.38,
+   "speech": 3.21,
+   "f0": 94.2
+  },
+  "r65_prosecutor": {
+   "file": "r65_prosecutor__a__s101.wav",
+   "wer": 0.0,
+   "heard": "then why offer it to the English in London?",
+   "names": {},
+   "wpm": 223,
+   "raw_wpm": 223,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 2.42,
+   "f0": 101.5
+  },
+  "r66_lawyer": {
+   "file": "r66_lawyer__a__s101.wav",
+   "wer": 0.0,
+   "heard": "There is nobody who desires the condemnation of the accused.",
+   "names": {},
+   "wpm": 206,
+   "raw_wpm": 206,
+   "tempo": null,
+   "max_gap": 0.0,
+   "speech": 2.91,
+   "f0": 115.2
+  },
+  "r67_narrator2": {
+   "file": "r67_narrator2__a__s101.wav",
+   "wer": 0.0,
+   "heard": "You decide.",
+   "names": {},
+   "wpm": 156,
+   "raw_wpm": 143,
+   "tempo": 1.1,
+   "max_gap": 0.0,
+   "speech": 0.77,
+   "f0": 66.6
+  },
+  "r67_narrator": {
+   "file": "r67_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "So which was he? To Florence he wrote about Italy. To his father, about a fortune, he asked for half a million lire and called it expenses.",
+   "names": {
+    "lire": "ok",
+    "Florence": "ok"
+   },
+   "wpm": 190,
+   "raw_wpm": 221,
+   "tempo": 0.86,
+   "max_gap": 0.44,
+   "speech": 8.52,
+   "f0": 126.4
+  },
+  "r68_narrator": {
+   "file": "r68_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "A year and fifteen days. On appeal, about seven months, and he'd already served it. He walked out almost straight away.",
+   "names": {},
+   "wpm": 188,
+   "raw_wpm": 223,
+   "tempo": 0.852,
+   "max_gap": 0.5,
+   "speech": 6.71,
+   "f0": 118.6
+  },
+  "r69_narrator": {
+   "file": "r69_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "He went back to his old hotel. It had been renamed after her. The story goes, the staff didn't want a convicted thief until his lawyers vouched for him.",
+   "names": {},
+   "wpm": 192,
+   "raw_wpm": 225,
+   "tempo": 0.85,
+   "max_gap": 0.58,
+   "speech": 9.07,
+   "f0": 125.0
+  },
+  "r70_narrator": {
+   "file": "r70_narrator__a__s101.wav",
+   "wer": 0.0,
+   "heard": "patriot, thief or a man who wanted to get rich. Either way, he helped make her the most famous face in the world and the hotel named after her didn't want him.",
+   "names": {},
+   "wpm": 202,
+   "raw_wpm": 238,
+   "tempo": 0.85,
+   "max_gap": 0.52,
+   "speech": 9.49,
+   "f0": 120.0
+  }
+ }
+}

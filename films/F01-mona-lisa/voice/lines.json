@@ -1,0 +1,1407 @@
+{
+ "script": "films/F01-mona-lisa/script-v1.md",
+ "note": "F01 table read: parse the HEAR column of a film script into lines.json (row order).",
+ "rows": [
+  {
+   "row": 1,
+   "act": "COLD OPEN",
+   "time": 0,
+   "slot": 4,
+   "hold": 0.0,
+   "lines": []
+  },
+  {
+   "row": 2,
+   "act": "COLD OPEN",
+   "time": 4,
+   "slot": 2,
+   "hold": 0.0,
+   "lines": []
+  },
+  {
+   "row": 3,
+   "act": "COLD OPEN",
+   "time": 6,
+   "slot": 2,
+   "hold": 0.0,
+   "lines": []
+  },
+  {
+   "row": 4,
+   "act": "COLD OPEN",
+   "time": 8,
+   "slot": 3,
+   "hold": 0.0,
+   "lines": [
+    "r04_plumber",
+    "r04_peruggia"
+   ]
+  },
+  {
+   "row": 5,
+   "act": "COLD OPEN",
+   "time": 11,
+   "slot": 3,
+   "hold": 0.0,
+   "lines": [
+    "r05_plumber"
+   ]
+  },
+  {
+   "row": 6,
+   "act": "COLD OPEN",
+   "time": 14,
+   "slot": 3,
+   "hold": 0.6666666666666666,
+   "lines": []
+  },
+  {
+   "row": 7,
+   "act": "COLD OPEN",
+   "time": 17,
+   "slot": 5,
+   "hold": 0.0,
+   "lines": [
+    "r07_narrator",
+    "r07_narrator2"
+   ]
+  },
+  {
+   "row": 8,
+   "act": "COLD OPEN",
+   "time": 22,
+   "slot": 5,
+   "hold": 0.0,
+   "lines": [
+    "r08_guard",
+    "r08_narrator"
+   ]
+  },
+  {
+   "row": 9,
+   "act": "COLD OPEN",
+   "time": 27,
+   "slot": 7,
+   "hold": 0.0,
+   "lines": [
+    "r09_narrator",
+    "r09_narrator2"
+   ]
+  },
+  {
+   "row": 10,
+   "act": "ACT 1: THE JOB",
+   "time": 34,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": [
+    "r10_narrator",
+    "r10_coworker"
+   ]
+  },
+  {
+   "row": 11,
+   "act": "ACT 1: THE JOB",
+   "time": 42,
+   "slot": 6,
+   "hold": 1.0,
+   "lines": [
+    "r11_peruggia"
+   ]
+  },
+  {
+   "row": 12,
+   "act": "ACT 1: THE JOB",
+   "time": 48,
+   "slot": 7,
+   "hold": 0.0,
+   "lines": [
+    "r12_narrator"
+   ]
+  },
+  {
+   "row": 13,
+   "act": "ACT 1: THE JOB",
+   "time": 55,
+   "slot": 17,
+   "hold": 0.0,
+   "lines": [
+    "r13_narrator"
+   ]
+  },
+  {
+   "row": 14,
+   "act": "ACT 1: THE JOB",
+   "time": 72,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": [
+    "r14_narrator",
+    "r14_official"
+   ]
+  },
+  {
+   "row": 15,
+   "act": "ACT 1: THE JOB",
+   "time": 80,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": [
+    "r15_narrator"
+   ]
+  },
+  {
+   "row": 16,
+   "act": "ACT 1: THE JOB",
+   "time": 88,
+   "slot": 4,
+   "hold": 0.0,
+   "lines": []
+  },
+  {
+   "row": 17,
+   "act": "ACT 1: THE JOB",
+   "time": 92,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": []
+  },
+  {
+   "row": 18,
+   "act": "ACT 1: THE JOB",
+   "time": 100,
+   "slot": 7,
+   "hold": 0.0,
+   "lines": [
+    "r18_narrator"
+   ]
+  },
+  {
+   "row": 19,
+   "act": "ACT 1: THE JOB",
+   "time": 107,
+   "slot": 9,
+   "hold": 0.0,
+   "lines": []
+  },
+  {
+   "row": 20,
+   "act": "ACT 1: THE JOB",
+   "time": 116,
+   "slot": 7,
+   "hold": 0.0,
+   "lines": [
+    "r20_narrator",
+    "r20_narrator2"
+   ]
+  },
+  {
+   "row": 21,
+   "act": "ACT 1: THE JOB",
+   "time": 123,
+   "slot": 9,
+   "hold": 0.0,
+   "lines": [
+    "r21_narrator"
+   ]
+  },
+  {
+   "row": 22,
+   "act": "ACT 1: THE JOB",
+   "time": 132,
+   "slot": 4,
+   "hold": 0.0,
+   "lines": []
+  },
+  {
+   "row": 23,
+   "act": "ACT 1: THE JOB",
+   "time": 136,
+   "slot": 6,
+   "hold": 0.0,
+   "lines": [
+    "r23_chief"
+   ]
+  },
+  {
+   "row": 24,
+   "act": "ACT 1: THE JOB",
+   "time": 142,
+   "slot": 6,
+   "hold": 0.0,
+   "lines": [
+    "r24_narrator"
+   ]
+  },
+  {
+   "row": 25,
+   "act": "ACT 1: THE JOB",
+   "time": 148,
+   "slot": 5,
+   "hold": 0.0,
+   "lines": [
+    "r25_beroud",
+    "r25_guard"
+   ]
+  },
+  {
+   "row": 26,
+   "act": "ACT 1: THE JOB",
+   "time": 153,
+   "slot": 9,
+   "hold": 0.0,
+   "lines": [
+    "r26_guard",
+    "r26_narrator"
+   ]
+  },
+  {
+   "row": 27,
+   "act": "ACT 2: THE HUNT",
+   "time": 162,
+   "slot": 15,
+   "hold": 0.0,
+   "lines": [
+    "r27_narrator"
+   ]
+  },
+  {
+   "row": 28,
+   "act": "ACT 2: THE HUNT",
+   "time": 177,
+   "slot": 7,
+   "hold": 0.0,
+   "lines": [
+    "r28_newsboy"
+   ]
+  },
+  {
+   "row": 29,
+   "act": "ACT 2: THE HUNT",
+   "time": 184,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": [
+    "r29_narrator"
+   ]
+  },
+  {
+   "row": 30,
+   "act": "ACT 2: THE HUNT",
+   "time": 192,
+   "slot": 12,
+   "hold": 0.0,
+   "lines": [
+    "r30_narrator"
+   ]
+  },
+  {
+   "row": 31,
+   "act": "ACT 2: THE HUNT",
+   "time": 204,
+   "slot": 5,
+   "hold": 0.0,
+   "lines": [
+    "r31_narrator"
+   ]
+  },
+  {
+   "row": 32,
+   "act": "ACT 2: THE HUNT",
+   "time": 209,
+   "slot": 4,
+   "hold": 0.0,
+   "lines": [
+    "r32_sure"
+   ]
+  },
+  {
+   "row": 33,
+   "act": "ACT 2: THE HUNT",
+   "time": 213,
+   "slot": 7,
+   "hold": 0.0,
+   "lines": [
+    "r33_narrator"
+   ]
+  },
+  {
+   "row": 34,
+   "act": "ACT 2: THE HUNT",
+   "time": 220,
+   "slot": 6,
+   "hold": 0.0,
+   "lines": [
+    "r34_narrator"
+   ]
+  },
+  {
+   "row": 35,
+   "act": "ACT 2: THE HUNT",
+   "time": 226,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": [
+    "r35_narrator"
+   ]
+  },
+  {
+   "row": 36,
+   "act": "ACT 2: THE HUNT",
+   "time": 234,
+   "slot": 9,
+   "hold": 0.0,
+   "lines": [
+    "r36_narrator"
+   ]
+  },
+  {
+   "row": 37,
+   "act": "ACT 2: THE HUNT",
+   "time": 243,
+   "slot": 7,
+   "hold": 1.0,
+   "lines": [
+    "r37_magistrate",
+    "r37_picasso"
+   ]
+  },
+  {
+   "row": 38,
+   "act": "ACT 2: THE HUNT",
+   "time": 250,
+   "slot": 5,
+   "hold": 0.0,
+   "lines": [
+    "r38_narrator"
+   ]
+  },
+  {
+   "row": 39,
+   "act": "ACT 2: THE HUNT",
+   "time": 255,
+   "slot": 10,
+   "hold": 0.0,
+   "lines": [
+    "r39_narrator"
+   ]
+  },
+  {
+   "row": 40,
+   "act": "ACT 2: THE HUNT",
+   "time": 265,
+   "slot": 6,
+   "hold": 0.0,
+   "lines": [
+    "r40_narrator"
+   ]
+  },
+  {
+   "row": 41,
+   "act": "ACT 2: THE HUNT",
+   "time": 271,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": [
+    "r41_detective",
+    "r41_peruggia"
+   ]
+  },
+  {
+   "row": 42,
+   "act": "ACT 2: THE HUNT",
+   "time": 279,
+   "slot": 7,
+   "hold": 0.0,
+   "lines": [
+    "r42_narrator"
+   ]
+  },
+  {
+   "row": 43,
+   "act": "ACT 2: THE HUNT",
+   "time": 286,
+   "slot": 9,
+   "hold": 0.0,
+   "lines": [
+    "r43_narrator",
+    "r43_peruggia"
+   ]
+  },
+  {
+   "row": 44,
+   "act": "ACT 2: THE HUNT",
+   "time": 295,
+   "slot": 15,
+   "hold": 1.5,
+   "lines": [
+    "r44_narrator",
+    "r44_narrator2"
+   ]
+  },
+  {
+   "row": 45,
+   "act": "ACT 3: STUCK",
+   "time": 310,
+   "slot": 5,
+   "hold": 0.0,
+   "lines": [
+    "r45_narrator"
+   ]
+  },
+  {
+   "row": 46,
+   "act": "ACT 3: STUCK",
+   "time": 315,
+   "slot": 7,
+   "hold": 0.0,
+   "lines": [
+    "r46_narrator"
+   ]
+  },
+  {
+   "row": 47,
+   "act": "ACT 3: STUCK",
+   "time": 322,
+   "slot": 9,
+   "hold": 0.0,
+   "lines": [
+    "r47_narrator"
+   ]
+  },
+  {
+   "row": 48,
+   "act": "ACT 3: STUCK",
+   "time": 331,
+   "slot": 13,
+   "hold": 0.0,
+   "lines": [
+    "r48_narrator",
+    "r48_peruggia"
+   ]
+  },
+  {
+   "row": 49,
+   "act": "ACT 3: STUCK",
+   "time": 344,
+   "slot": 9,
+   "hold": 0.0,
+   "lines": [
+    "r49_geri",
+    "r49_poggi"
+   ]
+  },
+  {
+   "row": 50,
+   "act": "ACT 3: STUCK",
+   "time": 353,
+   "slot": 7,
+   "hold": 0.0,
+   "lines": [
+    "r50_peruggia"
+   ]
+  },
+  {
+   "row": 51,
+   "act": "ACT 3: STUCK",
+   "time": 360,
+   "slot": 10,
+   "hold": 0.0,
+   "lines": [
+    "r51_geri",
+    "r51_peruggia",
+    "r51_gerib"
+   ]
+  },
+  {
+   "row": 52,
+   "act": "ACT 3: STUCK",
+   "time": 370,
+   "slot": 6,
+   "hold": 0.0,
+   "lines": [
+    "r52_narrator"
+   ]
+  },
+  {
+   "row": 53,
+   "act": "ACT 3: STUCK",
+   "time": 376,
+   "slot": 10,
+   "hold": 0.0,
+   "lines": []
+  },
+  {
+   "row": 54,
+   "act": "ACT 3: STUCK",
+   "time": 386,
+   "slot": 14,
+   "hold": 0.0,
+   "lines": [
+    "r54_geri",
+    "r54_narrator"
+   ]
+  },
+  {
+   "row": 55,
+   "act": "ACT 3: STUCK",
+   "time": 400,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": [
+    "r55_poggi",
+    "r55_geri"
+   ]
+  },
+  {
+   "row": 56,
+   "act": "ACT 3: STUCK",
+   "time": 408,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": [
+    "r56_clerk"
+   ]
+  },
+  {
+   "row": 57,
+   "act": "ACT 3: STUCK",
+   "time": 416,
+   "slot": 9,
+   "hold": 0.0,
+   "lines": [
+    "r57_narrator"
+   ]
+  },
+  {
+   "row": 58,
+   "act": "ACT 3: STUCK",
+   "time": 425,
+   "slot": 7,
+   "hold": 0.0,
+   "lines": [
+    "r58_peruggia"
+   ]
+  },
+  {
+   "row": 59,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "time": 432,
+   "slot": 10,
+   "hold": 0.0,
+   "lines": [
+    "r59_narrator"
+   ]
+  },
+  {
+   "row": 60,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "time": 442,
+   "slot": 6,
+   "hold": 0.0,
+   "lines": [
+    "r60_narrator"
+   ]
+  },
+  {
+   "row": 61,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "time": 448,
+   "slot": 6,
+   "hold": 0.0,
+   "lines": [
+    "r61_narrator"
+   ]
+  },
+  {
+   "row": 62,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "time": 454,
+   "slot": 6,
+   "hold": 0.0,
+   "lines": [
+    "r62_narrator"
+   ]
+  },
+  {
+   "row": 63,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "time": 460,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": [
+    "r63_judge",
+    "r63_peruggia"
+   ]
+  },
+  {
+   "row": 64,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "time": 468,
+   "slot": 8,
+   "hold": 0.0,
+   "lines": [
+    "r64_prosecutor"
+   ]
+  },
+  {
+   "row": 65,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "time": 476,
+   "slot": 14,
+   "hold": 0.0,
+   "lines": [
+    "r65_judge",
+    "r65_peruggia",
+    "r65_prosecutor",
+    "r65_peruggiab",
+    "r65_peruggia2"
+   ]
+  },
+  {
+   "row": 66,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "time": 490,
+   "slot": 5,
+   "hold": 0.0,
+   "lines": [
+    "r66_lawyer"
+   ]
+  },
+  {
+   "row": 67,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "time": 495,
+   "slot": 13,
+   "hold": 1.5,
+   "lines": [
+    "r67_narrator",
+    "r67_narrator2"
+   ]
+  },
+  {
+   "row": 68,
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "time": 508,
+   "slot": 12,
+   "hold": 0.0,
+   "lines": [
+    "r68_narrator"
+   ]
+  },
+  {
+   "row": 69,
+   "act": "PAYOFF",
+   "time": 520,
+   "slot": 13,
+   "hold": 0.0,
+   "lines": [
+    "r69_narrator"
+   ]
+  },
+  {
+   "row": 70,
+   "act": "PAYOFF",
+   "time": 533,
+   "slot": 12,
+   "hold": 0.0,
+   "lines": [
+    "r70_narrator"
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "r04_plumber",
+   "row": 4,
+   "speaker": "plumber",
+   "text": "Lost your knob?",
+   "tts": "Lost your knob?",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r04_peruggia",
+   "row": 4,
+   "speaker": "peruggia",
+   "text": "...It fell off.",
+   "tts": "...It fell off.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r05_plumber",
+   "row": 5,
+   "speaker": "plumber",
+   "text": "There you go.",
+   "tts": "There you go.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r07_narrator",
+   "row": 7,
+   "speaker": "narrator",
+   "text": "That man had just stolen the Mona Lisa.",
+   "tts": "That man had just stolen the Mona Lisa.",
+   "pause_after": 0.4
+  },
+  {
+   "id": "r07_narrator2",
+   "row": 7,
+   "speaker": "narrator",
+   "text": "The plumber held the door.",
+   "tts": "The plumber held the door.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r08_guard",
+   "row": 8,
+   "speaker": "guard",
+   "text": "Photographers.",
+   "tts": "Photographers.",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r08_narrator",
+   "row": 8,
+   "speaker": "narrator",
+   "text": "And nobody noticed she was gone... for more than a day.",
+   "tts": "And nobody noticed she was gone... for more than a day.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r09_narrator",
+   "row": 9,
+   "speaker": "narrator",
+   "text": "This is the clumsiest perfect crime in history. And the strangest question: why do it? Hero? Thief? Or a man who just wanted to get rich?",
+   "tts": "This is the clumsiest perfect crime in history. And the strangest question: why do it? Hero? Thief? Or a man who just wanted to get rich?",
+   "pause_after": 0.4
+  },
+  {
+   "id": "r09_narrator2",
+   "row": 9,
+   "speaker": "narrator",
+   "text": "Hold that thought.",
+   "tts": "Hold that thought.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r10_narrator",
+   "row": 10,
+   "speaker": "narrator",
+   "text": "Meet Vincenzo Peruggia. Italian, five foot three, house painter in Paris.",
+   "tts": "Meet Vincenzo Peruggia. Italian, five foot three, house painter in Paris.",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r10_coworker",
+   "row": 10,
+   "speaker": "coworker",
+   "text": "Oi! Macaroni!",
+   "tts": "Oi! Macaroni!",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r11_peruggia",
+   "row": 11,
+   "speaker": "peruggia",
+   "text": "The best paintings? Italian.",
+   "tts": "The best paintings? Italian.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r12_narrator",
+   "row": 12,
+   "speaker": "narrator",
+   "text": "He'd even worked at the Louvre, on its new glass cases. Which meant he knew a few things.",
+   "tts": "He'd even worked at the Louvre, on its new glass cases. Which meant he knew a few things.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r13_narrator",
+   "row": 13,
+   "speaker": "narrator",
+   "text": "Mondays, the museum was closed. Inside: only staff, in white smocks. In 1911, a white smock was a hi-vis vest. Put one on, and nobody asks. The paintings hung on four hooks. And the photographers took them away whenever they liked.",
+   "tts": "Mondays, the museum was closed. Inside: only staff, in white smocks. In nineteen eleven, a white smock was a high-viz vest. Put one on, and nobody asks. The paintings hung on four hooks. And the photographers took them away whenever they liked.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r14_narrator",
+   "row": 14,
+   "speaker": "narrator",
+   "text": "One official, the story goes, put it like this:",
+   "tts": "One official, the story goes, put it like this:",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r14_official",
+   "row": 14,
+   "speaker": "official",
+   "text": "Steal from the Louvre? You might as well steal the towers of Notre-Dame!",
+   "tts": "Steal from the Louvre? You might as well steal the towers of Notre-Dame!",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r15_narrator",
+   "row": 15,
+   "speaker": "narrator",
+   "text": "Sunday, the twentieth of August, 1911. The story goes he hid in a storage closet overnight.",
+   "tts": "Sunday, the twentieth of August, nineteen eleven. The story goes he hid in a storage closet overnight.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r18_narrator",
+   "row": 18,
+   "speaker": "narrator",
+   "text": "She was heavier than she looked.",
+   "tts": "She was heavier than she looked.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r20_narrator",
+   "row": 20,
+   "speaker": "narrator",
+   "text": "One last door. Locked.",
+   "tts": "One last door. Locked.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "r20_narrator2",
+   "row": 20,
+   "speaker": "narrator",
+   "text": "...You know who opened it.",
+   "tts": "...You know who opened it.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r21_narrator",
+   "row": 21,
+   "speaker": "narrator",
+   "text": "The doorknob ended up in a ditch. And the guard at the exit? The story goes he'd popped off to fetch a bucket of water.",
+   "tts": "The doorknob ended up in a ditch. And the guard at the exit? The story goes he'd popped off to fetch a bucket of water.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r23_chief",
+   "row": 23,
+   "speaker": "chief",
+   "text": "Ha! The bosses have taken her away. They think WE'D steal her!",
+   "tts": "Ha! The bosses have taken her away. They think WE'D steal her!",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r24_narrator",
+   "row": 24,
+   "speaker": "narrator",
+   "text": "Monday passed. Nobody asked.",
+   "tts": "Monday passed. Nobody asked.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r25_beroud",
+   "row": 25,
+   "speaker": "beroud",
+   "text": "Where is she?",
+   "tts": "Where is she?",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r25_guard",
+   "row": 25,
+   "speaker": "guard",
+   "text": "Photographers.",
+   "tts": "Photographers.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r26_guard",
+   "row": 26,
+   "speaker": "guard",
+   "text": "...They don't have her.",
+   "tts": "...They don't have her.",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r26_narrator",
+   "row": 26,
+   "speaker": "narrator",
+   "text": "The Mona Lisa was gone.",
+   "tts": "The Mona Lisa was gone.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r27_narrator",
+   "row": 27,
+   "speaker": "narrator",
+   "text": "France lost its mind. The Louvre shut for a week. Sixty detectives. The borders checked. Ships searched, all the way to New York. Newspapers offered huge rewards.",
+   "tts": "France lost its mind. The Louvre shut for a week. Sixty detectives. The borders checked. Ships searched, all the way to New York. Newspapers offered huge rewards.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r28_newsboy",
+   "row": 28,
+   "speaker": "newsboy",
+   "text": "What audacious criminal, what maniac collector, what insane lover, has committed this abduction?!",
+   "tts": "What audacious criminal, what maniac collector, what insane lover, has committed this abduction?!",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r29_narrator",
+   "row": 29,
+   "speaker": "narrator",
+   "text": "And the police had a clue: a fingerprint on the glass. The great Alphonse Bertillon himself was on the case.",
+   "tts": "And the police had a clue: a fingerprint on the glass. The great Alphonse Bertillon himself was on the case.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r30_narrator",
+   "row": 30,
+   "speaker": "narrator",
+   "text": "They fingerprinted the staff. No match. The story goes Peruggia's prints were already in police files, from an old arrest. Nobody found them.",
+   "tts": "They fingerprinted the staff. No match. The story goes Peruggia's prints were already in police files, from an old arrest. Nobody found them.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r31_narrator",
+   "row": 31,
+   "speaker": "narrator",
+   "text": "Paris had theories. An American millionaire! A German plot!",
+   "tts": "Paris had theories. An American millionaire! A German plot!",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r32_sure",
+   "row": 32,
+   "speaker": "sure",
+   "text": "Obviously a criminal mastermind. Monocle. Yacht. Secret gallery.",
+   "tts": "Obviously a criminal mastermind. Monocle. Yacht. Secret gallery.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r33_narrator",
+   "row": 33,
+   "speaker": "narrator",
+   "text": "One room. Rue de l'Hôpital Saint-Louis.",
+   "tts": "One room. Rue de l'Hôpital Saint-Louis.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r34_narrator",
+   "row": 34,
+   "speaker": "narrator",
+   "text": "But the police did arrest someone: the poet Guillaume Apollinaire.",
+   "tts": "But the police did arrest someone: the poet Guillaume Apollinaire.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r35_narrator",
+   "row": 35,
+   "speaker": "narrator",
+   "text": "Years earlier, his secretary had stolen little stone heads from the Louvre, and sold some to his friend... Pablo Picasso.",
+   "tts": "Years earlier, his secretary had stolen little stone heads from the Louvre, and sold some to his friend... Pablo Picasso.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r36_narrator",
+   "row": 36,
+   "speaker": "narrator",
+   "text": "The story goes the two friends dragged the statues to the river at midnight... and couldn't bring themselves to throw them in.",
+   "tts": "The story goes the two friends dragged the statues to the river at midnight... and couldn't bring themselves to throw them in.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r37_magistrate",
+   "row": 37,
+   "speaker": "magistrate",
+   "text": "Monsieur Picasso. Do you know this man?",
+   "tts": "Monsieur Picasso. Do you know this man?",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r37_picasso",
+   "row": 37,
+   "speaker": "picasso",
+   "text": "I have never seen this man.",
+   "tts": "I have never seen this man.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r38_narrator",
+   "row": 38,
+   "speaker": "narrator",
+   "text": "Both were cleared. Neither had anything to do with the Mona Lisa.",
+   "tts": "Both were cleared. Neither had anything to do with the Mona Lisa.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r39_narrator",
+   "row": 39,
+   "speaker": "narrator",
+   "text": "Meanwhile, Paris queued up... to look at the empty wall. People left flowers. Franz Kafka came to see the nothing.",
+   "tts": "Meanwhile, Paris queued up... to look at the empty wall. People left flowers. Franz Kafka came to see the nothing.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r40_narrator",
+   "row": 40,
+   "speaker": "narrator",
+   "text": "Then the police knocked on Peruggia's door. His name was on the glass company's list.",
+   "tts": "Then the police knocked on Peruggia's door. His name was on the glass company's list.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r41_detective",
+   "row": 41,
+   "speaker": "detective",
+   "text": "Where were you on Monday morning?",
+   "tts": "Where were you on Monday morning?",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r41_peruggia",
+   "row": 41,
+   "speaker": "peruggia",
+   "text": "Working. Another job.",
+   "tts": "Working. Another job.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r42_narrator",
+   "row": 42,
+   "speaker": "narrator",
+   "text": "They believed him.",
+   "tts": "They believed him.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r43_narrator",
+   "row": 43,
+   "speaker": "narrator",
+   "text": "That Christmas he wrote to his father.",
+   "tts": "That Christmas he wrote to his father.",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r43_peruggia",
+   "row": 43,
+   "speaker": "peruggia",
+   "text": "I will make my fortune... and it will arrive in one shot.",
+   "tts": "I will make my fortune... and it will arrive in one shot.",
+   "pause_after": 0.0,
+   "note": "V.O."
+  },
+  {
+   "id": "r44_narrator",
+   "row": 44,
+   "speaker": "narrator",
+   "text": "And that's when it hit him. He had the most wanted object on Earth. He couldn't show it. He couldn't sell it. He couldn't even admit he had it.",
+   "tts": "And that's when it hit him. He had the most wanted object on Earth. He couldn't show it. He couldn't sell it. He couldn't even admit he had it.",
+   "pause_after": 0.4
+  },
+  {
+   "id": "r44_narrator2",
+   "row": 44,
+   "speaker": "narrator",
+   "text": "The perfect crime had become a very expensive tablecloth.",
+   "tts": "The perfect crime had become a very expensive tablecloth.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r45_narrator",
+   "row": 45,
+   "speaker": "narrator",
+   "text": "Two years went by.",
+   "tts": "Two years went by.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r46_narrator",
+   "row": 46,
+   "speaker": "narrator",
+   "text": "The Louvre gave up, and hung a Raphael in her place.",
+   "tts": "The Louvre gave up, and hung a Raphael in her place.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r47_narrator",
+   "row": 47,
+   "speaker": "narrator",
+   "text": "He tried London. The great dealers there didn't take him seriously.",
+   "tts": "He tried London. The great dealers there didn't take him seriously.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r48_narrator",
+   "row": 48,
+   "speaker": "narrator",
+   "text": "Then he spotted an advert from an art dealer in Florence.",
+   "tts": "Then he spotted an advert from an art dealer in Florence.",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r48_peruggia",
+   "row": 48,
+   "speaker": "peruggia",
+   "text": "The stolen work of Leonardo da Vinci is in my possession. It seems to belong to Italy, since its painter was an Italian.",
+   "tts": "The stolen work of Leonardo da Vinci is in my possession. It seems to belong to Italy, since its painter was an Italian.",
+   "pause_after": 0.0,
+   "note": "V.O."
+  },
+  {
+   "id": "r49_geri",
+   "row": 49,
+   "speaker": "geri",
+   "text": "It's either a madman...",
+   "tts": "It's either a madman...",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r49_poggi",
+   "row": 49,
+   "speaker": "poggi",
+   "text": "...or the Mona Lisa.",
+   "tts": "...or the Mona Lisa.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r50_peruggia",
+   "row": 50,
+   "speaker": "peruggia",
+   "text": "It's the real one. I took it myself.",
+   "tts": "It's the real one. I took it myself.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r51_geri",
+   "row": 51,
+   "speaker": "geri",
+   "text": "And you want...?",
+   "tts": "And you want...?",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r51_peruggia",
+   "row": 51,
+   "speaker": "peruggia",
+   "text": "Five hundred thousand lire. For expenses.",
+   "tts": "Five hundred thousand lire. For expenses.",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r51_gerib",
+   "row": 51,
+   "speaker": "geri",
+   "text": "That's fine. That's not too high.",
+   "tts": "That's fine. That's not too high.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r52_narrator",
+   "row": 52,
+   "speaker": "narrator",
+   "text": "Next day: room twenty, a cheap hotel near the station.",
+   "tts": "Next day: room twenty, a cheap hotel near the station.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r54_geri",
+   "row": 54,
+   "speaker": "geri",
+   "text": "To our astonished eyes, the divine Mona Lisa appeared, intact and marvellously preserved.",
+   "tts": "To our astonished eyes, the divine Mona Lisa appeared, intact and marvellously preserved.",
+   "pause_after": 0.25,
+   "note": "V.O."
+  },
+  {
+   "id": "r54_narrator",
+   "row": 54,
+   "speaker": "narrator",
+   "text": "Geri said Peruggia smiled... as if he'd painted it himself.",
+   "tts": "Geri said Peruggia smiled... as if he'd painted it himself.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r55_poggi",
+   "row": 55,
+   "speaker": "poggi",
+   "text": "We'll need to take her to the museum. For tests.",
+   "tts": "We'll need to take her to the museum. For tests.",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r55_geri",
+   "row": 55,
+   "speaker": "geri",
+   "text": "And may I say: what a patriot.",
+   "tts": "And may I say: what a patriot.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r56_clerk",
+   "row": 56,
+   "speaker": "clerk",
+   "text": "Excuse me! Where are you going with that? Is that hotel property?",
+   "tts": "Excuse me! Where are you going with that? Is that hotel property?",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r57_narrator",
+   "row": 57,
+   "speaker": "narrator",
+   "text": "At the Uffizi, Poggi checked the tiny cracks in the paint against the Louvre's photographs. A perfect match.",
+   "tts": "At the Uffizi, Poggi checked the tiny cracks in the paint against the Louvre's photographs. A perfect match.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r58_peruggia",
+   "row": 58,
+   "speaker": "peruggia",
+   "text": "...Me?",
+   "tts": "...Me?",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r59_narrator",
+   "row": 59,
+   "speaker": "narrator",
+   "text": "Italy gave her back. On the fourth of January, 1914, she returned to the very same wall...",
+   "tts": "Italy gave her back. On the fourth of January, nineteen fourteen, she returned to the very same wall...",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r60_narrator",
+   "row": 60,
+   "speaker": "narrator",
+   "text": "...and more than a hundred thousand people came in two days to see her.",
+   "tts": "...and more than a hundred thousand people came in two days to see her.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r61_narrator",
+   "row": 61,
+   "speaker": "narrator",
+   "text": "The theft had turned a celebrated painting into a global celebrity.",
+   "tts": "The theft had turned a celebrated painting into a global celebrity.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r62_narrator",
+   "row": 62,
+   "speaker": "narrator",
+   "text": "June 1914. The trial.",
+   "tts": "June nineteen fourteen. The trial.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r63_judge",
+   "row": 63,
+   "speaker": "judge",
+   "text": "Why did you take it?",
+   "tts": "Why did you take it?",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r63_peruggia",
+   "row": 63,
+   "speaker": "peruggia",
+   "text": "For Italy! I saw it in a book: carts full of paintings, leaving Italy for France!",
+   "tts": "For Italy! I saw it in a book: carts full of paintings, leaving Italy for France!",
+   "pause_after": 0.0,
+   "note": "hand on heart"
+  },
+  {
+   "id": "r64_prosecutor",
+   "row": 64,
+   "speaker": "prosecutor",
+   "text": "Leonardo brought it to France himself. King Francis the First bought it. Four hundred years ago.",
+   "tts": "Leonardo brought it to France himself. King Francis the First bought it. Four hundred years ago.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r65_judge",
+   "row": 65,
+   "speaker": "judge",
+   "text": "And the money?",
+   "tts": "And the money?",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r65_peruggia",
+   "row": 65,
+   "speaker": "peruggia",
+   "text": "No, sir! I never acted with that in mind!",
+   "tts": "No, sir! I never acted with that in mind!",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r65_prosecutor",
+   "row": 65,
+   "speaker": "prosecutor",
+   "text": "Then why offer it to the English, in London?",
+   "tts": "Then why offer it to the English, in London?",
+   "pause_after": 0.25
+  },
+  {
+   "id": "r65_peruggiab",
+   "row": 65,
+   "speaker": "peruggia",
+   "text": "Me? Sell the Mona Lisa to the English? Who says so? It's false!",
+   "tts": "Me? Sell the Mona Lisa to the English? Who says so? It's false!",
+   "pause_after": 0.4
+  },
+  {
+   "id": "r65_peruggia2",
+   "row": 65,
+   "speaker": "peruggia",
+   "text": "...Duveen didn't take me seriously.",
+   "tts": "...Duveen didn't take me seriously.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r66_lawyer",
+   "row": 66,
+   "speaker": "lawyer",
+   "text": "There is nobody who desires the condemnation of the accused!",
+   "tts": "There is nobody who desires the condemnation of the accused!",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r67_narrator",
+   "row": 67,
+   "speaker": "narrator",
+   "text": "So which was he? To Florence, he wrote about Italy. To his father, about a fortune. He asked for half a million lire... and called it expenses.",
+   "tts": "So which was he? To Florence, he wrote about Italy. To his father, about a fortune. He asked for half a million lire... and called it expenses.",
+   "pause_after": 0.4
+  },
+  {
+   "id": "r67_narrator2",
+   "row": 67,
+   "speaker": "narrator",
+   "text": "You decide.",
+   "tts": "You decide.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r68_narrator",
+   "row": 68,
+   "speaker": "narrator",
+   "text": "A year and fifteen days. On appeal, about seven months, and he'd already served it. He walked out almost straight away.",
+   "tts": "A year and fifteen days. On appeal, about seven months, and he'd already served it. He walked out almost straight away.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r69_narrator",
+   "row": 69,
+   "speaker": "narrator",
+   "text": "He went back to his old hotel. It had been renamed... after her. The story goes the staff didn't want a convicted thief, until his lawyers vouched for him.",
+   "tts": "He went back to his old hotel. It had been renamed... after her. The story goes the staff didn't want a convicted thief, until his lawyers vouched for him.",
+   "pause_after": 0.0
+  },
+  {
+   "id": "r70_narrator",
+   "row": 70,
+   "speaker": "narrator",
+   "text": "Patriot, thief, or a man who wanted to get rich? Either way, he helped make her the most famous face in the world... and the hotel named after her didn't want him.",
+   "tts": "Patriot, thief, or a man who wanted to get rich? Either way, he helped make her the most famous face in the world... and the hotel named after her didn't want him.",
+   "pause_after": 0.0
+  }
+ ]
+}

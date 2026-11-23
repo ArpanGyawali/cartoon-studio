@@ -23,7 +23,34 @@ KOKORO_ENGLISH = ("af_", "am_", "bf_", "bm_")
 # Kokoro v1.0 Hindi voices (Case #004 Son/Mum). Their refs are rendered with the ENGLISH G2P (--lang a|b):
 # the Hindi voice embedding speaking English text. Added 2026-11-20 (episodes/004-delete-for-me/voice/VOICE.md).
 KOKORO_HINDI = ("hf_", "hm_")
-ROLES = ("sure", "narrator", "proof", "son", "mum", "boy", "girl", "dave")  # boy/girl: Sketch #006 (2026-11-20); dave: #005 (2026-11-21)
+# Kokoro v1.0 Italian / French / Spanish voices (Film F01 table read, 2026-11-23): same rule as Hindi, English G2P only.
+KOKORO_ACCENT = KOKORO_HINDI + ("if_", "im_", "ff_", "ef_", "em_")
+ROLES = ("sure", "narrator", "proof", "son", "mum", "boy", "girl", "dave",  # boy/girl: Sketch #006 (2026-11-20); dave: #005 (2026-11-21)
+         # Film F01 (Mona Lisa) speaking parts, 2026-11-23
+         "peruggia", "geri", "poggi", "judge", "prosecutor", "lawyer", "clerk", "plumber", "guard", "chief", "beroud",
+         "official", "newsboy", "detective", "magistrate", "coworker", "picasso")
+_VOICE = r"(?:af|am|bf|bm|hf|hm|if|im|ff|ef|em)_[a-z]+"
+# A ref is one Kokoro voice (ref_<role>_am_puck.wav) or a weighted blend of 2-3 voices whose style vectors are mixed
+# before synthesis (ref_<role>_mix_im_nicola60_am_adam40.wav; weights in percent, summing to 100). Blends: 2026-11-23.
+REF_NAME = re.compile(rf"ref_({'|'.join(ROLES)})_({_VOICE}|mix(?:_{_VOICE}\d{{1,3}}){{2,3}})\.wav")
+
+
+def parse_voice(spec):
+    """'am_puck' -> [('am_puck', 1.0)]; 'im_nicola:60,am_adam:40' -> [('im_nicola', .6), ('am_adam', .4)]. Returns
+    (parts, file tag). Every part must be a known Kokoro prefix; blend weights are whole percents summing to 100."""
+    parts = []
+    for item in spec.split(","):
+        v, _, w = item.strip().partition(":")
+        if not re.fullmatch(_VOICE, v):
+            die(f"{v!r} is not a Kokoro voice id")
+        parts.append((v, int(w) if w else 100))
+    if len(parts) == 1:
+        if parts[0][1] != 100:
+            die("a single voice takes no weight")
+        return [(parts[0][0], 1.0)], parts[0][0]
+    if not 2 <= len(parts) <= 3 or sum(w for _, w in parts) != 100 or len({v for v, _ in parts}) != len(parts):
+        die(f"blend {spec!r}: 2-3 distinct voices with integer percent weights summing to 100")
+    return [(v, w / 100) for v, w in parts], "mix_" + "_".join(f"{v}{w}" for v, w in parts)
 
 
 def die(msg, code=2):
@@ -52,8 +79,8 @@ def verify_ref(ref):
     p = Path(ref).resolve()
     if p.parent != REFS_DIR:
         die(f"ref {p} is not inside {REFS_DIR}")
-    if not re.fullmatch(r"ref_(sure|narrator|proof|son|mum|boy|girl|dave)_(af|am|bf|bm|hf|hm)_[a-z]+\.wav", p.name):
-        die(f"ref name {p.name} is not ref_<role>_<kokoro voice>.wav")
+    if not REF_NAME.fullmatch(p.name):
+        die(f"ref name {p.name} is not ref_<role>_<kokoro voice or mix_...>.wav")
     if not p.is_file():
         die(f"ref {p} does not exist")
     entry = load_manifest().get(p.name)
@@ -68,23 +95,33 @@ def verify_ref(ref):
 def cmd_ref(a):
     import numpy as np, soundfile as sf
     from kokoro import KPipeline
-    lang = a.lang or a.voice[0]
-    if a.voice.startswith(KOKORO_HINDI):
-        if lang not in ("a", "b"):
-            die(f"{a.voice}: Hindi voices are only used with the English G2P (--lang a or b)")
-    elif not a.voice.startswith(KOKORO_ENGLISH):
-        die(f"{a.voice} is not a Kokoro English voice")
+    blend, tag = parse_voice(a.voice)
+    lang = a.lang or blend[0][0][0]
+    for v, _ in blend:
+        if v.startswith(KOKORO_ACCENT):
+            if lang not in ("a", "b"):
+                die(f"{v}: Hindi/Italian/French/Spanish voices are only used with the English G2P (--lang a or b)")
+        elif not v.startswith(KOKORO_ENGLISH):
+            die(f"{v} is not a Kokoro English or accent voice")
+    if len(blend) > 1 and lang not in ("a", "b"):
+        die("blends are only rendered with the English G2P (--lang a or b)")
     REFS_DIR.mkdir(parents=True, exist_ok=True)
-    out = REFS_DIR / f"ref_{a.role}_{a.voice}.wav"
+    out = REFS_DIR / f"ref_{a.role}_{tag}.wav"
+    if not REF_NAME.fullmatch(out.name):
+        die(f"bad ref name {out.name}")
     pipe = KPipeline(lang_code=lang, repo_id="hexgrad/Kokoro-82M", device="cpu")
+    if len(blend) == 1:
+        voice = blend[0][0]
+    else:  # weighted mix of the voices' style tensors (Kokoro's own "a,b" form only does equal weights)
+        voice = sum(w * pipe.load_single_voice(v) for v, w in blend)
     parts = []
-    for _, _, audio in pipe(a.text, voice=a.voice, speed=a.speed):
+    for _, _, audio in pipe(a.text, voice=voice, speed=a.speed):
         parts += [audio.numpy() if hasattr(audio, "numpy") else np.asarray(audio), np.zeros(int(0.25 * SR), dtype=np.float32)]
     y = np.concatenate(parts).astype(np.float32)
     y = 0.89 * y / max(1e-6, float(np.abs(y).max()))
     sf.write(out, y, SR, subtype="PCM_16")
     man = load_manifest()
-    man[out.name] = dict(engine="kokoro", model="hexgrad/Kokoro-82M", voice=a.voice, lang=lang, speed=a.speed,
+    man[out.name] = dict(engine="kokoro", model="hexgrad/Kokoro-82M", voice=tag if len(blend) == 1 else a.voice, lang=lang, speed=a.speed,
                          role=a.role, text=a.text, seconds=round(len(y) / SR, 2), sha256=sha256(out),
                          created=time.strftime("%Y-%m-%dT%H:%M:%S"))
     MANIFEST.write_text(json.dumps(man, indent=1))
@@ -194,8 +231,8 @@ def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
     r = sp.add_parser("ref"); r.add_argument("--role", choices=list(ROLES), required=True)
-    r.add_argument("--voice", required=True); r.add_argument("--text", required=True); r.add_argument("--speed", type=float, default=1.0)
-    r.add_argument("--lang", choices=["a", "b"], default=None, help="Kokoro G2P (default: the voice's own; required a|b for hf_/hm_ voices)")
+    r.add_argument("--voice", required=True, help="one Kokoro voice, or a blend 'im_nicola:60,am_adam:40'"); r.add_argument("--text", required=True); r.add_argument("--speed", type=float, default=1.0)
+    r.add_argument("--lang", choices=["a", "b"], default=None, help="Kokoro G2P (default: the voice's own; required a|b for hf_/hm_/if_/im_/ff_/ef_/em_ voices and blends)")
     c = sp.add_parser("check-ref"); c.add_argument("ref")
     l = sp.add_parser("line")
     for k, d in [("--ref", None), ("--text", None), ("--out", None)]:
