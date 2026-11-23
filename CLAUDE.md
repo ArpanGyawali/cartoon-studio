@@ -70,11 +70,13 @@ Before any reel, read `docs/production-playbook.md` (sections 1b and 1c first: t
 - "Set up this channel": run the setup-channel skill.
 - "Make the next reel" or "make case R01": run the per-reel workflow above for that backlog id, pausing for joke approval after beat-sheet.
 - "Weekly report": run the weekly-report skill.
+- "Start the <story> film" or "next film": run the film skill (long-form pipeline, films/FNN-slug/).
 
 ## Repo layout
 - `brand/` cast, style tokens, sound credits
 - `backlog/stories.csv` story backlog
 - `episodes/NNN-slug/` one folder per reel (copy `_template`)
+- `films/FNN-slug/` one folder per long-form film (copy `films/_template`)
 - `remotion/` the Remotion project (components, rigs, sets, compositions)
 - `analytics/log.csv` one row per reel
 - `renders/` output (gitignored)

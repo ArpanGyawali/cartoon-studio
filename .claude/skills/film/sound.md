@@ -1,0 +1,22 @@
+# Stage 8: score, sound effects, mid-rolls
+
+## Music
+- CC0 or purchased only (CLAUDE.md). Use a library that whitelists the channel against Content ID; record the licence, the track, and the whitelist status in brand/sound-credits.md before film one.
+- A cue sheet in `films/FNN/sound.md`: one row per cue with in/out time, act, mood (heist, sneaky, chase, pompous, sad-funny, triumphant) and why. Change the musical colour at each act turn; this is also a pattern interrupt.
+- Music drops out completely for a beat before big reveals and punchlines, then returns.
+- Duck music under every line and under key SFX (1-2 s). Dialogue is always on top.
+
+## SFX timing (frames at 30 fps; A/B at -3/0/+3 when unsure)
+- Impact: +2 to +5 frames after the visual contact.
+- Build-up gags (wind-up, creak): start -10 to -30 frames before the payoff.
+- Realisation (a character getting it): +20 to +40 frames.
+- Awkward silence: 60+ frames of nothing.
+- One good sound per main gag; impact over quantity. Signature three (stamp thud, cat chirp, wrong buzz) only where the cast is on screen. Remotion meme stingers allowed per CLAUDE.md, logged, max a handful per film.
+- Captions must not reveal a punch word before it is spoken.
+
+## Voices
+- Pronunciation list per film (names and foreign words, e.g. Peruggia, Louvre, Apollinaire, Uffizi) checked in the table read and the rough cut.
+- Mix for phone and laptop speakers: dialogue clear first; master to about -14 LUFS integrated, true peak ≤ -1 dBTP.
+
+## Mid-rolls
+- Place by hand in YouTube Studio at the marked cliffhanger points: 2-3 for 9 minutes, ≥ 2 min apart, none before 2:00, never inside a joke or during a held punchline. Note the exact timecodes in PUBLISH.md.
