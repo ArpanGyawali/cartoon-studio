@@ -1,3 +1,4 @@
+import { F01ThumbA, F01ThumbB } from "./films/F01/Thumbs";
 import { Composition, Folder, Still } from "remotion";
 import { KitPreview } from "./compositions/KitPreview";
 import { Silhouette } from "./compositions/Silhouette";
@@ -144,6 +145,8 @@ export const RemotionRoot: React.FC = () => {
         {/* storyboard: frame N = films/F01/storyboard.json frames[N] (SB01-SB49, T1, T2); render-f01-storyboard.sh */}
         <Composition id="F01Storyboard" component={F01Storyboard} durationInFrames={F01_STORYBOARD_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ badge: true }} />
         {/* rough cut / animatic (stage 6): timing from roughcut/timing.ts (generated); scripts/render-f01-roughcut.sh */}
+        <Still id="F01ThumbA" component={F01ThumbA} width={1920} height={1080} />
+        <Still id="F01ThumbB" component={F01ThumbB} width={1920} height={1080} />
         <Composition id="F01RoughCut" component={F01RoughCut} durationInFrames={F01_ROUGHCUT_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ review: true }} />
         {/* animation foundations demo + act template (rows 3-6, cold-open door gag): films/F01/anim/ActTemplate.tsx */}
         <Composition id="F01AnimDemo" component={F01AnimDemo} durationInFrames={F01_ANIM_DEMO_FRAMES} fps={30} width={1920} height={1080} />

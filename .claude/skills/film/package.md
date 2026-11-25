@@ -11,7 +11,7 @@ Long-form lives on clicks from Home and Suggested. If we can't write a title and
    - One emphasised word in capitals is allowed ("The Plumber Who HELPED Steal the Mona Lisa"), at most one per title. Our own templates only: don't reuse another channel's title formulas word for word.
 2. **3 thumbnail concepts** designed as a PAIR with the title: the thumbnail shows, the title says something different (never repeat the title's words in the thumbnail).
    - One big face caricature with a strong held expression + one absurd object, 3 elements max, one saturated background colour, a strong silhouette.
-   - ≤ 3 words of text, or none. Reads at 160 px wide. Channel palette, high contrast, rule of thirds.
+   - ≤ 3 words of text, or none. Reads at 160 px wide. The thing the title names (F01: the Mona Lisa) must be a big recognisable face or object; check at 360, 168 and 120 px wide. Size must not break the story of the picture: a thief HIDES the thing (on the far side, his body between it and the other person), never holds it up like showing it. Render and check with `scripts/film-thumbs.sh`. Channel palette, high contrast, rule of thirds.
    - Mr. Sure only if his face is the funniest option.
 3. **The first 30 seconds check**: write the cold open's first line and first image next to each pair. The opening must feel like it continues the thumbnail (viewers leave in seconds when it doesn't).
 4. **Description draft**: two sentences, "dramatised" note, sources list, chapter markers only if they don't spoil the twists (default: none).

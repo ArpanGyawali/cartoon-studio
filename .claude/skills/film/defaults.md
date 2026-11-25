@@ -1,6 +1,6 @@
 # Film defaults: what F01 (Mona Lisa) already decided
 
-Start every film from these. They are settled: don't re-ask or re-research them. Follow them, and raise one only if this film's story truly needs something else. They win over the other stage files where they differ; CLAUDE.md wins over this file. Finished example: film v6 (`films/F01-mona-lisa/`, `remotion/src/films/F01/`).
+Start every film from these. They are settled: don't re-ask or re-research them. Follow them, and raise one only if this film's story truly needs something else. They win over the other stage files where they differ; CLAUDE.md wins over this file. Finished example: film v7 (`films/F01-mona-lisa/`, `remotion/src/films/F01/`).
 
 ## Why F01 took so long, and the order that fixes it
 Most of F01's extra time was late changes: each one re-voiced, re-timed and re-rendered acts. So decide these on paper, BEFORE voices:
@@ -70,6 +70,7 @@ Give each silent sign or ballot one small SFX.
 | Stills of chosen frames, one sheet | `scripts/slurm.sh --cpus 8 -- 'FILM=F02 scripts/film-stills.sh 9640 18500'` |
 | Render (only changed acts) | `FILM=F02 REUSE=<old scratch dir> ONLY="3 4" scripts/queue-film.sh all v2dry now 16 48G 01:30:00` |
 | Music + final master | `scripts/slurm.sh -- 'FILM=F02 scripts/film-master.sh <scratch dir> v2'` |
+| Word-time check + subtitles (run before every render and before upload) | `python3 scripts/film-srt.py F02 ../films/F02-slug/captions-en.srt` (F01 v6 had one line with broken word times, so its captions were out of sync; fix pattern: `v18.py`) |
 | QA numbers + frame sheet | `scripts/slurm.sh -- 'FILM=F02 scripts/film-qa.sh v2 100 5000'` |
 - `ONLY` uses act indices 0-5 (cold open, acts 1-4, payoff). When an act's length changes, re-render every act after it whose code uses global frames: all later acts. Reused acts are symlinks: never delete an old scratch dir that a newer one points to.
 - Anchor everything to rows, lines and words, never to absolute seconds, so re-timing is free.
@@ -79,4 +80,4 @@ Give each silent sign or ballot one small SFX.
 Main session only; no parallel or resumed agents. One act at a time. Review with one contact sheet per change, not many single images. Let Slurm run long work. Batch the creator's feedback into one revision. Commit at each approved gate (ask first unless told; no Claude trailer; never include #006 leftovers or renders).
 
 ## Finish line
-Film QA (loudness -14 LUFS, peak <= -1 dBFS, no freezes) -> PUBLISH.md (title, description with "dramatised" + AI-voice note + sources, pinned comment, ad points, end-screen positions and times) -> creator watches once -> commit.
+Film QA (loudness -14 LUFS, peak <= -1 dBFS, no freezes) -> PUBLISH.md (copy F01's; final thumbnails are `F01/Thumbs.tsx` stills; title, description with "dramatised" + AI-voice note + sources, pinned comment, ad points, end-screen positions and times) -> creator watches once -> commit.
