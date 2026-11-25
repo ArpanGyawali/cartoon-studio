@@ -1,6 +1,6 @@
 # Film FNN: <title>
 
-Pipeline and gates: `.claude/skills/film/SKILL.md`. Files appear as each stage passes; never edit an approved version in place.
+Pipeline and gates: `.claude/skills/film/SKILL.md`; settled choices and commands: `.claude/skills/film/defaults.md`. Files appear as each stage passes; never edit an approved version in place.
 
 - story-research.md, sources.md: stage 1 (fact-check, verdict READY)
 - spine-vN.md: stage 2 (essence sentence, cast, beat list with BUT/THEREFORE, act + loop maps, tests)

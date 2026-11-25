@@ -1,5 +1,8 @@
 // Act 3, rows 45-47: two years as roommates; the uncomfortable Raphael; Duveen's advice.
 import React from "react";
+import { Sequence } from "remotion";
+import { useFilmOffset } from "../../anim/clock";
+import { sureMouth } from "../act2/kit";
 import { INK, inked } from "../../../../sketch/kit";
 import { Cam, SignText, periodFont } from "../../../../sets/f01/common";
 import { PeruggiaRoom, type RoomWindow } from "../../../../sets/f01/PeruggiaRoom";
@@ -8,7 +11,7 @@ import { SalonCarre } from "../../../../sets/f01/SalonCarre";
 import { Castiglione, MonaLisa } from "../../../../sets/f01/Paintings";
 import { bump, cut, dip, env, freeze, headTilt, lerp, nod, pop, push, punchIn, punchlineHold, ramp, shrug, shake, sweatDrop, doubleTake, tremble, wobble, A, lineOff, lineOn, rowFrom, rowTo, useFilmFrame } from "./api";
 import { ARMS, X, xp } from "../../cast/Person";
-import { COWORKER_B, DUVEEN, PERUGGIA_SHIRT, PERUGGIA_SUIT, SMOCKMAN, WORKMAN } from "../../cast/cast";
+import { SureAt, COWORKER_B, DUVEEN, PERUGGIA_SHIRT, PERUGGIA_SUIT, SMOCKMAN, WORKMAN } from "../../cast/cast";
 import { Hat } from "../../cast/costume";
 import { BrassHandle, Bundle, Cup, Finger } from "../../props";
 import { Chair, FgTable } from "../../sb/helpers";
@@ -86,6 +89,33 @@ const mlFace: Pt = [ML.x, ML.y - 0.305 * ML.w];
 
 // the subscribe sign: drops on two ropes after "Same roommate." and both of them look up at it
 export const SIGN = lineOff(NB) + 4;
+// Mr. Sure leans in to boast (slower than the sign)
+const SURE45 = "r045_sure";
+export const SIN = lineOn(SURE45) - 12;
+const SOUT = lineOff(SURE45);
+export const BOAST = SOUT;
+const SureCameo: React.FC = () => {
+  const f = useFilmFrame();
+  const off = useFilmOffset();
+  const r = (g: number) => g - SIN;
+  if (f < SIN) return null;
+  const talking = f >= lineOn(SURE45) - 2 && f < SOUT + 2;
+  return (
+    <g transform={`translate(${lerp(520, 0, ramp(f, SIN, SIN + 10, "pop"))} 0) rotate(-7 1790 1250)`}>
+      <Sequence from={SIN - off} durationInFrames={DAMP - SIN + 2} layout="none">
+        <SureAt
+          x={1760} y={1250} s={1.05} badge={false} facing={-1}
+          poseKeys={[{ at: -60, value: "tieAdjust" }, { at: r(lineOn(SURE45)) - 4, value: "catchphrase" }, { at: r(SOUT) + 3, value: "armsFolded" }]}
+          mouth={talking ? sureMouth(SURE45, f) : f >= SOUT ? "C" : "X"}
+          brows={f < SOUT ? "sure" : "smug"} eyes={f > SOUT + 2 ? "half" : "open"}
+          lookAt={{ x: f < SOUT ? 0.8 : 0.1, y: 0 }}
+          hits={[r(lineOn(SURE45)) + 2]}
+          glint={ramp(f, SOUT + 3, SOUT + 9)}
+        />
+      </Sequence>
+    </g>
+  );
+};
 const Sign: React.FC = () => {
   const f = useFilmFrame();
   if (f < SIGN) return null;
@@ -108,7 +138,7 @@ const Roommates: React.FC = () => {
   const k = ramp(f, at, at + 7, "pop");
   const ks = at === R45 ? 1 : k;
   const up = ramp(f, SIGN + 10, SIGN + 16) * (1 - ramp(f, SIGN + 34, SIGN + 40));
-  const look: Pt = [lerp(lerp(-1.2, 0, ramp(f, R45 + 10, R45 + 17)), -1.1, ramp(f, ROOMMATE, ROOMMATE + 6) * (1 - ramp(f, ROOMMATE + 12, ROOMMATE + 18))) - 0.3 * up, -1 * up];
+  const look: Pt = [lerp(lerp(-1.2, 0, ramp(f, R45 + 10, R45 + 17)), -1.1, ramp(f, ROOMMATE, ROOMMATE + 6) * (1 - ramp(f, ROOMMATE + 12, ROOMMATE + 18))) - 0.3 * up + 1.2 * ramp(f, SIN + 4, SIN + 10) * (1 - ramp(f, SOUT + 14, SOUT + 20)), -1 * up];
   const lids = lerp(0.2, 0.75, ramp(f, ROOMMATE + 12, ROOMMATE + 18));
   return (
     <Shot
@@ -122,6 +152,7 @@ const Roommates: React.FC = () => {
         cut(SAMEROOM, [965, 475, 1.3]),
         push(SAMEROOM + 1, SIGN - SAMEROOM, [985, 470, 1.36]),
         push(SIGN - 2, 12, [965, 505, 1.16], "smooth"), // room for the sign above their heads
+        push(SIN - 2, 12, [1075, 515, 1.16], "smooth"), // ...and for him
       ]}
     >
       <Chair x={PA.x} y={930} s={1.2} />
@@ -138,7 +169,8 @@ const Roommates: React.FC = () => {
           { at: SAMEROOM + 4, e: xp(X.kind, { look: [1, -0.05] }) },
           { at: ROOMMATE - 2, e: xp(X.admire, { look: [1, -0.1], mouth: "beam", tilt: -10 }), take: true },
           { at: SIGN + 10, e: xp(X.eyebrow, { look: [0.6, -1], mouth: "flat" }), take: true }, // reads it
-          { at: SIGN + 40, e: xp(X.polite, { look: [0, 0.1], mouth: "forced" }), take: true }, // ...to us
+          { at: SIN + 4, e: xp(X.eyebrow, { look: [1, 0], mouth: "flat" }), take: true }, // him again?
+          { at: SOUT + 8, e: xp(X.bored, { look: [0, 0.05], lid: 0.5 }), take: true }, // ...to us
         ]}
         arms={[
           { at: -1e9, a: { frontElbow: [110, -300], frontHand: [170, -320], backElbow: [40, -300], backHand: [120, -280] } },
@@ -150,6 +182,7 @@ const Roommates: React.FC = () => {
         between={acc === "scarf" ? <g transform="translate(6 -462)"><Scarf w={74} k={ks} /></g> : undefined}
         moves={[dip(SAMEROOM + 2, 10, { sink: 8 }), headTilt({ at: ROOMMATE, deg: -5, len: 40 })]}
       />
+      <SureCameo />
     </Shot>
   );
 };

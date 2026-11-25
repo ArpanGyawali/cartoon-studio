@@ -5,7 +5,7 @@ description: Make a long-form film (8-10 min, 1920x1080): one extraordinary true
 
 # Film pipeline ("True story. Movie treatment. Comedy delivery.")
 
-Read first: CLAUDE.md (Facts, Real people, Style), docs/production-playbook.md section 13, and memory `long-video-format`. One folder per film: `films/FNN-slug/` (copy `films/_template`). Save every revision as a new file (`script-v1.md`, `script-v1.1.md` ...); never edit an approved file in place.
+Read first: **[defaults.md](defaults.md)** (everything F01 already decided, with the commands; start from it), CLAUDE.md (Facts, Real people, Style), docs/production-playbook.md section 13, and memory `long-video-format`. One folder per film: `films/FNN-slug/` (copy `films/_template`). Save every revision as a new file (`script-v1.md`, `script-v1.1.md` ...); never edit an approved file in place.
 
 The bar: a viewer who clicked out of curiosity must not find a single place to leave. Every stage below ends at a gate. Do not start a stage until the previous gate passed and, where marked **[creator]**, the creator approved it in this conversation.
 
@@ -16,14 +16,14 @@ The bar: a viewer who clicked out of curiosity must not find a single place to l
 | 3 | Packaging | `package-vN.md` | [package.md](package.md) | a title + thumbnail we'd click **[creator]** |
 | 4 | Script + comedy pass | `script-vN.md` | [script.md](script.md) | all script checks pass **[creator]** |
 | 5 | Storyboard | `storyboard/` stills, `sets.md` | [production.md](production.md) | **[creator]** |
-| 6 | Voices + rough cut | `voice/`, rough-cut render | [roughcut.md](roughcut.md) | watched end to end, no drag **[creator]** |
+| 6 | Voices + rough cut | `voice/`, rough-cut render | [roughcut.md](roughcut.md) | watched end to end, no drag **[creator, unless told at the storyboard gate to run straight through]** |
 | 7 | Animation | Remotion `src/films/FNN/` | [production.md](production.md), scene-composer + rig-builder skills | per-act review |
 | 8 | Score, SFX, mid-rolls | `sound.md` | [sound.md](sound.md) | mix targets met |
 | 9 | QA + publish | `PUBLISH.md`, renders | render-qa skill + [package.md](package.md) | mute test, facts, safe area |
 | 10 | Review | `analytics/log.csv` row | section 13 review rule | after 24 h and 7 days |
 
 ## Who does what (CLAUDE.md orchestration)
-- Research (stage 1) and the per-act animation builds (stage 7) go to subagents; run independent acts in parallel. Verify every claim a subagent reports against the files before telling the creator.
+- Work in the main session, one act at a time (creator, 2026-11-25: five parallel act agents on F01 used up the limits). A subagent only when the creator asks; verify every claim it reports against the files.
 - The main session owns the spine, the jokes, the packaging and every message to the creator. Write the comedy yourself; a subagent may draft alternatives, never the final.
 - Renders, TTS and installs run through Slurm (`remotion/scripts/slurm.sh`), never on the login node.
 

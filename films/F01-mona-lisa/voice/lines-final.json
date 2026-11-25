@@ -512,6 +512,7 @@
    "lines": [
     "r045_narrator_a",
     "r045_narrator_b",
+    "r045_sure",
     "r045_narrator_c"
    ]
   },
@@ -866,7 +867,8 @@
    "slot": 11,
    "hold": 0.0,
    "lines": [
-    "r071_sure"
+    "r071_sure",
+    "r071_sure_b"
    ]
   }
  ],
@@ -1892,6 +1894,23 @@
    "button": true
   },
   {
+   "id": "r045_sure",
+   "row": "45",
+   "speaker": "sure",
+   "text": "I subscribed in four seconds.",
+   "tts": "I subscribed in four seconds.",
+   "note": "creator's line, 2026-11-25",
+   "pre_pause": 0.0,
+   "pause_after": 0.0,
+   "vo": false,
+   "onscreen": true,
+   "aside": false,
+   "changed": false,
+   "key": true,
+   "cls": "char",
+   "button": false
+  },
+  {
    "id": "r045_narrator_c",
    "row": "45",
    "speaker": "narrator",
@@ -2833,6 +2852,23 @@
    "text": "Case closed. It was obviously the plumber.",
    "tts": "Case closed. It was obviously the plumber.",
    "note": "end scene (engagement), creator-approved 2026-11-25",
+   "pre_pause": 0.0,
+   "pause_after": 0.0,
+   "vo": false,
+   "onscreen": true,
+   "aside": false,
+   "changed": false,
+   "key": true,
+   "cls": "char",
+   "button": false
+  },
+  {
+   "id": "r071_sure_b",
+   "row": "71",
+   "speaker": "sure",
+   "text": "Subscribe for more. I am never wrong.",
+   "tts": "Subscribe for more. I am never wrong.",
+   "note": "creator's line, 2026-11-25",
    "pre_pause": 0.0,
    "pause_after": 0.0,
    "vo": false,

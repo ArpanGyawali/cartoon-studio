@@ -7176,5 +7176,75 @@
     "end": 2.9
    }
   ]
+ },
+ "r045_sure": {
+  "duration": 1.99,
+  "words": [
+   {
+    "text": "I",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "subscribed",
+    "start": 0.24,
+    "end": 0.82
+   },
+   {
+    "text": "in",
+    "start": 0.82,
+    "end": 1.06
+   },
+   {
+    "text": "four",
+    "start": 1.06,
+    "end": 1.32
+   },
+   {
+    "text": "seconds.",
+    "start": 1.32,
+    "end": 1.72
+   }
+  ]
+ },
+ "r071_sure_b": {
+  "duration": 2.7,
+  "words": [
+   {
+    "text": "Subscribe",
+    "start": 0.0,
+    "end": 0.46
+   },
+   {
+    "text": "for",
+    "start": 0.46,
+    "end": 0.7
+   },
+   {
+    "text": "more.",
+    "start": 0.7,
+    "end": 0.88
+   },
+   {
+    "text": "I",
+    "start": 1.32,
+    "end": 1.44
+   },
+   {
+    "text": "am",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "text": "never",
+    "start": 1.6,
+    "end": 2.02
+   },
+   {
+    "text": "wrong.",
+    "start": 2.02,
+    "end": 2.42
+   }
+  ]
  }
 }

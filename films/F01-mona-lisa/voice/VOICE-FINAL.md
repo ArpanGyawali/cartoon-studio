@@ -321,3 +321,6 @@ Re-voiced with the same narrator ref, master, tempo and pitch rules as v3 (`v14.
 
 ## v6: end-scene line (2026-11-25)
 New row 71, `r071_sure` "Case closed. It was obviously the plumber." (`v16.py`, CPU; 8 seeds, pick s303, ASR word for word). `lines-final.json` has 116 lines.
+
+## v7: Mr. Sure's subscribe lines (2026-11-25, creator's wording)
+`r045_sure` "I subscribed in four seconds." (seed 101) and `r071_sure_b` "Subscribe for more. I am never wrong." (seed 101), `v17.py`; both transcribed word for word. 118 lines. Second Mr. Sure interruption in the film: creator's exception to the one-interruption rule.

@@ -20,6 +20,7 @@ const to = (cam: CamKey[], w: Who, f: 1 | -1) => (n: number) => {
 const at = (x: number, y: number, t: (n: number) => { x: number; y: number }, maxW: number, hold?: number) => (n: number) => ({ x, y, to: t(n), maxW, hold });
 
 export const BUBBLES: BubbleMap = {
+  r045_sure: { x: 1705, y: 325, maxW: 470, to: { x: 1590, y: 700 }, hold: 6 },
   r048_peruggia: { x: 1330, y: 190, maxW: 640, hold: 4 }, // V.O., above the letter
   r049_geri: at(1330, 250, to(CAM_49A, GE, 1), 560),
   r049_poggi: at(900, 190, to(CAM_49B, PO, -1), 520),

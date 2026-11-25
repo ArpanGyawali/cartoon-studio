@@ -150,11 +150,12 @@ Identity: **True story. Movie treatment. Comedy delivery.** The step-by-step pip
 - **Story gate:** 10+ developments that change what the viewer believes (a surprising fact is not a beat), 3+ major reversals, a midpoint twist, a payoff. No invented events to fill time. Minimum 8 min (mid-rolls); otherwise as long as the story needs.
 - **Shape (guide, not formula):** cold open 0-0:30 on the most absurd moment, characters, the plan, escalation, midpoint twist ~4:30-5:30, things get worse, final confrontation, ironic payoff.
 - **Packaging first:** title + thumbnail written before the script; if nobody would click, the story isn't ready. Use YouTube Test & Compare with 2-3 thumbnails.
-- **Cast:** historical characters carry the film, with synthetic voices and dramatised dialogue allowed (real quotes where they exist; invented lines must not add events or claims; "dramatised" in the description). The creator may record some voices live. Mr. Sure: at most one interruption, a setup the next shot disproves. Proof: sparing reality checks.
+- **Cast:** historical characters carry the film, with synthetic voices and dramatised dialogue allowed (real quotes where they exist; invented lines must not add events or claims; "dramatised" in the description). The creator may record some voices live. Mr. Sure: at most one interruption, a setup the next shot disproves, plus one short subscribe boast and the end scene. Proof: sparing reality checks.
 - **Comedy:** from the events and in-world animation, not narrator gags. Every script line has a visual-gag column ([[quality-bar-funny]] bar).
 - **Gates:** fact-check -> beat list -> title/thumbnail -> script (approve) -> storyboard (approve) -> **rough cut**: stills timed to the real TTS voices, watched end to end; cut wherever it drags -> animation -> sound -> render-qa.
-- **Mid-rolls:** placed by hand right after a cliffhanger, before the reveal, ~3 per 9 min; never inside a punchline.
-- **Music:** a real score (CC0 or purchased); choose a library that whitelists the channel against Content ID before film one.
+- **Mid-rolls:** only once monetized; one by hand at the midpoint cliffhanger, a second if retention holds; never inside a punchline or just before a subscribe beat (film skill, `defaults.md`).
+- **Music:** spotted CC0 music, 15-25% of the film (chosen after the F01 A/B).
+- **F01 learnings (2026-11-25):** every decision on script, engagement, music, captions, voices and workflow is in `.claude/skills/film/defaults.md`. Read it first; decide engagement rows, music cues and the tease at the script, before voices.
 - **Kit:** per-era 16:9 sets and crowd rigs plus stock types (inspector, banker, journalist, crowd), built once and reused.
 - **Shorts from the film:** 3-4 vertical reels, each re-hooked as a complete mini-story, linked to the film via the related-video link.
 - **Review after two films:** average percentage viewed >= 40% and thumbnail CTR >= 4-6%. If both films miss, change the format before film three.

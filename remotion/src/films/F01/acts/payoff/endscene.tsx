@@ -22,6 +22,7 @@ import { sureMouth } from "../act2/kit";
 export const NEXT_TEASE = "The dead man sent to fool Hitler";
 
 const S = "r071_sure";
+const SB = "r071_sure_b"; // "Subscribe for more. I am never wrong."
 export const E0 = rowFrom("71");
 const END = rowTo("71");
 const ON = lineOn(S);
@@ -35,7 +36,10 @@ const SINK = OFF + 66;
 export const TAP = OFF + 82; // the paw comes down
 const DISC = TAP + 4;
 const FLIP = TAP + 18; // the plaque turns to the next case
-const PEEK = FLIP + 92;
+const BON = lineOn(SB);
+const BOFF = lineOff(SB);
+const NEVER = A("71", { line: SB, word: "never" });
+export const PEEK = BOFF - 1; // ...and he is still there: the punchline
 
 const FRAME = { x: 1090, y: 96, w: 720, h: 405 };
 const DISC_AT = { x: 1210, y: 800, r: 104 };
@@ -155,7 +159,8 @@ const Sure: React.FC = () => {
   const r = (g: number) => g - E0;
   const talking = f >= ON - 2 && f < OFF + 2;
   const caught = f >= SEES;
-  const recover = f >= FLIP + 34;
+  const recover = f >= BON - 14;
+  const talkB = f >= BON - 2 && f < BOFF + 2;
   return (
     <Sequence from={E0 - off} durationInFrames={END - E0 + 2} layout="none">
       <SureAt
@@ -166,17 +171,19 @@ const Sure: React.FC = () => {
           { at: r(OBVIOUS) - 3, value: "point" },
           { at: r(OFF) + 4, value: "armsFolded" },
           { at: r(SEES), value: "caughtOut" },
-          { at: r(FLIP) + 34, value: "resting" },
-          { at: r(FLIP) + 60, value: "armsFolded" },
+          { at: r(BON) - 14, value: "tieAdjust" },
+          { at: r(BON) - 3, value: "catchphrase" },
+          { at: r(NEVER) - 3, value: "present" },
+          { at: r(BOFF) + 3, value: "armsFolded" },
         ]}
-        mouth={talking ? sureMouth(S, f) : f >= OFF && !caught ? "C" : recover ? "X" : caught ? "F" : "X"}
-        brows={f < ON - 3 ? "raised" : caught && !recover ? "worried" : f < OFF ? "sure" : "smug"}
-        eyes={f < ON - 3 ? "closed" : caught && !recover ? "wide" : f > OFF + 2 && !caught ? "half" : "open"}
-        lookAt={caught && !recover ? { x: 1, y: -0.1 } : recover ? { x: 0.9, y: 0.15 } : { x: 0.3, y: 0 }}
-        hits={[r(OBVIOUS), r(SEES)]}
-        curlProud={ramp(f, OBVIOUS, OBVIOUS + 8, "pop") * (1 - ramp(f, SEES, SEES + 6))}
-        glint={ramp(f, OFF + 4, OFF + 10) * (1 - ramp(f, SEES - 4, SEES))}
-        sweatAt={r(SEES) + 6}
+        mouth={talkB ? sureMouth(SB, f) : talking ? sureMouth(S, f) : f >= BOFF ? "C" : f >= OFF && !caught ? "C" : recover ? "X" : caught ? "F" : "X"}
+        brows={f < ON - 3 ? "raised" : caught && !recover ? "worried" : f < OFF || (recover && f < BOFF) ? "sure" : "smug"}
+        eyes={f < ON - 3 ? "closed" : caught && !recover ? "wide" : (f > OFF + 2 && !caught) || f > BOFF + 2 ? "half" : "open"}
+        lookAt={caught && !recover ? { x: 1, y: -0.1 } : recover ? { x: 0.35, y: 0 } : { x: 0.3, y: 0 }}
+        hits={[r(OBVIOUS), r(SEES), r(NEVER)]}
+        curlProud={ramp(f, OBVIOUS, OBVIOUS + 8, "pop") * (1 - ramp(f, SEES, SEES + 6)) + ramp(f, NEVER, NEVER + 8, "pop")}
+        glint={ramp(f, OFF + 4, OFF + 10) * (1 - ramp(f, SEES - 4, SEES)) + ramp(f, BOFF + 3, BOFF + 9)}
+        sweatAt={recover ? undefined : r(SEES) + 6}
       />
     </Sequence>
   );
@@ -195,7 +202,7 @@ const PlumberUp: React.FC = () => {
           { at: KNOB, e: xp(X.hurt, { look: [1, 0], blush: false }), take: true },
           { at: SEES + 10, e: xp(X.blank, { look: [0.9, 0], lid: 0.45 }) },
           { at: PEEK, e: xp(X.stern, { look: [0.8, -0.2] }) },
-          { at: PEEK + 34, e: xp(X.blank, { look: [0, 0], lid: 0.35 }), take: true },
+          { at: PEEK + 26, e: xp(X.blank, { look: [0, 0], lid: 0.35 }), take: true },
         ]}
         arms={[{ at: -1e9, a: ARMS.down }, { at: KNOB - 4, a: { frontElbow: [120, -330], frontHand: [150, -420], backElbow: [-46, -282], backHand: [-56, -198] }, dur: 8, ease: "pop" }]}
         frontProp={<g transform="rotate(-90) scale(1.1)"><BrassHandle /></g>}
@@ -221,7 +228,7 @@ export const EndStage: React.FC = () => (
     <Cat />
   </Shot>
 );
-export const END_BUBBLES: BubbleMap = { r071_sure: { x: 1150, y: 290, to: { x: 735, y: 585 }, maxW: 470, hold: 2 } };
+export const END_BUBBLES: BubbleMap = { r071_sure: { x: 1150, y: 290, to: { x: 735, y: 585 }, maxW: 470, hold: 2 }, r071_sure_b: { x: 745, y: 330, to: { x: 515, y: 640 }, maxW: 430, hold: 10 } };
 export const END_SFX = [
   { at: RISE, file: "sfx/whoosh.wav", gain: 0.22 },
   { at: KNOB, file: "episodes/002/sfx/tin_ping.wav", gain: 0.45 },
@@ -229,5 +236,7 @@ export const END_SFX = [
   { at: TAP, file: "episodes/002/sfx/ding.wav", gain: 0.55 },
   { at: DISC + 1, file: "sfx/pop.wav", gain: 0.4 },
   { at: FLIP, file: "episodes/003/sfx/paper_flap.wav", gain: 0.35 },
+  { at: PEEK, file: "sfx/whoosh.wav", gain: 0.18 },
+  { at: PEEK + 26, file: "episodes/002/sfx/tin_ping.wav", gain: 0.4 }, // the handle, again
 ];
 void INK;

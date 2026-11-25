@@ -362,4 +362,4 @@ Voices are synthetic: Chatterbox voice transfer from Kokoro reference voices (no
 | Wakka Wakka | Bryan Teoh | comedy | de261ef809e92732806ebd51534da59b1dda8aee9c9f8bd062c4234aa30eb10c |
 | Village Tarantella | Kevin MacLeod | world | d0daa7fdfd629e8dc2b9efcde93dbc2fb4c7cc1c05bf501f523b729582a46b06 |
 
-F01 end-scene voice: r071_sure (Mr. Sure, am_puck ref, seed 303, SMUG set, same chain as the film's other Sure lines); pipeline `films/F01-mona-lisa/voice/v16.py`.
+F01 end-scene voice: r071_sure (Mr. Sure, am_puck ref, seed 303, SMUG set, same chain as the film's other Sure lines); pipeline `films/F01-mona-lisa/voice/v16.py`. Same for r045_sure and r071_sure_b (seed 101 each; `v17.py`).

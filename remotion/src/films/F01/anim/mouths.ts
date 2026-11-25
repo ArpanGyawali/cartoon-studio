@@ -21,6 +21,7 @@ import r037_picasso from "../../../../public/films/F01/voice/r037_picasso.json";
 import r039_singers from "../../../../public/films/F01/voice/r039_singers.json";
 import r041_detective from "../../../../public/films/F01/voice/r041_detective.json";
 import r041_peruggia from "../../../../public/films/F01/voice/r041_peruggia.json";
+import r045_sure from "../../../../public/films/F01/voice/r045_sure.json";
 import r049_geri from "../../../../public/films/F01/voice/r049_geri.json";
 import r049_poggi from "../../../../public/films/F01/voice/r049_poggi.json";
 import r050_peruggia from "../../../../public/films/F01/voice/r050_peruggia.json";
@@ -42,6 +43,7 @@ import r065_peruggia_b from "../../../../public/films/F01/voice/r065_peruggia_b.
 import r065_prosecutor from "../../../../public/films/F01/voice/r065_prosecutor.json";
 import r066_lawyer from "../../../../public/films/F01/voice/r066_lawyer.json";
 import r071_sure from "../../../../public/films/F01/voice/r071_sure.json";
+import r071_sure_b from "../../../../public/films/F01/voice/r071_sure_b.json";
 
 export const MOUTHS: Record<string, RhubarbJson> = {
   "r004_peruggia": r004_peruggia as RhubarbJson,
@@ -64,6 +66,7 @@ export const MOUTHS: Record<string, RhubarbJson> = {
   "r039_singers": r039_singers as RhubarbJson,
   "r041_detective": r041_detective as RhubarbJson,
   "r041_peruggia": r041_peruggia as RhubarbJson,
+  "r045_sure": r045_sure as RhubarbJson,
   "r049_geri": r049_geri as RhubarbJson,
   "r049_poggi": r049_poggi as RhubarbJson,
   "r050_peruggia": r050_peruggia as RhubarbJson,
@@ -85,4 +88,5 @@ export const MOUTHS: Record<string, RhubarbJson> = {
   "r065_prosecutor": r065_prosecutor as RhubarbJson,
   "r066_lawyer": r066_lawyer as RhubarbJson,
   "r071_sure": r071_sure as RhubarbJson,
+  "r071_sure_b": r071_sure_b as RhubarbJson,
 };

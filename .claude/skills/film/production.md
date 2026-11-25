@@ -12,7 +12,7 @@
 
 ## Animation (stage 7)
 - Code lives in `remotion/src/films/FNN/`, one file per act (`Act1.tsx` ...), shared timing from the script table (frames from the voice files, never guessed).
-- Build acts as separate subagent tasks in parallel once the rough cut is approved; each act is reviewed as a render before the next pass.
+- Build acts one at a time in the main session (defaults.md "Credits"); check each with film-stills.sh before rendering it.
 - Expression and timing are the product: anticipation before every big take, a held expression on every punchline (30-45 frames), squash and stretch on physical gags, lip sync for every speaking face (Rhubarb), blinks, brow anticipation.
 - Build the reusable "funny moves" library as we go (freeze-of-realisation, collapse, double take, slow turn to camera, Proof knocks something off a desk) in `remotion/src/rigs/moves/`, and log each new one in docs/production-playbook.md section 12.
 - Render budget: 9 min x 30 fps = 16,200 frames. Render per act on Slurm, concatenate; keep intermediate renders out of GPFS project quota where possible (renders/ is gitignored).

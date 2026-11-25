@@ -20,7 +20,7 @@ Licence: FreePD.com, "This music is all licensed CC0 1.0 Universal" (site closed
 | 59-61 | Village Tarantella (MacLeod) | the Italian tour |
 | 71 | Comic Game Loop | end scene, after the bell |
 
-Silence on purpose: "You decide." and the ballot (one plink), the courtroom lines, rows 57-58, the closing question, the cold-open hold. Music is 17% of the film, 9-12 dB under any voice, -14.1 LUFS. Build: `f01_score.py`, then `f01_music/final.sh` (punim0406; `-aac_coder fast -b:a 320k`, the default coder had a +2.8 dB glitch at 7:12.6).
+Silence on purpose: "You decide." and the ballot (one plink), the courtroom lines, rows 57-58, the closing question, the cold-open hold. Music is 17% of the film, 9-12 dB under any voice, -14.1 LUFS. Build: `f01_score.py`, then `remotion/scripts/film-master.sh` ( `-aac_coder fast -b:a 320k`, the default coder had a +2.8 dB glitch at 7:12.6).
 
 ## sha256 of the candidates
 - 8f8ff32f7b52535ae90336c410f0cd26c8190869cb6ef4382b5fddc9b29eff53  Alls_Fair_In_Love.mp3
