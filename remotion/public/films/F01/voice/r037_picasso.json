@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/remotion/public/films/F01/voice/r037_picasso.wav",
+    "duration": 2.32
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.27, "value": "X" },
+    { "start": 0.27, "end": 0.32, "value": "F" },
+    { "start": 0.32, "end": 0.51, "value": "C" },
+    { "start": 0.51, "end": 0.59, "value": "A" },
+    { "start": 0.59, "end": 0.70, "value": "C" },
+    { "start": 0.70, "end": 0.78, "value": "A" },
+    { "start": 0.78, "end": 1.33, "value": "B" },
+    { "start": 1.33, "end": 1.61, "value": "X" },
+    { "start": 1.61, "end": 1.85, "value": "B" },
+    { "start": 1.85, "end": 1.93, "value": "A" },
+    { "start": 1.93, "end": 2.25, "value": "C" },
+    { "start": 2.25, "end": 2.32, "value": "X" }
+  ]
+}

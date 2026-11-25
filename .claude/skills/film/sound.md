@@ -20,3 +20,6 @@
 
 ## Mid-rolls
 - Place by hand in YouTube Studio at the marked cliffhanger points: 2-3 for 9 minutes, ≥ 2 min apart, none before 2:00, never inside a joke or during a held punchline. Note the exact timecodes in PUBLISH.md.
+
+## Narrator pace (creator, 2026-11-24, after F01 v1/v2)
+Varied, never even. A flat 187 wpm (v1) sounded rushed; a flat slow-down to 170 (v2) risks a drawl. Target: story lines quick (~180 wpm), a short pause (0.2-0.4 s) before each aside or punchline, the punchline itself slower and flatter (~150-160), big moments slowest. Do it per line (tempo step + pause in the timing), and prefer a fresh take over a tempo below 0.85.

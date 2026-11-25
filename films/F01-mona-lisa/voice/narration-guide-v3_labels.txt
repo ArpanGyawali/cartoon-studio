@@ -1,0 +1,69 @@
+0.000	3.140	r007_narrator_a: That man had just stolen the Mona Lisa.
+4.140	6.090	r007_narrator_b: The plumber held the door.
+7.090	10.770	r008_narrator: And nobody noticed she was gone... for more than a day.
+11.770	19.150	r009_narrator_a: This is the clumsiest perfect crime in history. Why do it? Hero? Thief
+20.150	21.040	r009_narrator_b: Hold that thought.
+22.040	26.210	r010_narrator: Meet Vincenzo Peruggia. Italian, five foot three, house painter in Par
+27.210	30.930	r010_narrator_b: And soon, the owner of the worst idea in Paris.
+31.930	37.540	r012_narrator: He'd even worked at the Louvre, fitting its new glass cases. So he kne
+38.540	57.220	r013_narrator: Mondays, the museum was closed. Inside: just staff, in white smocks. I
+58.220	61.160	r014_narrator: One official, the story goes, put it like this:
+62.160	63.380	r014_narrator_b: Yeah... about that.
+64.380	72.750	r015_narrator: So. Monday, the twenty-first of August, 1911. Either he hid in a close
+73.750	78.120	r018_narrator: Slight problem, though: she was heavy. About two hundred pounds, with 
+79.120	80.520	r020_narrator_a: One last door. Locked.
+81.520	83.240	r020_narrator_b: You know who opened it.
+84.240	91.180	r021_narrator_a: Out through a side gate, onto the river. A witness saw a man with a fl
+92.180	93.380	r021_narrator_b: The door handle.
+94.380	95.780	r024_narrator: Monday passed. Nobody asked.
+96.780	98.650	r026_narrator: The Mona Lisa was gone.
+99.650	111.750	r027_narrator: France lost its mind. The Louvre shut for a week. Sixty detectives. Th
+112.750	119.140	r029_narrator: The police had a clue: a thumbprint on the frame. The great Alphonse B
+120.140	128.850	r030_narrator_a: They fingerprinted the whole staff. No match. Peruggia's prints were a
+129.850	134.080	r030_narrator_b: Basically, a phone with a million contacts... and no search bar.
+135.080	143.790	r031_narrator: The papers had theories. An American millionaire! J.P. Morgan had to d
+144.790	147.180	r033_narrator: One room. Rue de l'Hôpital Saint-Louis.
+148.180	151.580	r034_narrator: But the police did arrest someone: the poet Guillaume Apollinaire.
+152.580	159.980	r035_narrator: Why him? Years earlier, his secretary had stolen little stone heads fr
+160.980	168.500	r036_narrator: The story goes the two friends dragged the statues to the river at mid
+169.500	171.020	r037_narrator: Friendship. Beautiful thing.
+172.020	176.060	r038_narrator: Both were cleared. Neither had anything to do with the Mona Lisa.
+177.060	183.820	r039_narrator_a: Meanwhile, Paris queued up... to look at the empty wall. People left f
+184.820	186.170	r039_narrator_b: One cabaret song went:
+187.170	192.260	r040_narrator: Then the police knocked on Peruggia's door. His name was on the glass 
+193.260	194.320	r042_narrator: They believed him.
+195.320	198.990	r043_narrator: On the twenty-second of December, he wrote to his father.
+199.990	212.150	r044_narrator_a: That's when it hit him. He had the most wanted object on Earth. He cou
+213.150	216.610	r044_narrator_b: The perfect crime had become a veeery expensive tablecloth.
+217.610	218.990	r045_narrator_a: Two years went by.
+219.990	221.610	r045_narrator_b: Same room. Same roommate.
+222.610	230.330	r045_narrator_c: The damp worried him, so for a while a friend kept her. Then he built 
+231.330	234.990	r046_narrator: The Louvre gave up, and hung a Raphael in her place.
+235.990	245.700	r047_narrator_a: July 1913. He went to London, to the great dealer Duveen, and told him
+246.700	249.080	r047_narrator_b: Peruggia did not take the advice.
+250.080	253.780	r048_narrator_a: Then he spotted an advert from an art dealer in Florence.
+254.780	258.690	r048_narrator_b: He offered the dealer first refusal... and a twenty-five percent disco
+259.690	262.060	r048_narrator_c: A discount. On the Mona Lisa.
+263.060	267.660	r049b_narrator: The next day, he wrote to a dealer in Rome. Almost the same offer.
+268.660	272.040	r052_narrator: Next day: room twenty, a cheap hotel near the station.
+273.040	276.840	r054_narrator: Geri said Peruggia smiled... as if he'd painted it himself.
+277.840	283.570	r057_narrator: At the Uffizi, Poggi checked the tiny cracks in the paint against the 
+284.570	291.620	r057b_narrator: In Paris, the story goes, one curator heard the news at dinner, called
+292.620	295.700	r058_narrator_a: His thinking: 'Stolen in France? Not Italy's problem.'
+296.700	297.910	r058_narrator_b: Italian law disagreed.
+298.910	303.300	r059_narrator_a: Italy gave her back. But first, she went on tour, as La Gioconda.
+304.300	305.510	r059_narrator_b: Sorry: La Joconde.
+306.510	309.680	r059_narrator_c: Sorry: the Mona Lisa. Same lady, three passports.
+310.680	315.140	r059_narrator_d: On the fourth of January, 1914, she returned to the very same wall...
+316.140	320.840	r060_narrator: ...and more than a hundred thousand people came in two days to see her
+321.840	325.570	r061_narrator: The theft had turned a celebrated painting into a global celebrity.
+326.570	328.310	r062_narrator: June 1914. The trial.
+329.310	330.790	r064b_narrator: Patriotism. Travel size.
+331.790	343.420	r067_narrator_a: So which was he? To Florence, he wrote about Italy. To his father, abo
+344.420	352.630	r067_narrator_b: An earlier judge called him neither a fanatical patriot nor an imbecil
+353.630	354.540	r067_narrator_c: You decide.
+355.540	362.790	r068_narrator: A year and fifteen days. On appeal, about seven months, which he'd alr
+363.790	366.840	r068b_narrator_a: By then, an archduke had been shot in Sarajevo.
+367.840	369.820	r068b_narrator_b: The world had bigger news.
+370.820	380.540	r069_narrator: He went back to his old hotel. It had been renamed... after her. The s
+381.540	392.710	r070_narrator: Patriot, thief, or a man who wanted to get rich? Either way, he helped

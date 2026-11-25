@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/remotion/public/films/F01/voice/r028_newsboy.wav",
+    "duration": 5.74
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.30, "value": "X" },
+    { "start": 0.30, "end": 0.39, "value": "F" },
+    { "start": 0.39, "end": 0.46, "value": "B" },
+    { "start": 0.46, "end": 0.53, "value": "D" },
+    { "start": 0.53, "end": 0.74, "value": "C" },
+    { "start": 0.74, "end": 1.23, "value": "B" },
+    { "start": 1.23, "end": 1.31, "value": "A" },
+    { "start": 1.31, "end": 1.54, "value": "C" },
+    { "start": 1.54, "end": 1.68, "value": "B" },
+    { "start": 1.68, "end": 1.75, "value": "F" },
+    { "start": 1.75, "end": 1.89, "value": "B" },
+    { "start": 1.89, "end": 2.00, "value": "A" },
+    { "start": 2.00, "end": 2.08, "value": "C" },
+    { "start": 2.08, "end": 2.29, "value": "B" },
+    { "start": 2.29, "end": 2.36, "value": "C" },
+    { "start": 2.36, "end": 2.43, "value": "B" },
+    { "start": 2.43, "end": 2.64, "value": "C" },
+    { "start": 2.64, "end": 3.06, "value": "B" },
+    { "start": 3.06, "end": 3.13, "value": "F" },
+    { "start": 3.13, "end": 3.55, "value": "B" },
+    { "start": 3.55, "end": 3.62, "value": "C" },
+    { "start": 3.62, "end": 3.69, "value": "B" },
+    { "start": 3.69, "end": 3.97, "value": "C" },
+    { "start": 3.97, "end": 4.05, "value": "A" },
+    { "start": 4.05, "end": 4.20, "value": "E" },
+    { "start": 4.20, "end": 4.62, "value": "B" },
+    { "start": 4.62, "end": 4.72, "value": "A" },
+    { "start": 4.72, "end": 5.07, "value": "B" },
+    { "start": 5.07, "end": 5.15, "value": "A" },
+    { "start": 5.15, "end": 5.20, "value": "B" },
+    { "start": 5.20, "end": 5.32, "value": "C" },
+    { "start": 5.32, "end": 5.46, "value": "B" },
+    { "start": 5.46, "end": 5.67, "value": "C" },
+    { "start": 5.67, "end": 5.74, "value": "X" }
+  ]
+}

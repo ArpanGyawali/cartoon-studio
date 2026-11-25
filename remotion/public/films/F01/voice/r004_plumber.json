@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/remotion/public/films/F01/voice/r004_plumber.wav",
+    "duration": 1.39
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.09, "value": "X" },
+    { "start": 0.09, "end": 0.29, "value": "E" },
+    { "start": 0.29, "end": 0.36, "value": "B" },
+    { "start": 0.36, "end": 0.50, "value": "F" },
+    { "start": 0.50, "end": 0.57, "value": "B" },
+    { "start": 0.57, "end": 1.06, "value": "C" },
+    { "start": 1.06, "end": 1.39, "value": "X" }
+  ]
+}

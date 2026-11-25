@@ -1,0 +1,1494 @@
+{
+ "total": 553.58,
+ "pure_speech": 410.53,
+ "guide": 339.85,
+ "acts": {
+  "COLD OPEN": {
+   "dur": 38.41,
+   "spoken": 21.16,
+   "speech": 19.56
+  },
+  "ACT 1: THE JOB": {
+   "dur": 120.73,
+   "spoken": 83.98,
+   "speech": 81.48
+  },
+  "ACT 2: THE HUNT": {
+   "dur": 141.06,
+   "spoken": 116.06,
+   "speech": 113.16
+  },
+  "ACT 3: STUCK": {
+   "dur": 133.71,
+   "spoken": 104.96,
+   "speech": 101.06
+  },
+  "ACT 4: THE RETURN AND THE TRIAL": {
+   "dur": 97.94,
+   "spoken": 79.94,
+   "speech": 76.04
+  },
+  "PAYOFF": {
+   "dur": 21.73,
+   "spoken": 19.23,
+   "speech": 19.23
+  }
+ },
+ "speakers": {
+  "plumber": {
+   "lines": 2,
+   "words": 6,
+   "speech": 1.8,
+   "f0": 128.4,
+   "wpm": 200
+  },
+  "peruggia": {
+   "lines": 13,
+   "words": 112,
+   "speech": 37.2,
+   "f0": 76.5,
+   "wpm": 181
+  },
+  "narrator": {
+   "lines": 57,
+   "words": 872,
+   "speech": 279.4,
+   "f0": 113.3,
+   "wpm": 187
+  },
+  "guard": {
+   "lines": 3,
+   "words": 6,
+   "speech": 2.9,
+   "f0": 150.3,
+   "wpm": 124
+  },
+  "coworker": {
+   "lines": 1,
+   "words": 2,
+   "speech": 1.3,
+   "f0": 167.3,
+   "wpm": 92
+  },
+  "official": {
+   "lines": 2,
+   "words": 26,
+   "speech": 8.9,
+   "f0": 135.9,
+   "wpm": 175
+  },
+  "chief": {
+   "lines": 2,
+   "words": 21,
+   "speech": 7.2,
+   "f0": 144.1,
+   "wpm": 175
+  },
+  "beroud": {
+   "lines": 1,
+   "words": 3,
+   "speech": 1.0,
+   "f0": 0.0,
+   "wpm": 180
+  },
+  "curator": {
+   "lines": 1,
+   "words": 17,
+   "speech": 5.8,
+   "f0": 125.7,
+   "wpm": 176
+  },
+  "newsboy": {
+   "lines": 1,
+   "words": 13,
+   "speech": 5.6,
+   "f0": 185.1,
+   "wpm": 139
+  },
+  "sure": {
+   "lines": 1,
+   "words": 8,
+   "speech": 4.8,
+   "f0": 141.9,
+   "wpm": 100
+  },
+  "magistrate": {
+   "lines": 1,
+   "words": 7,
+   "speech": 2.4,
+   "f0": 126.4,
+   "wpm": 175
+  },
+  "picasso": {
+   "lines": 1,
+   "words": 6,
+   "speech": 2.0,
+   "f0": 119.3,
+   "wpm": 180
+  },
+  "singers": {
+   "lines": 1,
+   "words": 13,
+   "speech": 4.3,
+   "f0": 218.8,
+   "wpm": 181
+  },
+  "detective": {
+   "lines": 1,
+   "words": 6,
+   "speech": 2.1,
+   "f0": 130.1,
+   "wpm": 171
+  },
+  "geri": {
+   "lines": 5,
+   "words": 33,
+   "speech": 12.3,
+   "f0": 98.6,
+   "wpm": 161
+  },
+  "poggi": {
+   "lines": 2,
+   "words": 19,
+   "speech": 6.5,
+   "f0": 120.3,
+   "wpm": 175
+  },
+  "clerk": {
+   "lines": 1,
+   "words": 12,
+   "speech": 4.1,
+   "f0": 216.3,
+   "wpm": 176
+  },
+  "judge": {
+   "lines": 2,
+   "words": 9,
+   "speech": 2.8,
+   "f0": 96.1,
+   "wpm": 193
+  },
+  "prosecutor": {
+   "lines": 2,
+   "words": 25,
+   "speech": 8.4,
+   "f0": 103.0,
+   "wpm": 179
+  },
+  "lawyer": {
+   "lines": 1,
+   "words": 10,
+   "speech": 3.4,
+   "f0": 114.6,
+   "wpm": 176
+  }
+ },
+ "rows": [
+  {
+   "row": "1",
+   "act": "COLD OPEN",
+   "start": 0.0,
+   "dur": 4,
+   "spoken": 0.0,
+   "lines": []
+  },
+  {
+   "row": "2",
+   "act": "COLD OPEN",
+   "start": 4.0,
+   "dur": 2,
+   "spoken": 0.0,
+   "lines": []
+  },
+  {
+   "row": "3",
+   "act": "COLD OPEN",
+   "start": 6.0,
+   "dur": 2,
+   "spoken": 0.0,
+   "lines": []
+  },
+  {
+   "row": "4",
+   "act": "COLD OPEN",
+   "start": 8.0,
+   "dur": 3.55,
+   "spoken": 2.3,
+   "hold": 0.0,
+   "planned_slot": 3,
+   "lines": [
+    {
+     "id": "r004_plumber",
+     "start": 8.0,
+     "dur": 1.06
+    },
+    {
+     "id": "r004_peruggia",
+     "start": 9.36,
+     "dur": 0.94
+    }
+   ]
+  },
+  {
+   "row": "5",
+   "act": "COLD OPEN",
+   "start": 11.55,
+   "dur": 2.12,
+   "spoken": 0.87,
+   "hold": 0.0,
+   "planned_slot": 2,
+   "lines": [
+    {
+     "id": "r005_plumber",
+     "start": 11.55,
+     "dur": 0.87
+    }
+   ]
+  },
+  {
+   "row": "6",
+   "act": "COLD OPEN",
+   "start": 13.67,
+   "dur": 3,
+   "spoken": 0.0,
+   "lines": []
+  },
+  {
+   "row": "7",
+   "act": "COLD OPEN",
+   "start": 16.67,
+   "dur": 6.14,
+   "spoken": 4.89,
+   "hold": 0.0,
+   "planned_slot": 6,
+   "lines": [
+    {
+     "id": "r007_narrator_a",
+     "start": 16.67,
+     "dur": 2.69
+    },
+    {
+     "id": "r007_narrator_b",
+     "start": 19.86,
+     "dur": 1.7
+    }
+   ]
+  },
+  {
+   "row": "8",
+   "act": "COLD OPEN",
+   "start": 22.81,
+   "dur": 5.85,
+   "spoken": 4.6,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r008_guard",
+     "start": 22.81,
+     "dur": 0.84
+    },
+    {
+     "id": "r008_narrator",
+     "start": 23.95,
+     "dur": 3.46
+    }
+   ]
+  },
+  {
+   "row": "9",
+   "act": "COLD OPEN",
+   "start": 28.66,
+   "dur": 9.75,
+   "spoken": 8.5,
+   "hold": 0.0,
+   "planned_slot": 10,
+   "lines": [
+    {
+     "id": "r009_narrator_a",
+     "start": 28.66,
+     "dur": 7.11
+    },
+    {
+     "id": "r009_narrator_b",
+     "start": 36.27,
+     "dur": 0.89
+    }
+   ]
+  },
+  {
+   "row": "10",
+   "act": "ACT 1: THE JOB",
+   "start": 38.41,
+   "dur": 7.09,
+   "spoken": 5.84,
+   "hold": 0.0,
+   "planned_slot": 7,
+   "lines": [
+    {
+     "id": "r010_narrator",
+     "start": 38.41,
+     "dur": 4.17
+    },
+    {
+     "id": "r010_coworker",
+     "start": 42.88,
+     "dur": 1.37
+    }
+   ]
+  },
+  {
+   "row": "11",
+   "act": "ACT 1: THE JOB",
+   "start": 45.5,
+   "dur": 4.0,
+   "spoken": 1.75,
+   "hold": 1.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r011_peruggia",
+     "start": 45.5,
+     "dur": 1.75
+    }
+   ]
+  },
+  {
+   "row": "12",
+   "act": "ACT 1: THE JOB",
+   "start": 49.5,
+   "dur": 7.08,
+   "spoken": 5.83,
+   "hold": 0.0,
+   "planned_slot": 7,
+   "lines": [
+    {
+     "id": "r012_narrator",
+     "start": 49.5,
+     "dur": 5.83
+    }
+   ]
+  },
+  {
+   "row": "13",
+   "act": "ACT 1: THE JOB",
+   "start": 56.58,
+   "dur": 19.26,
+   "spoken": 18.01,
+   "hold": 0.0,
+   "planned_slot": 19,
+   "lines": [
+    {
+     "id": "r013_narrator",
+     "start": 56.58,
+     "dur": 18.01
+    }
+   ]
+  },
+  {
+   "row": "14",
+   "act": "ACT 1: THE JOB",
+   "start": 75.84,
+   "dur": 9.15,
+   "spoken": 7.9,
+   "hold": 0.0,
+   "planned_slot": 8,
+   "lines": [
+    {
+     "id": "r014_narrator",
+     "start": 75.84,
+     "dur": 2.78
+    },
+    {
+     "id": "r014_official",
+     "start": 78.92,
+     "dur": 4.82
+    }
+   ]
+  },
+  {
+   "row": "15",
+   "act": "ACT 1: THE JOB",
+   "start": 84.99,
+   "dur": 8.98,
+   "spoken": 7.73,
+   "hold": 0.0,
+   "planned_slot": 6,
+   "lines": [
+    {
+     "id": "r015_narrator",
+     "start": 84.99,
+     "dur": 7.73
+    }
+   ]
+  },
+  {
+   "row": "16",
+   "act": "ACT 1: THE JOB",
+   "start": 93.97,
+   "dur": 4.41,
+   "spoken": 3.16,
+   "hold": 0.0,
+   "planned_slot": 7,
+   "lines": [
+    {
+     "id": "r016_chief",
+     "start": 93.97,
+     "dur": 3.16
+    }
+   ]
+  },
+  {
+   "row": "17",
+   "act": "ACT 1: THE JOB",
+   "start": 98.38,
+   "dur": 5,
+   "spoken": 0.0,
+   "lines": []
+  },
+  {
+   "row": "18",
+   "act": "ACT 1: THE JOB",
+   "start": 103.38,
+   "dur": 5.84,
+   "spoken": 4.59,
+   "hold": 0.0,
+   "planned_slot": 6,
+   "lines": [
+    {
+     "id": "r018_narrator",
+     "start": 103.38,
+     "dur": 4.59
+    }
+   ]
+  },
+  {
+   "row": "19",
+   "act": "ACT 1: THE JOB",
+   "start": 109.22,
+   "dur": 8,
+   "spoken": 0.0,
+   "lines": []
+  },
+  {
+   "row": "20",
+   "act": "ACT 1: THE JOB",
+   "start": 117.22,
+   "dur": 4.88,
+   "spoken": 3.63,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r020_narrator_a",
+     "start": 117.22,
+     "dur": 1.38
+    },
+    {
+     "id": "r020_narrator_b",
+     "start": 119.2,
+     "dur": 1.65
+    }
+   ]
+  },
+  {
+   "row": "21",
+   "act": "ACT 1: THE JOB",
+   "start": 122.1,
+   "dur": 9.55,
+   "spoken": 8.3,
+   "hold": 0.0,
+   "planned_slot": 9,
+   "lines": [
+    {
+     "id": "r021_narrator_a",
+     "start": 122.1,
+     "dur": 6.68
+    },
+    {
+     "id": "r021_narrator_b",
+     "start": 129.28,
+     "dur": 1.12
+    }
+   ]
+  },
+  {
+   "row": "22",
+   "act": "ACT 1: THE JOB",
+   "start": 131.65,
+   "dur": 4,
+   "spoken": 0.0,
+   "lines": []
+  },
+  {
+   "row": "23",
+   "act": "ACT 1: THE JOB",
+   "start": 135.65,
+   "dur": 5.43,
+   "spoken": 4.18,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r023_chief",
+     "start": 135.65,
+     "dur": 4.18
+    }
+   ]
+  },
+  {
+   "row": "24",
+   "act": "ACT 1: THE JOB",
+   "start": 141.08,
+   "dur": 2.65,
+   "spoken": 1.4,
+   "hold": 0.0,
+   "planned_slot": 3,
+   "lines": [
+    {
+     "id": "r024_narrator",
+     "start": 141.08,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "row": "25",
+   "act": "ACT 1: THE JOB",
+   "start": 143.73,
+   "dur": 3.48,
+   "spoken": 2.23,
+   "hold": 0.0,
+   "planned_slot": 4,
+   "lines": [
+    {
+     "id": "r025_beroud",
+     "start": 143.73,
+     "dur": 1.09
+    },
+    {
+     "id": "r025_guard",
+     "start": 145.12,
+     "dur": 0.84
+    }
+   ]
+  },
+  {
+   "row": "26",
+   "act": "ACT 1: THE JOB",
+   "start": 147.21,
+   "dur": 4.79,
+   "spoken": 3.54,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r026_guard",
+     "start": 147.21,
+     "dur": 1.43
+    },
+    {
+     "id": "r026_narrator",
+     "start": 149.14,
+     "dur": 1.61
+    }
+   ]
+  },
+  {
+   "row": "26b",
+   "act": "ACT 1: THE JOB",
+   "start": 152.0,
+   "dur": 7.14,
+   "spoken": 5.89,
+   "hold": 0.0,
+   "planned_slot": 9,
+   "lines": [
+    {
+     "id": "r026b_curator",
+     "start": 152.0,
+     "dur": 5.89
+    }
+   ]
+  },
+  {
+   "row": "27",
+   "act": "ACT 2: THE HUNT",
+   "start": 159.14,
+   "dur": 11.25,
+   "spoken": 10.0,
+   "hold": 0.0,
+   "planned_slot": 11,
+   "lines": [
+    {
+     "id": "r027_narrator",
+     "start": 159.14,
+     "dur": 10.0
+    }
+   ]
+  },
+  {
+   "row": "28",
+   "act": "ACT 2: THE HUNT",
+   "start": 170.39,
+   "dur": 6.89,
+   "spoken": 5.64,
+   "hold": 0.0,
+   "planned_slot": 7,
+   "lines": [
+    {
+     "id": "r028_newsboy",
+     "start": 170.39,
+     "dur": 5.64
+    }
+   ]
+  },
+  {
+   "row": "29",
+   "act": "ACT 2: THE HUNT",
+   "start": 177.28,
+   "dur": 7.39,
+   "spoken": 6.14,
+   "hold": 0.0,
+   "planned_slot": 7,
+   "lines": [
+    {
+     "id": "r029_narrator",
+     "start": 177.28,
+     "dur": 6.14
+    }
+   ]
+  },
+  {
+   "row": "30",
+   "act": "ACT 2: THE HUNT",
+   "start": 184.67,
+   "dur": 9.28,
+   "spoken": 8.03,
+   "hold": 0.0,
+   "planned_slot": 9,
+   "lines": [
+    {
+     "id": "r030_narrator",
+     "start": 184.67,
+     "dur": 8.03
+    }
+   ]
+  },
+  {
+   "row": "31",
+   "act": "ACT 2: THE HUNT",
+   "start": 193.95,
+   "dur": 9.68,
+   "spoken": 8.43,
+   "hold": 0.0,
+   "planned_slot": 9,
+   "lines": [
+    {
+     "id": "r031_narrator",
+     "start": 193.95,
+     "dur": 8.43
+    }
+   ]
+  },
+  {
+   "row": "32",
+   "act": "ACT 2: THE HUNT",
+   "start": 203.63,
+   "dur": 6.11,
+   "spoken": 4.86,
+   "hold": 0.0,
+   "planned_slot": 6,
+   "lines": [
+    {
+     "id": "r032_sure",
+     "start": 203.63,
+     "dur": 4.86
+    }
+   ]
+  },
+  {
+   "row": "33",
+   "act": "ACT 2: THE HUNT",
+   "start": 209.74,
+   "dur": 3.56,
+   "spoken": 2.31,
+   "hold": 0.0,
+   "planned_slot": 6,
+   "lines": [
+    {
+     "id": "r033_narrator",
+     "start": 209.74,
+     "dur": 2.31
+    }
+   ]
+  },
+  {
+   "row": "34",
+   "act": "ACT 2: THE HUNT",
+   "start": 213.3,
+   "dur": 4.52,
+   "spoken": 3.27,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r034_narrator",
+     "start": 213.3,
+     "dur": 3.27
+    }
+   ]
+  },
+  {
+   "row": "35",
+   "act": "ACT 2: THE HUNT",
+   "start": 217.82,
+   "dur": 7.58,
+   "spoken": 6.33,
+   "hold": 0.0,
+   "planned_slot": 8,
+   "lines": [
+    {
+     "id": "r035_narrator",
+     "start": 217.82,
+     "dur": 6.33
+    }
+   ]
+  },
+  {
+   "row": "36",
+   "act": "ACT 2: THE HUNT",
+   "start": 225.4,
+   "dur": 7.94,
+   "spoken": 6.69,
+   "hold": 0.0,
+   "planned_slot": 8,
+   "lines": [
+    {
+     "id": "r036_narrator",
+     "start": 225.4,
+     "dur": 6.69
+    }
+   ]
+  },
+  {
+   "row": "37",
+   "act": "ACT 2: THE HUNT",
+   "start": 233.34,
+   "dur": 7.81,
+   "spoken": 5.56,
+   "hold": 1.0,
+   "planned_slot": 7,
+   "lines": [
+    {
+     "id": "r037_magistrate",
+     "start": 233.34,
+     "dur": 2.46
+    },
+    {
+     "id": "r037_picasso",
+     "start": 236.8,
+     "dur": 2.1
+    }
+   ]
+  },
+  {
+   "row": "38",
+   "act": "ACT 2: THE HUNT",
+   "start": 241.15,
+   "dur": 5.15,
+   "spoken": 3.9,
+   "hold": 0.0,
+   "planned_slot": 6,
+   "lines": [
+    {
+     "id": "r038_narrator",
+     "start": 241.15,
+     "dur": 3.9
+    }
+   ]
+  },
+  {
+   "row": "39",
+   "act": "ACT 2: THE HUNT",
+   "start": 246.3,
+   "dur": 14.3,
+   "spoken": 13.05,
+   "hold": 0.0,
+   "planned_slot": 13,
+   "lines": [
+    {
+     "id": "r039_narrator_a",
+     "start": 246.3,
+     "dur": 6.49
+    },
+    {
+     "id": "r039_narrator_b",
+     "start": 253.29,
+     "dur": 1.35
+    },
+    {
+     "id": "r039_singers",
+     "start": 254.94,
+     "dur": 4.41
+    }
+   ]
+  },
+  {
+   "row": "40",
+   "act": "ACT 2: THE HUNT",
+   "start": 260.6,
+   "dur": 6.08,
+   "spoken": 4.83,
+   "hold": 0.0,
+   "planned_slot": 6,
+   "lines": [
+    {
+     "id": "r040_narrator",
+     "start": 260.6,
+     "dur": 4.83
+    }
+   ]
+  },
+  {
+   "row": "41",
+   "act": "ACT 2: THE HUNT",
+   "start": 266.68,
+   "dur": 5.62,
+   "spoken": 4.37,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r041_detective",
+     "start": 266.68,
+     "dur": 2.12
+    },
+    {
+     "id": "r041_peruggia",
+     "start": 269.1,
+     "dur": 1.95
+    }
+   ]
+  },
+  {
+   "row": "42",
+   "act": "ACT 2: THE HUNT",
+   "start": 272.3,
+   "dur": 2.28,
+   "spoken": 1.03,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r042_narrator",
+     "start": 272.3,
+     "dur": 1.03
+    }
+   ]
+  },
+  {
+   "row": "43",
+   "act": "ACT 2: THE HUNT",
+   "start": 274.58,
+   "dur": 9.12,
+   "spoken": 7.87,
+   "hold": 0.0,
+   "planned_slot": 8,
+   "lines": [
+    {
+     "id": "r043_narrator",
+     "start": 274.58,
+     "dur": 3.48
+    },
+    {
+     "id": "r043_peruggia",
+     "start": 278.36,
+     "dur": 4.09
+    }
+   ]
+  },
+  {
+   "row": "44",
+   "act": "ACT 2: THE HUNT",
+   "start": 283.7,
+   "dur": 16.5,
+   "spoken": 13.75,
+   "hold": 1.5,
+   "planned_slot": 16,
+   "lines": [
+    {
+     "id": "r044_narrator_a",
+     "start": 283.7,
+     "dur": 10.3
+    },
+    {
+     "id": "r044_narrator_b",
+     "start": 294.5,
+     "dur": 2.95
+    }
+   ]
+  },
+  {
+   "row": "45",
+   "act": "ACT 3: STUCK",
+   "start": 300.2,
+   "dur": 11.0,
+   "spoken": 9.75,
+   "hold": 0.0,
+   "planned_slot": 12,
+   "lines": [
+    {
+     "id": "r045_narrator",
+     "start": 300.2,
+     "dur": 9.75
+    }
+   ]
+  },
+  {
+   "row": "46",
+   "act": "ACT 3: STUCK",
+   "start": 311.2,
+   "dur": 5.13,
+   "spoken": 3.88,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r046_narrator",
+     "start": 311.2,
+     "dur": 3.88
+    }
+   ]
+  },
+  {
+   "row": "47",
+   "act": "ACT 3: STUCK",
+   "start": 316.33,
+   "dur": 11.17,
+   "spoken": 9.92,
+   "hold": 0.0,
+   "planned_slot": 12,
+   "lines": [
+    {
+     "id": "r047_narrator",
+     "start": 316.33,
+     "dur": 9.92
+    }
+   ]
+  },
+  {
+   "row": "48",
+   "act": "ACT 3: STUCK",
+   "start": 327.5,
+   "dur": 16.64,
+   "spoken": 15.39,
+   "hold": 0.0,
+   "planned_slot": 15,
+   "lines": [
+    {
+     "id": "r048_narrator_a",
+     "start": 327.5,
+     "dur": 3.39
+    },
+    {
+     "id": "r048_peruggia",
+     "start": 331.19,
+     "dur": 7.49
+    },
+    {
+     "id": "r048_narrator_b",
+     "start": 338.98,
+     "dur": 3.91
+    }
+   ]
+  },
+  {
+   "row": "49",
+   "act": "ACT 3: STUCK",
+   "start": 344.14,
+   "dur": 4.41,
+   "spoken": 3.16,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r049_geri",
+     "start": 344.14,
+     "dur": 1.43
+    },
+    {
+     "id": "r049_poggi",
+     "start": 345.87,
+     "dur": 1.43
+    }
+   ]
+  },
+  {
+   "row": "49b",
+   "act": "ACT 3: STUCK",
+   "start": 348.55,
+   "dur": 5.81,
+   "spoken": 4.56,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r049b_narrator",
+     "start": 348.55,
+     "dur": 4.56
+    }
+   ]
+  },
+  {
+   "row": "50",
+   "act": "ACT 3: STUCK",
+   "start": 354.36,
+   "dur": 3.83,
+   "spoken": 2.58,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r050_peruggia",
+     "start": 354.36,
+     "dur": 2.58
+    }
+   ]
+  },
+  {
+   "row": "51",
+   "act": "ACT 3: STUCK",
+   "start": 358.19,
+   "dur": 8.1,
+   "spoken": 6.85,
+   "hold": 0.0,
+   "planned_slot": 8,
+   "lines": [
+    {
+     "id": "r051_geri_a",
+     "start": 358.19,
+     "dur": 0.9
+    },
+    {
+     "id": "r051_peruggia",
+     "start": 359.39,
+     "dur": 2.53
+    },
+    {
+     "id": "r051_geri_b",
+     "start": 362.92,
+     "dur": 2.12
+    }
+   ]
+  },
+  {
+   "row": "52",
+   "act": "ACT 3: STUCK",
+   "start": 366.29,
+   "dur": 4.52,
+   "spoken": 3.27,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r052_narrator",
+     "start": 366.29,
+     "dur": 3.27
+    }
+   ]
+  },
+  {
+   "row": "53",
+   "act": "ACT 3: STUCK",
+   "start": 370.81,
+   "dur": 10,
+   "spoken": 0.0,
+   "lines": []
+  },
+  {
+   "row": "54",
+   "act": "ACT 3: STUCK",
+   "start": 380.81,
+   "dur": 10.42,
+   "spoken": 9.17,
+   "hold": 0.0,
+   "planned_slot": 11,
+   "lines": [
+    {
+     "id": "r054_geri",
+     "start": 380.81,
+     "dur": 5.61
+    },
+    {
+     "id": "r054_narrator",
+     "start": 386.72,
+     "dur": 3.26
+    }
+   ]
+  },
+  {
+   "row": "55",
+   "act": "ACT 3: STUCK",
+   "start": 391.23,
+   "dur": 9.28,
+   "spoken": 8.03,
+   "hold": 0.0,
+   "planned_slot": 7,
+   "lines": [
+    {
+     "id": "r055_poggi",
+     "start": 391.23,
+     "dur": 5.19
+    },
+    {
+     "id": "r055_geri",
+     "start": 396.72,
+     "dur": 2.54
+    }
+   ]
+  },
+  {
+   "row": "56",
+   "act": "ACT 3: STUCK",
+   "start": 400.51,
+   "dur": 5.41,
+   "spoken": 4.16,
+   "hold": 0.0,
+   "planned_slot": 6,
+   "lines": [
+    {
+     "id": "r056_clerk",
+     "start": 400.51,
+     "dur": 4.16
+    }
+   ]
+  },
+  {
+   "row": "57",
+   "act": "ACT 3: STUCK",
+   "start": 405.92,
+   "dur": 7.07,
+   "spoken": 5.82,
+   "hold": 0.0,
+   "planned_slot": 8,
+   "lines": [
+    {
+     "id": "r057_narrator",
+     "start": 405.92,
+     "dur": 5.82
+    }
+   ]
+  },
+  {
+   "row": "57b",
+   "act": "ACT 3: STUCK",
+   "start": 412.99,
+   "dur": 12.52,
+   "spoken": 11.27,
+   "hold": 0.0,
+   "planned_slot": 12,
+   "lines": [
+    {
+     "id": "r057b_narrator",
+     "start": 412.99,
+     "dur": 6.79
+    },
+    {
+     "id": "r057b_official",
+     "start": 420.08,
+     "dur": 4.18
+    }
+   ]
+  },
+  {
+   "row": "58",
+   "act": "ACT 3: STUCK",
+   "start": 425.51,
+   "dur": 8.4,
+   "spoken": 7.15,
+   "hold": 0.0,
+   "planned_slot": 10,
+   "lines": [
+    {
+     "id": "r058_peruggia",
+     "start": 425.51,
+     "dur": 0.61
+    },
+    {
+     "id": "r058_narrator_a",
+     "start": 426.42,
+     "dur": 4.26
+    },
+    {
+     "id": "r058_narrator_b",
+     "start": 431.18,
+     "dur": 1.48
+    }
+   ]
+  },
+  {
+   "row": "59",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 433.91,
+   "dur": 6.79,
+   "spoken": 5.54,
+   "hold": 0.0,
+   "planned_slot": 7,
+   "lines": [
+    {
+     "id": "r059_narrator",
+     "start": 433.91,
+     "dur": 5.54
+    }
+   ]
+  },
+  {
+   "row": "60",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 440.7,
+   "dur": 6.17,
+   "spoken": 4.92,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r060_narrator",
+     "start": 440.7,
+     "dur": 4.92
+    }
+   ]
+  },
+  {
+   "row": "61",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 446.87,
+   "dur": 4.85,
+   "spoken": 3.6,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r061_narrator",
+     "start": 446.87,
+     "dur": 3.6
+    }
+   ]
+  },
+  {
+   "row": "62",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 451.72,
+   "dur": 2.99,
+   "spoken": 1.74,
+   "hold": 0.0,
+   "planned_slot": 4,
+   "lines": [
+    {
+     "id": "r062_narrator",
+     "start": 451.72,
+     "dur": 1.74
+    }
+   ]
+  },
+  {
+   "row": "63",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 454.71,
+   "dur": 8.18,
+   "spoken": 6.93,
+   "hold": 0.0,
+   "planned_slot": 7,
+   "lines": [
+    {
+     "id": "r063_judge",
+     "start": 454.71,
+     "dur": 1.52
+    },
+    {
+     "id": "r063_peruggia",
+     "start": 456.53,
+     "dur": 5.11
+    }
+   ]
+  },
+  {
+   "row": "64",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 462.89,
+   "dur": 7.31,
+   "spoken": 6.06,
+   "hold": 0.0,
+   "planned_slot": 8,
+   "lines": [
+    {
+     "id": "r064_prosecutor",
+     "start": 463.39,
+     "dur": 5.56
+    }
+   ]
+  },
+  {
+   "row": "64b",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 470.2,
+   "dur": 8.74,
+   "spoken": 7.49,
+   "hold": 0.0,
+   "planned_slot": 7,
+   "lines": [
+    {
+     "id": "r064b_judge",
+     "start": 470.2,
+     "dur": 1.43
+    },
+    {
+     "id": "r064b_peruggia_a",
+     "start": 471.93,
+     "dur": 2.46
+    },
+    {
+     "id": "r064b_peruggia_b",
+     "start": 474.89,
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "row": "65",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 478.94,
+   "dur": 12.22,
+   "spoken": 9.47,
+   "hold": 1.5,
+   "planned_slot": 12,
+   "lines": [
+    {
+     "id": "r065_prosecutor",
+     "start": 478.94,
+     "dur": 2.95
+    },
+    {
+     "id": "r065_peruggia_a",
+     "start": 482.19,
+     "dur": 3.83
+    },
+    {
+     "id": "r065_peruggia_b",
+     "start": 486.52,
+     "dur": 1.89
+    }
+   ]
+  },
+  {
+   "row": "66",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 491.16,
+   "dur": 4.74,
+   "spoken": 3.49,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r066_lawyer",
+     "start": 491.16,
+     "dur": 3.49
+    }
+   ]
+  },
+  {
+   "row": "67",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 495.9,
+   "dur": 21.41,
+   "spoken": 18.66,
+   "hold": 1.5,
+   "planned_slot": 16,
+   "lines": [
+    {
+     "id": "r067_narrator_a",
+     "start": 495.9,
+     "dur": 10.01
+    },
+    {
+     "id": "r067_narrator_b",
+     "start": 506.41,
+     "dur": 6.83
+    },
+    {
+     "id": "r067_narrator_c",
+     "start": 513.74,
+     "dur": 0.82
+    }
+   ]
+  },
+  {
+   "row": "68",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 517.31,
+   "dur": 8.03,
+   "spoken": 6.78,
+   "hold": 0.0,
+   "planned_slot": 9,
+   "lines": [
+    {
+     "id": "r068_narrator",
+     "start": 517.31,
+     "dur": 6.78
+    }
+   ]
+  },
+  {
+   "row": "68b",
+   "act": "ACT 4: THE RETURN AND THE TRIAL",
+   "start": 525.34,
+   "dur": 6.51,
+   "spoken": 5.26,
+   "hold": 0.0,
+   "planned_slot": 5,
+   "lines": [
+    {
+     "id": "r068b_narrator_a",
+     "start": 525.34,
+     "dur": 2.96
+    },
+    {
+     "id": "r068b_narrator_b",
+     "start": 528.8,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "row": "69",
+   "act": "PAYOFF",
+   "start": 531.85,
+   "dur": 10.61,
+   "spoken": 9.36,
+   "hold": 0.0,
+   "planned_slot": 11,
+   "lines": [
+    {
+     "id": "r069_narrator",
+     "start": 531.85,
+     "dur": 9.36
+    }
+   ]
+  },
+  {
+   "row": "70",
+   "act": "PAYOFF",
+   "start": 542.46,
+   "dur": 11.12,
+   "spoken": 9.87,
+   "hold": 0.0,
+   "planned_slot": 10,
+   "lines": [
+    {
+     "id": "r070_narrator",
+     "start": 542.46,
+     "dur": 9.87
+    }
+   ]
+  }
+ ]
+}

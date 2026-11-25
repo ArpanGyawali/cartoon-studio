@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/remotion/public/films/F01/voice/r064b_judge.wav",
+    "duration": 1.55
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.07, "value": "X" },
+    { "start": 0.07, "end": 0.28, "value": "B" },
+    { "start": 0.28, "end": 0.35, "value": "C" },
+    { "start": 0.35, "end": 0.42, "value": "B" },
+    { "start": 0.42, "end": 0.56, "value": "F" },
+    { "start": 0.56, "end": 0.63, "value": "C" },
+    { "start": 0.63, "end": 0.84, "value": "B" },
+    { "start": 0.84, "end": 0.92, "value": "A" },
+    { "start": 0.92, "end": 1.01, "value": "C" },
+    { "start": 1.01, "end": 1.43, "value": "B" },
+    { "start": 1.43, "end": 1.55, "value": "X" }
+  ]
+}

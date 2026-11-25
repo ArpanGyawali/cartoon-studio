@@ -137,6 +137,13 @@ Final: `renders/case002/case002-v2.2-final.mp4`, 56.2 s, -14 LUFS. Script `episo
 ## 12. Reusable library (remotion/src)
 Rigs: MrSure (badge, curl mood meter, count/sip poses), Proof (talking mouth, poses incl. chalk), Emu, EmuFlop, Farmer, GenericSoldier, Official, Rabbit. Sets: NightOffice, WheatField1932, Interior1932. Props: ArmyTruck1932, FarmProps, StageProps, Case001Props, CaseFolder, GeneralHat. Text: QuestionCard, CaptionPill, GuessCloud, Stamp (approved, withdrawn, reported, alleged, case), ThoughtBubble. Camera: Camera (punch-in, whip, parallax, shake), StoryScreen.
 
+Funny moves (`remotion/src/rigs/moves/`, added 2026-11-24 for F01; each `move({ at, intensity })`, frame-driven, layered on a Performer via `moves={[...]}`):
+- `freeze` (realisation: eyes pop, pupils shrink, 2-frame jolt, held) · `doubleTake` (glance, beat, snap: squash, jump, hat lift) · `slowTurn` (eyes slide to camera, deadpan, held)
+- `collapse` (stiffen, sag, arms dangle, one bounce) · `hop` (squash, stretch, parabola, land squash) · `sweatDrop` (forms, slides, falls; gulp) · `jawDrop` (chin hangs below the head, bounce, held)
+- `deflate` (patriotic balloon: flutter, shrink, sag, stays small) · `shrug` · `smugThumb` (lean back, thumb jerks over the shoulder; draws its own fist) · `tiptoe` (high steps on toes, hunch, eyes dart)
+- `punchlineHold` (30-45 frames, no blinks/idle, slow 3% push) · helpers: `walkCycle`, `nod`, `headTilt`, `impact`, `tremble`
+- Camera (`rigs/moves/camera.ts`): keyed `cut`/`push`/`pan` over a stage, fx `punchIn`, `whip` (with motion blur), `shake`, `drift`, and `matchView` for match cuts. F01 performer, shot and act scaffolding: `remotion/src/films/F01/anim/` (reference scene: `ActTemplate.tsx`).
+
 ## 13. Long-form films (8-10 min, 1920x1080; decided 2026-11-21)
 Identity: **True story. Movie treatment. Comedy delivery.** The step-by-step pipeline is the `film` skill (`.claude/skills/film/`). One extraordinary true story told like a comedy movie. Shorts stay the discovery engine (3-5 a week); about one film a month (expect ~6 weeks for film one).
 - **Slate:** Mona Lisa theft (1911), Timothy Dexter, Operation Mincemeat (restrained: never joke about Glyndwr Michael), Great Diamond Hoax of 1872 (pending creator OK; backup Cardiff Giant), then Mr. Sure's first original mini-movie (not Dexter's "fool keeps winning" plot).

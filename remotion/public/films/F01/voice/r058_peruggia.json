@@ -1,0 +1,12 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/remotion/public/films/F01/voice/r058_peruggia.wav",
+    "duration": 0.72
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.15, "value": "X" },
+    { "start": 0.15, "end": 0.23, "value": "A" },
+    { "start": 0.23, "end": 0.51, "value": "B" },
+    { "start": 0.51, "end": 0.72, "value": "X" }
+  ]
+}

@@ -28,7 +28,9 @@ KOKORO_ACCENT = KOKORO_HINDI + ("if_", "im_", "ff_", "ef_", "em_")
 ROLES = ("sure", "narrator", "proof", "son", "mum", "boy", "girl", "dave",  # boy/girl: Sketch #006 (2026-11-20); dave: #005 (2026-11-21)
          # Film F01 (Mona Lisa) speaking parts, 2026-11-23
          "peruggia", "geri", "poggi", "judge", "prosecutor", "lawyer", "clerk", "plumber", "guard", "chief", "beroud",
-         "official", "newsboy", "detective", "magistrate", "coworker", "picasso")
+         "official", "newsboy", "detective", "magistrate", "coworker", "picasso",
+         # Film F01 final voices (script v1.2), 2026-11-23: the acting head of the Louvre and the cabaret chorus
+         "curator", "singers")
 _VOICE = r"(?:af|am|bf|bm|hf|hm|if|im|ff|ef|em)_[a-z]+"
 # A ref is one Kokoro voice (ref_<role>_am_puck.wav) or a weighted blend of 2-3 voices whose style vectors are mixed
 # before synthesis (ref_<role>_mix_im_nicola60_am_adam40.wav; weights in percent, summing to 100). Blends: 2026-11-23.

@@ -21,6 +21,10 @@ import { Sketch006, SKETCH006_FRAMES } from "./episodes/E006/reel/Sketch006";
 import { Episode005Storyboard, EPISODE005_STORYBOARD_FRAMES } from "./episodes/E005/Storyboard";
 import { Episode005, EPISODE005_FRAMES } from "./episodes/E005/reel/Episode005";
 import { SilhouetteE005 } from "./compositions/SilhouetteE005";
+import { F01Storyboard, F01_STORYBOARD_FRAMES } from "./films/F01/Storyboard";
+import { F01RoughCut, F01_ROUGHCUT_FRAMES } from "./films/F01/roughcut/RoughCut";
+import { F01AnimDemo, F01_ANIM_DEMO_FRAMES } from "./films/F01/anim/ActTemplate";
+import { F01Film, F01_FILM_FRAMES, F01ColdOpen, F01Act1, F01Act2, F01Act3, F01Act4, F01Payoff, F01_COLDOPEN_FRAMES, F01_ACT1_FRAMES, F01_ACT2_FRAMES, F01_ACT3_FRAMES, F01_ACT4_FRAMES, F01_PAYOFF_FRAMES } from "./films/F01/acts/Film";
 
 // Default format: 1080x1920 at 30 fps (reels). Long videos: 1920x1080 at 30 fps.
 export const RemotionRoot: React.FC = () => {
@@ -135,6 +139,22 @@ export const RemotionRoot: React.FC = () => {
           defaultProps={{ showSafeZone: false }}
         />
         {/* storyboard: stills of Case003 at storyboard.ts SB_SCENES frames (render-case003.sh storyboard) */}
+      </Folder>
+      <Folder name="FilmF01">
+        {/* storyboard: frame N = films/F01/storyboard.json frames[N] (SB01-SB49, T1, T2); render-f01-storyboard.sh */}
+        <Composition id="F01Storyboard" component={F01Storyboard} durationInFrames={F01_STORYBOARD_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ badge: true }} />
+        {/* rough cut / animatic (stage 6): timing from roughcut/timing.ts (generated); scripts/render-f01-roughcut.sh */}
+        <Composition id="F01RoughCut" component={F01RoughCut} durationInFrames={F01_ROUGHCUT_FRAMES} fps={30} width={1920} height={1080} defaultProps={{ review: true }} />
+        {/* animation foundations demo + act template (rows 3-6, cold-open door gag): films/F01/anim/ActTemplate.tsx */}
+        <Composition id="F01AnimDemo" component={F01AnimDemo} durationInFrames={F01_ANIM_DEMO_FRAMES} fps={30} width={1920} height={1080} />
+        {/* animated film, one file per act: films/F01/acts/ (each act builder owns only its own file + acts/<act>/) */}
+        <Composition id="F01ColdOpen" component={F01ColdOpen} durationInFrames={F01_COLDOPEN_FRAMES} fps={30} width={1920} height={1080} />
+        <Composition id="F01Act1" component={F01Act1} durationInFrames={F01_ACT1_FRAMES} fps={30} width={1920} height={1080} />
+        <Composition id="F01Act2" component={F01Act2} durationInFrames={F01_ACT2_FRAMES} fps={30} width={1920} height={1080} />
+        <Composition id="F01Act3" component={F01Act3} durationInFrames={F01_ACT3_FRAMES} fps={30} width={1920} height={1080} />
+        <Composition id="F01Act4" component={F01Act4} durationInFrames={F01_ACT4_FRAMES} fps={30} width={1920} height={1080} />
+        <Composition id="F01Payoff" component={F01Payoff} durationInFrames={F01_PAYOFF_FRAMES} fps={30} width={1920} height={1080} />
+        <Composition id="F01Film" component={F01Film} durationInFrames={F01_FILM_FRAMES} fps={30} width={1920} height={1080} />
       </Folder>
       <Folder name="Templates">
         <Composition

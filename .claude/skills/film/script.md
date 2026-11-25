@@ -8,7 +8,7 @@ One row per shot or beat:
 - Speakers: NARRATOR, named historical characters, MR. SURE (one interruption max), PROOF (rare).
 - Every row has a SEE entry that is funny or moving the story on its own. A line that only works heard is not finished: find its picture.
 - Scene header for each new place/time: where, when and why we're here, said inside the scene, in one line.
-- Word budget: narrator about 180-190 wpm; dialogue lines short. Count words per act and total; the timing column must add up.
+- Word budget: count the narrator at about 175 wpm average (quick story lines ~180, slower punchlines and big moments); dialogue lines short. Count words per act and total; the timing column must add up.
 
 ## Writing rules
 **Story**
@@ -51,3 +51,14 @@ One row per shot or beat:
 
 ## Table read before the creator sees it
 Generate a quick TTS read of the script (narrator + character voices, voice/tts.py via Slurm) and listen for: lines that are hard to say, jokes that need a pause the timing lacks, names that are mispronounced (add them to the pronunciation list in sound.md), stretches that drag. Revise into a new version. Then send the creator the script plus the counts above.
+
+## Narrator voice: the Historically lesson (creator, 2026-11-24)
+Learned from Historically's transcripts (we learn the devices, never copy their lines or bits). Facts and events still carry the comedy; these are the seasoning.
+- **Write it spoken, not written.** Short pieces, contractions, casual openers ("So…", "Yep.", "Slight problem, though:", "The catch?"). Read every narrator line aloud: if nobody would say it that way, rewrite it.
+- **Dry one-line buttons after an absurd fact** ("Lucky guy. Or so he thought."). One to four words, flat, never explained. At most one every 30-40 s, and never two in a row.
+- **Modern analogies for old systems** ("a phone with a million contacts and no search bar"). Only when they make an old idea instantly clear.
+- **Thought bubbles in a line** ("Peruggia's like: 'Wait, what?'") and labels ("Spoiler:", "a whopping…").
+- **Running bits and callbacks** (the "Sorry, I mean…" name-correction pattern; a counter).
+- **Stretched words** ("a veeery expensive") once or twice a film, on the punch word.
+- **Never:** "haha" or written laughter, shouted meme words, fake TTS laughs, jokes on real people's names, or an aside that adds a fact or claim the sources don't support.
+- Budget: about 8-12 asides in a 9-minute film. Mark each in the script so the voice pass treats it as a button.

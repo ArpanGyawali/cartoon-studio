@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/remotion/public/films/F01/voice/r051_peruggia.wav",
+    "duration": 2.72
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.10, "value": "X" },
+    { "start": 0.10, "end": 0.18, "value": "A" },
+    { "start": 0.18, "end": 0.25, "value": "B" },
+    { "start": 0.25, "end": 0.33, "value": "A" },
+    { "start": 0.33, "end": 0.57, "value": "B" },
+    { "start": 0.57, "end": 0.64, "value": "C" },
+    { "start": 0.64, "end": 0.71, "value": "E" },
+    { "start": 0.71, "end": 1.20, "value": "B" },
+    { "start": 1.20, "end": 1.27, "value": "C" },
+    { "start": 1.27, "end": 1.65, "value": "B" },
+    { "start": 1.65, "end": 1.73, "value": "A" },
+    { "start": 1.73, "end": 1.93, "value": "B" },
+    { "start": 1.93, "end": 2.01, "value": "A" },
+    { "start": 2.01, "end": 2.25, "value": "C" },
+    { "start": 2.25, "end": 2.32, "value": "B" },
+    { "start": 2.32, "end": 2.46, "value": "C" },
+    { "start": 2.46, "end": 2.60, "value": "B" },
+    { "start": 2.60, "end": 2.72, "value": "X" }
+  ]
+}

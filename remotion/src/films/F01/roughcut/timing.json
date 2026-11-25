@@ -1,0 +1,2917 @@
+{
+"total": 18011,
+"rows": [
+{
+"row": "1",
+"act": "COLD OPEN",
+"to": 120,
+"hold": 0.0,
+"planned": 4,
+"lines": [],
+"visualOnly": true,
+"from": 0
+},
+{
+"row": "2",
+"act": "COLD OPEN",
+"to": 180,
+"hold": 0.0,
+"planned": 2,
+"lines": [],
+"visualOnly": true,
+"from": 120
+},
+{
+"row": "3",
+"act": "COLD OPEN",
+"to": 240,
+"hold": 0.0,
+"planned": 2,
+"lines": [],
+"visualOnly": true,
+"from": 180
+},
+{
+"row": "4",
+"act": "COLD OPEN",
+"to": 336,
+"hold": 0.0,
+"planned": 3,
+"lines": [
+"r004_plumber",
+"r004_peruggia"
+],
+"visualOnly": false,
+"from": 240
+},
+{
+"row": "5",
+"act": "COLD OPEN",
+"to": 392,
+"hold": 0.0,
+"planned": 2,
+"lines": [
+"r005_plumber"
+],
+"visualOnly": false,
+"from": 336
+},
+{
+"row": "6",
+"act": "COLD OPEN",
+"to": 482,
+"hold": 0.6666666666666666,
+"planned": 3,
+"lines": [],
+"visualOnly": true,
+"from": 392
+},
+{
+"row": "7",
+"act": "COLD OPEN",
+"to": 677,
+"hold": 0.0,
+"planned": 6,
+"lines": [
+"r007_narrator_a",
+"r007_narrator_b"
+],
+"visualOnly": false,
+"from": 482
+},
+{
+"row": "8",
+"act": "COLD OPEN",
+"to": 851,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r008_guard",
+"r008_narrator"
+],
+"visualOnly": false,
+"from": 677
+},
+{
+"row": "9",
+"act": "COLD OPEN",
+"to": 1150,
+"hold": 0.0,
+"planned": 10,
+"lines": [
+"r009_narrator_a",
+"r009_narrator_b"
+],
+"visualOnly": false,
+"from": 851
+},
+{
+"row": "10",
+"act": "ACT 1: THE JOB",
+"to": 1493,
+"hold": 0.0,
+"planned": 7,
+"lines": [
+"r010_narrator",
+"r010_narrator_b",
+"r010_coworker"
+],
+"visualOnly": false,
+"from": 1150
+},
+{
+"row": "11",
+"act": "ACT 1: THE JOB",
+"to": 1599,
+"hold": 1.0,
+"planned": 5,
+"lines": [
+"r011_peruggia"
+],
+"visualOnly": false,
+"from": 1493
+},
+{
+"row": "12",
+"act": "ACT 1: THE JOB",
+"to": 1791,
+"hold": 0.0,
+"planned": 7,
+"lines": [
+"r012_narrator"
+],
+"visualOnly": false,
+"from": 1599
+},
+{
+"row": "13",
+"act": "ACT 1: THE JOB",
+"to": 2438,
+"hold": 0.0,
+"planned": 19,
+"lines": [
+"r013_narrator"
+],
+"visualOnly": false,
+"from": 1791
+},
+{
+"row": "14",
+"act": "ACT 1: THE JOB",
+"to": 2764,
+"hold": 0.0,
+"planned": 8,
+"lines": [
+"r014_narrator",
+"r014_official",
+"r014_narrator_b"
+],
+"visualOnly": false,
+"from": 2438
+},
+{
+"row": "15",
+"act": "ACT 1: THE JOB",
+"to": 3039,
+"hold": 0.0,
+"planned": 6,
+"lines": [
+"r015_narrator"
+],
+"visualOnly": false,
+"from": 2764
+},
+{
+"row": "16",
+"act": "ACT 1: THE JOB",
+"to": 3157,
+"hold": 0.0,
+"planned": 7,
+"lines": [
+"r016_chief"
+],
+"visualOnly": false,
+"from": 3039
+},
+{
+"row": "17",
+"act": "ACT 1: THE JOB",
+"to": 3307,
+"hold": 0.0,
+"planned": 5,
+"lines": [],
+"visualOnly": true,
+"from": 3157
+},
+{
+"row": "18",
+"act": "ACT 1: THE JOB",
+"to": 3462,
+"hold": 0.0,
+"planned": 6,
+"lines": [
+"r018_narrator"
+],
+"visualOnly": false,
+"from": 3307
+},
+{
+"row": "19",
+"act": "ACT 1: THE JOB",
+"to": 3702,
+"hold": 0.0,
+"planned": 8,
+"lines": [],
+"visualOnly": true,
+"from": 3462
+},
+{
+"row": "20",
+"act": "ACT 1: THE JOB",
+"to": 3835,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r020_narrator_a",
+"r020_narrator_b"
+],
+"visualOnly": false,
+"from": 3702
+},
+{
+"row": "21",
+"act": "ACT 1: THE JOB",
+"to": 4134,
+"hold": 0.0,
+"planned": 9,
+"lines": [
+"r021_narrator_a",
+"r021_narrator_b"
+],
+"visualOnly": false,
+"from": 3835
+},
+{
+"row": "22",
+"act": "ACT 1: THE JOB",
+"to": 4254,
+"hold": 0.0,
+"planned": 4,
+"lines": [],
+"visualOnly": true,
+"from": 4134
+},
+{
+"row": "23",
+"act": "ACT 1: THE JOB",
+"to": 4427,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r023_chief"
+],
+"visualOnly": false,
+"from": 4254
+},
+{
+"row": "24",
+"act": "ACT 1: THE JOB",
+"to": 4495,
+"hold": 0.0,
+"planned": 3,
+"lines": [
+"r024_narrator"
+],
+"visualOnly": false,
+"from": 4427
+},
+{
+"row": "25",
+"act": "ACT 1: THE JOB",
+"to": 4584,
+"hold": 0.0,
+"planned": 4,
+"lines": [
+"r025_beroud",
+"r025_guard"
+],
+"visualOnly": false,
+"from": 4495
+},
+{
+"row": "26",
+"act": "ACT 1: THE JOB",
+"to": 4744,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r026_guard",
+"r026_narrator"
+],
+"visualOnly": false,
+"from": 4584
+},
+{
+"row": "26b",
+"act": "ACT 1: THE JOB",
+"to": 4962,
+"hold": 0.0,
+"planned": 9,
+"lines": [
+"r026b_curator"
+],
+"visualOnly": false,
+"from": 4744
+},
+{
+"row": "27",
+"act": "ACT 2: THE HUNT",
+"to": 5348,
+"hold": 0.0,
+"planned": 11,
+"lines": [
+"r027_narrator"
+],
+"visualOnly": false,
+"from": 4962
+},
+{
+"row": "28",
+"act": "ACT 2: THE HUNT",
+"to": 5541,
+"hold": 0.0,
+"planned": 7,
+"lines": [
+"r028_newsboy"
+],
+"visualOnly": false,
+"from": 5348
+},
+{
+"row": "29",
+"act": "ACT 2: THE HUNT",
+"to": 5757,
+"hold": 0.0,
+"planned": 7,
+"lines": [
+"r029_narrator"
+],
+"visualOnly": false,
+"from": 5541
+},
+{
+"row": "30",
+"act": "ACT 2: THE HUNT",
+"to": 6177,
+"hold": 0.0,
+"planned": 9,
+"lines": [
+"r030_narrator_a",
+"r030_narrator_b"
+],
+"visualOnly": false,
+"from": 5757
+},
+{
+"row": "31",
+"act": "ACT 2: THE HUNT",
+"to": 6462,
+"hold": 0.0,
+"planned": 9,
+"lines": [
+"r031_narrator"
+],
+"visualOnly": false,
+"from": 6177
+},
+{
+"row": "32",
+"act": "ACT 2: THE HUNT",
+"to": 6632,
+"hold": 0.0,
+"planned": 6,
+"lines": [
+"r032_sure"
+],
+"visualOnly": false,
+"from": 6462
+},
+{
+"row": "33",
+"act": "ACT 2: THE HUNT",
+"to": 6727,
+"hold": 0.0,
+"planned": 6,
+"lines": [
+"r033_narrator"
+],
+"visualOnly": false,
+"from": 6632
+},
+{
+"row": "34",
+"act": "ACT 2: THE HUNT",
+"to": 6852,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r034_narrator"
+],
+"visualOnly": false,
+"from": 6727
+},
+{
+"row": "35",
+"act": "ACT 2: THE HUNT",
+"to": 7097,
+"hold": 0.0,
+"planned": 8,
+"lines": [
+"r035_narrator"
+],
+"visualOnly": false,
+"from": 6852
+},
+{
+"row": "36",
+"act": "ACT 2: THE HUNT",
+"to": 7346,
+"hold": 0.0,
+"planned": 8,
+"lines": [
+"r036_narrator"
+],
+"visualOnly": false,
+"from": 7097
+},
+{
+"row": "37",
+"act": "ACT 2: THE HUNT",
+"to": 7625,
+"hold": 1.0,
+"planned": 7,
+"lines": [
+"r037_magistrate",
+"r037_picasso",
+"r037_narrator"
+],
+"visualOnly": false,
+"from": 7346
+},
+{
+"row": "38",
+"act": "ACT 2: THE HUNT",
+"to": 7788,
+"hold": 0.0,
+"planned": 6,
+"lines": [
+"r038_narrator"
+],
+"visualOnly": false,
+"from": 7625
+},
+{
+"row": "39",
+"act": "ACT 2: THE HUNT",
+"to": 8210,
+"hold": 0.0,
+"planned": 13,
+"lines": [
+"r039_narrator_a",
+"r039_narrator_b",
+"r039_singers"
+],
+"visualOnly": false,
+"from": 7788
+},
+{
+"row": "40",
+"act": "ACT 2: THE HUNT",
+"to": 8389,
+"hold": 0.0,
+"planned": 6,
+"lines": [
+"r040_narrator"
+],
+"visualOnly": false,
+"from": 8210
+},
+{
+"row": "41",
+"act": "ACT 2: THE HUNT",
+"to": 8546,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r041_detective",
+"r041_peruggia"
+],
+"visualOnly": false,
+"from": 8389
+},
+{
+"row": "42",
+"act": "ACT 2: THE HUNT",
+"to": 8631,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r042_narrator"
+],
+"visualOnly": false,
+"from": 8546
+},
+{
+"row": "43",
+"act": "ACT 2: THE HUNT",
+"to": 8895,
+"hold": 0.0,
+"planned": 8,
+"lines": [
+"r043_narrator",
+"r043_peruggia"
+],
+"visualOnly": false,
+"from": 8631
+},
+{
+"row": "44",
+"act": "ACT 2: THE HUNT",
+"to": 9451,
+"hold": 1.5,
+"planned": 16,
+"lines": [
+"r044_narrator_a",
+"r044_narrator_b"
+],
+"visualOnly": false,
+"from": 8895
+},
+{
+"row": "45",
+"act": "ACT 3: STUCK",
+"to": 9812,
+"hold": 0.0,
+"planned": 12,
+"lines": [
+"r045_narrator_a",
+"r045_narrator_b",
+"r045_narrator_c"
+],
+"visualOnly": false,
+"from": 9451
+},
+{
+"row": "46",
+"act": "ACT 3: STUCK",
+"to": 9946,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r046_narrator"
+],
+"visualOnly": false,
+"from": 9812
+},
+{
+"row": "47",
+"act": "ACT 3: STUCK",
+"to": 10346,
+"hold": 0.0,
+"planned": 12,
+"lines": [
+"r047_narrator_a",
+"r047_narrator_b"
+],
+"visualOnly": false,
+"from": 9946
+},
+{
+"row": "48",
+"act": "ACT 3: STUCK",
+"to": 10928,
+"hold": 0.0,
+"planned": 15,
+"lines": [
+"r048_narrator_a",
+"r048_peruggia",
+"r048_narrator_b",
+"r048_narrator_c"
+],
+"visualOnly": false,
+"from": 10346
+},
+{
+"row": "49",
+"act": "ACT 3: STUCK",
+"to": 11044,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r049_geri",
+"r049_poggi"
+],
+"visualOnly": false,
+"from": 10928
+},
+{
+"row": "49b",
+"act": "ACT 3: STUCK",
+"to": 11206,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r049b_narrator"
+],
+"visualOnly": false,
+"from": 11044
+},
+{
+"row": "50",
+"act": "ACT 3: STUCK",
+"to": 11307,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r050_peruggia"
+],
+"visualOnly": false,
+"from": 11206
+},
+{
+"row": "51",
+"act": "ACT 3: STUCK",
+"to": 11532,
+"hold": 0.0,
+"planned": 8,
+"lines": [
+"r051_geri_a",
+"r051_peruggia",
+"r051_geri_b"
+],
+"visualOnly": false,
+"from": 11307
+},
+{
+"row": "52",
+"act": "ACT 3: STUCK",
+"to": 11657,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r052_narrator"
+],
+"visualOnly": false,
+"from": 11532
+},
+{
+"row": "53",
+"act": "ACT 3: STUCK",
+"to": 11957,
+"hold": 0.0,
+"planned": 10,
+"lines": [],
+"visualOnly": true,
+"from": 11657
+},
+{
+"row": "54",
+"act": "ACT 3: STUCK",
+"to": 12276,
+"hold": 0.0,
+"planned": 11,
+"lines": [
+"r054_geri",
+"r054_narrator"
+],
+"visualOnly": false,
+"from": 11957
+},
+{
+"row": "55",
+"act": "ACT 3: STUCK",
+"to": 12580,
+"hold": 0.0,
+"planned": 7,
+"lines": [
+"r055_poggi",
+"r055_geri"
+],
+"visualOnly": false,
+"from": 12276
+},
+{
+"row": "56",
+"act": "ACT 3: STUCK",
+"to": 12746,
+"hold": 0.0,
+"planned": 6,
+"lines": [
+"r056_clerk"
+],
+"visualOnly": false,
+"from": 12580
+},
+{
+"row": "57",
+"act": "ACT 3: STUCK",
+"to": 13079,
+"hold": 0.0,
+"planned": 8,
+"lines": [
+"r057_narrator",
+"r057_narrator_b"
+],
+"visualOnly": false,
+"from": 12746
+},
+{
+"row": "58",
+"act": "ACT 3: STUCK",
+"to": 13487,
+"hold": 0.0,
+"planned": 10,
+"lines": [
+"r058_narrator_w",
+"r058_peruggia",
+"r058_narrator_a",
+"r058_narrator_b"
+],
+"visualOnly": false,
+"from": 13079
+},
+{
+"row": "57b",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 13885,
+"hold": 0.0,
+"planned": 12,
+"lines": [
+"r057b_narrator",
+"r057b_official"
+],
+"visualOnly": false,
+"from": 13487
+},
+{
+"row": "59",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 14366,
+"hold": 0.0,
+"planned": 7,
+"lines": [
+"r059_narrator_a",
+"r059_narrator_b",
+"r059_narrator_c",
+"r059_narrator_d"
+],
+"visualOnly": false,
+"from": 13885
+},
+{
+"row": "60",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 14552,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r060_narrator"
+],
+"visualOnly": false,
+"from": 14366
+},
+{
+"row": "61",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 14687,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r061_narrator"
+],
+"visualOnly": false,
+"from": 14552
+},
+{
+"row": "62",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 14763,
+"hold": 0.0,
+"planned": 4,
+"lines": [
+"r062_narrator"
+],
+"visualOnly": false,
+"from": 14687
+},
+{
+"row": "63",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 14993,
+"hold": 0.0,
+"planned": 7,
+"lines": [
+"r063_judge",
+"r063_peruggia"
+],
+"visualOnly": false,
+"from": 14763
+},
+{
+"row": "64",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 15228,
+"hold": 0.0,
+"planned": 8,
+"lines": [
+"r064_prosecutor"
+],
+"visualOnly": false,
+"from": 14993
+},
+{
+"row": "64b",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 15536,
+"hold": 0.0,
+"planned": 7,
+"lines": [
+"r064b_judge",
+"r064b_peruggia_a",
+"r064b_peruggia_b",
+"r064b_narrator"
+],
+"visualOnly": false,
+"from": 15228
+},
+{
+"row": "65",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 15884,
+"hold": 1.5,
+"planned": 12,
+"lines": [
+"r065_prosecutor",
+"r065_peruggia_a",
+"r065_peruggia_b"
+],
+"visualOnly": false,
+"from": 15536
+},
+{
+"row": "66",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 16056,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r066_lawyer"
+],
+"visualOnly": false,
+"from": 15884
+},
+{
+"row": "67",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 16796,
+"hold": 1.5,
+"planned": 16,
+"lines": [
+"r067_narrator_a",
+"r067_narrator_b",
+"r067_narrator_c"
+],
+"visualOnly": false,
+"from": 16056
+},
+{
+"row": "68",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 17068,
+"hold": 0.0,
+"planned": 9,
+"lines": [
+"r068_narrator"
+],
+"visualOnly": false,
+"from": 16796
+},
+{
+"row": "68b",
+"act": "ACT 4: THE RETURN AND THE TRIAL",
+"to": 17274,
+"hold": 0.0,
+"planned": 5,
+"lines": [
+"r068b_narrator_a",
+"r068b_narrator_b"
+],
+"visualOnly": false,
+"from": 17068
+},
+{
+"row": "69",
+"act": "PAYOFF",
+"to": 17614,
+"hold": 0.0,
+"planned": 11,
+"lines": [
+"r069_narrator"
+],
+"visualOnly": false,
+"from": 17274
+},
+{
+"row": "70",
+"act": "PAYOFF",
+"to": 18011,
+"hold": 0.0,
+"planned": 10,
+"lines": [
+"r070_narrator"
+],
+"visualOnly": false,
+"from": 17614
+}
+],
+"lines": [
+{
+"id": "r004_plumber",
+"row": "4",
+"speaker": "plumber",
+"text": "Lost your handle?",
+"file": "films/F01/voice/r004_plumber.wav",
+"vo": false,
+"onscreen": true,
+"at": 245,
+"speechOn": 248,
+"speechOff": 277,
+"fileFrames": 42,
+"hot": [
+2
+]
+},
+{
+"id": "r004_peruggia",
+"row": "4",
+"speaker": "peruggia",
+"text": "It fell off.",
+"file": "films/F01/voice/r004_peruggia.wav",
+"vo": false,
+"onscreen": true,
+"at": 284,
+"speechOn": 286,
+"speechOff": 312,
+"fileFrames": 33,
+"hot": []
+},
+{
+"id": "r005_plumber",
+"row": "5",
+"speaker": "plumber",
+"text": "There you go.",
+"file": "films/F01/voice/r005_plumber.wav",
+"vo": false,
+"onscreen": true,
+"at": 341,
+"speechOn": 344,
+"speechOff": 368,
+"fileFrames": 30,
+"hot": []
+},
+{
+"id": "r007_narrator_a",
+"row": "7",
+"speaker": "narrator",
+"text": "That man had just stolen the Mona Lisa.",
+"file": "films/F01/voice/r007_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 486,
+"speechOn": 490,
+"speechOff": 582,
+"fileFrames": 100,
+"hot": [
+6,
+7
+]
+},
+{
+"id": "r007_narrator_b",
+"row": "7",
+"speaker": "narrator",
+"text": "The plumber held the door.",
+"file": "films/F01/voice/r007_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 593,
+"speechOn": 597,
+"speechOff": 653,
+"fileFrames": 64,
+"hot": [
+1,
+4
+]
+},
+{
+"id": "r008_guard",
+"row": "8",
+"speaker": "guard",
+"text": "Photographers.",
+"file": "films/F01/voice/r008_guard.wav",
+"vo": false,
+"onscreen": true,
+"at": 682,
+"speechOn": 684,
+"speechOff": 708,
+"fileFrames": 29,
+"hot": [
+0
+]
+},
+{
+"id": "r008_narrator",
+"row": "8",
+"speaker": "narrator",
+"text": "And nobody noticed she was gone... for more than a day.",
+"file": "films/F01/voice/r008_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 715,
+"speechOn": 717,
+"speechOff": 827,
+"fileFrames": 116,
+"hot": [
+1,
+2,
+5
+]
+},
+{
+"id": "r009_narrator_a",
+"row": "9",
+"speaker": "narrator",
+"text": "This is the clumsiest perfect crime in history. Why do it? Hero? Thief? Or a man who just wanted to get rich?",
+"file": "films/F01/voice/r009_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 853,
+"speechOn": 858,
+"speechOff": 1079,
+"fileFrames": 228,
+"hot": [
+3,
+4,
+11,
+12,
+21
+]
+},
+{
+"id": "r009_narrator_b",
+"row": "9",
+"speaker": "narrator",
+"text": "Hold that thought.",
+"file": "films/F01/voice/r009_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 1097,
+"speechOn": 1101,
+"speechOff": 1126,
+"fileFrames": 38,
+"hot": []
+},
+{
+"id": "r010_narrator",
+"row": "10",
+"speaker": "narrator",
+"text": "Meet Vincenzo Peruggia. Italian, five foot three, house painter in Paris.",
+"file": "films/F01/voice/r010_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 1153,
+"speechOn": 1158,
+"speechOff": 1280,
+"fileFrames": 130,
+"hot": [
+1,
+2,
+3,
+10
+]
+},
+{
+"id": "r010_narrator_b",
+"row": "10",
+"speaker": "narrator",
+"text": "And soon, the owner of the worst idea in Paris.",
+"file": "films/F01/voice/r010_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 1285,
+"speechOn": 1291,
+"speechOff": 1403,
+"fileFrames": 121,
+"hot": [
+6,
+9
+]
+},
+{
+"id": "r010_coworker",
+"row": "10",
+"speaker": "coworker",
+"text": "Oi! Macaroni!",
+"file": "films/F01/voice/r010_coworker.wav",
+"vo": false,
+"onscreen": true,
+"at": 1410,
+"speechOn": 1412,
+"speechOff": 1451,
+"fileFrames": 45,
+"hot": [
+1
+]
+},
+{
+"id": "r011_peruggia",
+"row": "11",
+"speaker": "peruggia",
+"text": "The best paintings? Italian.",
+"file": "films/F01/voice/r011_peruggia.wav",
+"vo": false,
+"onscreen": true,
+"at": 1494,
+"speechOn": 1500,
+"speechOff": 1551,
+"fileFrames": 59,
+"hot": [
+3
+]
+},
+{
+"id": "r012_narrator",
+"row": "12",
+"speaker": "narrator",
+"text": "He'd even worked at the Louvre, fitting its new glass cases. So he knew a few things.",
+"file": "films/F01/voice/r012_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 1601,
+"speechOn": 1606,
+"speechOff": 1773,
+"fileFrames": 175,
+"hot": [
+5,
+9
+]
+},
+{
+"id": "r013_narrator",
+"row": "13",
+"speaker": "narrator",
+"text": "Mondays, the museum was closed. Inside: just staff, in white smocks. In 1911, a white smock was a hi-vis vest. Put one on, and nobody asks. Fewer than a hundred and fifty guards... for a whopping quarter of a million objects. The paintings? On four hooks. And the photographers were allowed to take paintings off the wall... without signing them out.",
+"file": "films/F01/voice/r013_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 1796,
+"speechOn": 1798,
+"speechOff": 2420,
+"fileFrames": 627,
+"hot": [
+0,
+4,
+10,
+12,
+15,
+18,
+24,
+35,
+39,
+45,
+48,
+56
+]
+},
+{
+"id": "r014_narrator",
+"row": "14",
+"speaker": "narrator",
+"text": "One official, the story goes, put it like this:",
+"file": "films/F01/voice/r014_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 2435,
+"speechOn": 2446,
+"speechOff": 2532,
+"fileFrames": 101,
+"hot": []
+},
+{
+"id": "r014_official",
+"row": "14",
+"speaker": "official",
+"text": "Steal from the Louvre? You might as well steal the towers of Notre-Dame!",
+"file": "films/F01/voice/r014_official.wav",
+"vo": false,
+"onscreen": true,
+"at": 2539,
+"speechOn": 2542,
+"speechOff": 2684,
+"fileFrames": 148,
+"hot": [
+3,
+10,
+12
+]
+},
+{
+"id": "r014_narrator_b",
+"row": "14",
+"speaker": "narrator",
+"text": "Yeah... about that.",
+"file": "films/F01/voice/r014_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 2697,
+"speechOn": 2699,
+"speechOff": 2746,
+"fileFrames": 56,
+"hot": []
+},
+{
+"id": "r015_narrator",
+"row": "15",
+"speaker": "narrator",
+"text": "So. Monday, the twenty-first of August, 1911. Either he hid in a closet overnight... or, as he told the police, he just walked in.",
+"file": "films/F01/voice/r015_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 2764,
+"speechOn": 2772,
+"speechOff": 3021,
+"fileFrames": 261,
+"hot": [
+5,
+6,
+12,
+22
+]
+},
+{
+"id": "r016_chief",
+"row": "16",
+"speaker": "chief",
+"text": "They say she's worth a million and a half.",
+"file": "films/F01/voice/r016_chief.wav",
+"vo": false,
+"onscreen": true,
+"at": 3044,
+"speechOn": 3046,
+"speechOff": 3139,
+"fileFrames": 101,
+"hot": [
+5
+]
+},
+{
+"id": "r018_narrator",
+"row": "18",
+"speaker": "narrator",
+"text": "Slight problem, though: she was heavy. About two hundred pounds, with the box.",
+"file": "films/F01/voice/r018_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 3312,
+"speechOn": 3314,
+"speechOff": 3444,
+"fileFrames": 135,
+"hot": []
+},
+{
+"id": "r020_narrator_a",
+"row": "20",
+"speaker": "narrator",
+"text": "One last door. Locked.",
+"file": "films/F01/voice/r020_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 3707,
+"speechOn": 3710,
+"speechOff": 3749,
+"fileFrames": 47,
+"hot": [
+2,
+3
+]
+},
+{
+"id": "r020_narrator_b",
+"row": "20",
+"speaker": "narrator",
+"text": "You know who opened it.",
+"file": "films/F01/voice/r020_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 3764,
+"speechOn": 3767,
+"speechOff": 3817,
+"fileFrames": 56,
+"hot": [
+3
+]
+},
+{
+"id": "r021_narrator_a",
+"row": "21",
+"speaker": "narrator",
+"text": "Out through a side gate, onto the river. A witness saw a man with a flat parcel throw something into a ditch.",
+"file": "films/F01/voice/r021_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 3840,
+"speechOn": 3842,
+"speechOff": 4049,
+"fileFrames": 211,
+"hot": [
+21
+]
+},
+{
+"id": "r021_narrator_b",
+"row": "21",
+"speaker": "narrator",
+"text": "The door handle.",
+"file": "films/F01/voice/r021_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 4061,
+"speechOn": 4064,
+"speechOff": 4098,
+"fileFrames": 39,
+"hot": [
+1,
+2
+]
+},
+{
+"id": "r023_chief",
+"row": "23",
+"speaker": "chief",
+"text": "Ha! The bosses have taken her away. They think *we'd* steal her!",
+"file": "films/F01/voice/r023_chief.wav",
+"vo": false,
+"onscreen": true,
+"at": 4259,
+"speechOn": 4262,
+"speechOff": 4385,
+"fileFrames": 129,
+"hot": []
+},
+{
+"id": "r024_narrator",
+"row": "24",
+"speaker": "narrator",
+"text": "Monday passed. Nobody asked.",
+"file": "films/F01/voice/r024_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 4429,
+"speechOn": 4434,
+"speechOff": 4477,
+"fileFrames": 52,
+"hot": [
+1,
+2
+]
+},
+{
+"id": "r025_beroud",
+"row": "25",
+"speaker": "beroud",
+"text": "Where is she?",
+"file": "films/F01/voice/r025_beroud.wav",
+"vo": false,
+"onscreen": true,
+"at": 4500,
+"speechOn": 4502,
+"speechOff": 4533,
+"fileFrames": 37,
+"hot": []
+},
+{
+"id": "r025_guard",
+"row": "25",
+"speaker": "guard",
+"text": "Photographers.",
+"file": "films/F01/voice/r025_guard.wav",
+"vo": false,
+"onscreen": true,
+"at": 4540,
+"speechOn": 4542,
+"speechOff": 4566,
+"fileFrames": 29,
+"hot": [
+0
+]
+},
+{
+"id": "r026_guard",
+"row": "26",
+"speaker": "guard",
+"text": "...They don't have her.",
+"file": "films/F01/voice/r026_guard.wav",
+"vo": false,
+"onscreen": true,
+"at": 4589,
+"speechOn": 4592,
+"speechOff": 4632,
+"fileFrames": 46,
+"hot": []
+},
+{
+"id": "r026_narrator",
+"row": "26",
+"speaker": "narrator",
+"text": "The Mona Lisa was gone.",
+"file": "films/F01/voice/r026_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 4643,
+"speechOn": 4647,
+"speechOff": 4702,
+"fileFrames": 62,
+"hot": [
+1,
+2,
+4
+]
+},
+{
+"id": "r026b_curator",
+"row": "26b",
+"speaker": "curator",
+"text": "Why anyone would steal it is a mystery to me. In private hands, the picture is worthless.",
+"file": "films/F01/voice/r026b_curator.wav",
+"vo": false,
+"onscreen": true,
+"at": 4749,
+"speechOn": 4752,
+"speechOff": 4926,
+"fileFrames": 180,
+"hot": [
+16
+]
+},
+{
+"id": "r027_narrator",
+"row": "27",
+"speaker": "narrator",
+"text": "France lost its mind. The Louvre shut for a week. Sixty detectives. The borders? Checked. Ships searched, all the way to New York. Six and a half thousand 'Have you seen her?' leaflets. Huge rewards.",
+"file": "films/F01/voice/r027_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 4964,
+"speechOn": 4970,
+"speechOff": 5330,
+"fileFrames": 370,
+"hot": [
+0,
+3,
+5,
+14,
+21,
+22,
+32,
+34
+]
+},
+{
+"id": "r028_newsboy",
+"row": "28",
+"speaker": "newsboy",
+"text": "What audacious criminal, what maniac collector, what insane lover, has committed this abduction?!",
+"file": "films/F01/voice/r028_newsboy.wav",
+"vo": false,
+"onscreen": true,
+"at": 5353,
+"speechOn": 5356,
+"speechOff": 5523,
+"fileFrames": 173,
+"hot": [
+7,
+8
+]
+},
+{
+"id": "r029_narrator",
+"row": "29",
+"speaker": "narrator",
+"text": "The police had a clue: a thumbprint on the frame. The great Alphonse Bertillon himself was on the case.",
+"file": "films/F01/voice/r029_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 5545,
+"speechOn": 5548,
+"speechOff": 5739,
+"fileFrames": 199,
+"hot": [
+6,
+12,
+13
+]
+},
+{
+"id": "r030_narrator_a",
+"row": "30",
+"speaker": "narrator",
+"text": "They fingerprinted the whole staff. No match. Peruggia's prints were already on file, from an old arrest. The catch? You couldn't search the files by fingerprint.",
+"file": "films/F01/voice/r030_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 5760,
+"speechOn": 5764,
+"speechOff": 6024,
+"fileFrames": 267,
+"hot": [
+6,
+21,
+25
+]
+},
+{
+"id": "r030_narrator_b",
+"row": "30",
+"speaker": "narrator",
+"text": "Basically, a phone with a million contacts... and no search bar.",
+"file": "films/F01/voice/r030_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 6026,
+"speechOn": 6034,
+"speechOff": 6159,
+"fileFrames": 137,
+"hot": [
+5,
+9
+]
+},
+{
+"id": "r031_narrator",
+"row": "31",
+"speaker": "narrator",
+"text": "The papers had theories. An American millionaire! J.P. Morgan had to deny it. A German plot! She was spotted in Brazil. In Russia. In Japan.",
+"file": "films/F01/voice/r031_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 6179,
+"speechOn": 6184,
+"speechOff": 6444,
+"fileFrames": 269,
+"hot": [
+3,
+5,
+14,
+20,
+22,
+24
+]
+},
+{
+"id": "r032_sure",
+"row": "32",
+"speaker": "sure",
+"text": "Obviously a criminal mastermind. Monocle. Yacht. Secret gallery.",
+"file": "films/F01/voice/r032_sure.wav",
+"vo": false,
+"onscreen": true,
+"at": 6467,
+"speechOn": 6470,
+"speechOff": 6614,
+"fileFrames": 154,
+"hot": [
+3,
+4,
+5
+]
+},
+{
+"id": "r033_narrator",
+"row": "33",
+"speaker": "narrator",
+"text": "One room. Rue de l'Hôpital Saint-Louis.",
+"file": "films/F01/voice/r033_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 6633,
+"speechOn": 6640,
+"speechOff": 6709,
+"fileFrames": 84,
+"hot": [
+1,
+5
+]
+},
+{
+"id": "r034_narrator",
+"row": "34",
+"speaker": "narrator",
+"text": "But the police did arrest someone: the poet Guillaume Apollinaire.",
+"file": "films/F01/voice/r034_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 6727,
+"speechOn": 6734,
+"speechOff": 6834,
+"fileFrames": 115,
+"hot": [
+7,
+8,
+9
+]
+},
+{
+"id": "r035_narrator",
+"row": "35",
+"speaker": "narrator",
+"text": "Why him? Years earlier, his secretary had stolen little stone heads from the Louvre, and sold some to his friend... Pablo Picasso.",
+"file": "films/F01/voice/r035_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 6856,
+"speechOn": 6860,
+"speechOff": 7079,
+"fileFrames": 228,
+"hot": [
+9,
+10,
+13,
+21
+]
+},
+{
+"id": "r036_narrator",
+"row": "36",
+"speaker": "narrator",
+"text": "The story goes the two friends dragged the statues to the river at midnight... and couldn't bring themselves to throw them in.",
+"file": "films/F01/voice/r036_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 7100,
+"speechOn": 7104,
+"speechOff": 7328,
+"fileFrames": 233,
+"hot": [
+13
+]
+},
+{
+"id": "r037_magistrate",
+"row": "37",
+"speaker": "magistrate",
+"text": "Monsieur Picasso. Do you know this man?",
+"file": "films/F01/voice/r037_magistrate.wav",
+"vo": false,
+"onscreen": true,
+"at": 7351,
+"speechOn": 7354,
+"speechOff": 7425,
+"fileFrames": 77,
+"hot": [
+1
+]
+},
+{
+"id": "r037_picasso",
+"row": "37",
+"speaker": "picasso",
+"text": "I have never seen this man.",
+"file": "films/F01/voice/r037_picasso.wav",
+"vo": false,
+"onscreen": true,
+"at": 7450,
+"speechOn": 7455,
+"speechOff": 7516,
+"fileFrames": 70,
+"hot": [
+2
+]
+},
+{
+"id": "r037_narrator",
+"row": "37",
+"speaker": "narrator",
+"text": "Friendship. Beautiful thing.",
+"file": "films/F01/voice/r037_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 7529,
+"speechOn": 7531,
+"speechOff": 7577,
+"fileFrames": 53,
+"hot": [
+0
+]
+},
+{
+"id": "r038_narrator",
+"row": "38",
+"speaker": "narrator",
+"text": "Both were cleared. Neither had anything to do with the Mona Lisa.",
+"file": "films/F01/voice/r038_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 7624,
+"speechOn": 7632,
+"speechOff": 7752,
+"fileFrames": 131,
+"hot": [
+2,
+10,
+11
+]
+},
+{
+"id": "r039_narrator_a",
+"row": "39",
+"speaker": "narrator",
+"text": "Meanwhile, Paris queued up... to look at the empty wall. People left flowers. Franz Kafka came to see the nothing.",
+"file": "films/F01/voice/r039_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 7791,
+"speechOn": 7796,
+"speechOff": 8000,
+"fileFrames": 212,
+"hot": [
+1,
+9,
+12,
+14,
+19
+]
+},
+{
+"id": "r039_narrator_b",
+"row": "39",
+"speaker": "narrator",
+"text": "One cabaret song went:",
+"file": "films/F01/voice/r039_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 8005,
+"speechOn": 8015,
+"speechOff": 8053,
+"fileFrames": 55,
+"hot": []
+},
+{
+"id": "r039_singers",
+"row": "39",
+"speaker": "singers",
+"text": "She couldn't be stolen, we guard her all the time... except on Mondays!",
+"file": "films/F01/voice/r039_singers.wav",
+"vo": false,
+"onscreen": true,
+"at": 8060,
+"speechOn": 8062,
+"speechOff": 8192,
+"fileFrames": 136,
+"hot": [
+12
+]
+},
+{
+"id": "r040_narrator",
+"row": "40",
+"speaker": "narrator",
+"text": "Then the police knocked on Peruggia's door. His name was on the glass company's list.",
+"file": "films/F01/voice/r040_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 8214,
+"speechOn": 8218,
+"speechOff": 8371,
+"fileFrames": 165,
+"hot": [
+3,
+5,
+6,
+12
+]
+},
+{
+"id": "r041_detective",
+"row": "41",
+"speaker": "detective",
+"text": "Where were you on Monday morning?",
+"file": "films/F01/voice/r041_detective.wav",
+"vo": false,
+"onscreen": true,
+"at": 8394,
+"speechOn": 8396,
+"speechOff": 8458,
+"fileFrames": 67,
+"hot": [
+4
+]
+},
+{
+"id": "r041_peruggia",
+"row": "41",
+"speaker": "peruggia",
+"text": "I had another job that morning.",
+"file": "films/F01/voice/r041_peruggia.wav",
+"vo": false,
+"onscreen": true,
+"at": 8465,
+"speechOn": 8467,
+"speechOff": 8528,
+"fileFrames": 66,
+"hot": []
+},
+{
+"id": "r042_narrator",
+"row": "42",
+"speaker": "narrator",
+"text": "They believed him.",
+"file": "films/F01/voice/r042_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 8550,
+"speechOn": 8554,
+"speechOff": 8583,
+"fileFrames": 36,
+"hot": [
+1
+]
+},
+{
+"id": "r043_narrator",
+"row": "43",
+"speaker": "narrator",
+"text": "On the twenty-second of December, he wrote to his father.",
+"file": "films/F01/voice/r043_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 8632,
+"speechOn": 8638,
+"speechOff": 8747,
+"fileFrames": 119,
+"hot": [
+4
+]
+},
+{
+"id": "r043_peruggia",
+"row": "43",
+"speaker": "peruggia",
+"text": "I will make my fortune... and it will arrive in one shot.",
+"file": "films/F01/voice/r043_peruggia.wav",
+"vo": true,
+"onscreen": false,
+"at": 8752,
+"speechOn": 8756,
+"speechOff": 8877,
+"fileFrames": 128,
+"hot": [
+4
+]
+},
+{
+"id": "r044_narrator_a",
+"row": "44",
+"speaker": "narrator",
+"text": "That's when it hit him. He had the most wanted object on Earth. He couldn't hang it. He couldn't sell it. He couldn't even tell the neighbours. The curator had been right.",
+"file": "films/F01/voice/r044_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 8898,
+"speechOn": 8902,
+"speechOff": 9265,
+"fileFrames": 371,
+"hot": [
+12,
+31
+]
+},
+{
+"id": "r044_narrator_b",
+"row": "44",
+"speaker": "narrator",
+"text": "The perfect crime had become a veeery expensive tablecloth.",
+"file": "films/F01/voice/r044_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 9275,
+"speechOn": 9280,
+"speechOff": 9382,
+"fileFrames": 111,
+"hot": [
+1,
+8
+]
+},
+{
+"id": "r045_narrator_a",
+"row": "45",
+"speaker": "narrator",
+"text": "Two years went by.",
+"file": "films/F01/voice/r045_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 9455,
+"speechOn": 9458,
+"speechOff": 9499,
+"fileFrames": 48,
+"hot": []
+},
+{
+"id": "r045_narrator_b",
+"row": "45",
+"speaker": "narrator",
+"text": "Same room. Same roommate.",
+"file": "films/F01/voice/r045_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 9507,
+"speechOn": 9509,
+"speechOff": 9556,
+"fileFrames": 52,
+"hot": [
+1,
+3
+]
+},
+{
+"id": "r045_narrator_c",
+"row": "45",
+"speaker": "narrator",
+"text": "The damp worried him, so for a while a friend kept her. Then he built her a wooden case. With a false bottom.",
+"file": "films/F01/voice/r045_narrator_c.wav",
+"vo": false,
+"onscreen": false,
+"at": 9561,
+"speechOn": 9565,
+"speechOff": 9794,
+"fileFrames": 248,
+"hot": [
+1,
+21,
+22
+]
+},
+{
+"id": "r046_narrator",
+"row": "46",
+"speaker": "narrator",
+"text": "The Louvre gave up, and hung a Raphael in her place.",
+"file": "films/F01/voice/r046_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 9816,
+"speechOn": 9820,
+"speechOff": 9927,
+"fileFrames": 115,
+"hot": [
+1,
+7
+]
+},
+{
+"id": "r047_narrator_a",
+"row": "47",
+"speaker": "narrator",
+"text": "July 1913. He went to London, to the great dealer Duveen, and told him the whole story. For advice, he said. Duveen's advice: give it back to the Louvre.",
+"file": "films/F01/voice/r047_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 9948,
+"speechOn": 9954,
+"speechOff": 10243,
+"fileFrames": 299,
+"hot": [
+1,
+5,
+10,
+18,
+22,
+28
+]
+},
+{
+"id": "r047_narrator_b",
+"row": "47",
+"speaker": "narrator",
+"text": "Peruggia did not take the advice.",
+"file": "films/F01/voice/r047_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 10255,
+"speechOn": 10258,
+"speechOff": 10328,
+"fileFrames": 75,
+"hot": [
+5
+]
+},
+{
+"id": "r048_narrator_a",
+"row": "48",
+"speaker": "narrator",
+"text": "Then he spotted an advert from an art dealer in Florence.",
+"file": "films/F01/voice/r048_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 10350,
+"speechOn": 10354,
+"speechOff": 10462,
+"fileFrames": 116,
+"hot": [
+10
+]
+},
+{
+"id": "r048_peruggia",
+"row": "48",
+"speaker": "peruggia",
+"text": "The stolen work of Leonardo da Vinci is in my possession. It seems to belong to Italy, since its painter was an Italian.",
+"file": "films/F01/voice/r048_peruggia.wav",
+"vo": true,
+"onscreen": false,
+"at": 10469,
+"speechOn": 10471,
+"speechOff": 10701,
+"fileFrames": 235,
+"hot": [
+4,
+6,
+16,
+22
+]
+},
+{
+"id": "r048_narrator_b",
+"row": "48",
+"speaker": "narrator",
+"text": "He offered the dealer first refusal... and a twenty-five percent discount.",
+"file": "films/F01/voice/r048_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 10707,
+"speechOn": 10710,
+"speechOff": 10826,
+"fileFrames": 123,
+"hot": [
+10
+]
+},
+{
+"id": "r048_narrator_c",
+"row": "48",
+"speaker": "narrator",
+"text": "A discount. On the Mona Lisa.",
+"file": "films/F01/voice/r048_narrator_c.wav",
+"vo": false,
+"onscreen": false,
+"at": 10837,
+"speechOn": 10841,
+"speechOff": 10910,
+"fileFrames": 76,
+"hot": [
+1,
+4,
+5
+]
+},
+{
+"id": "r049_geri",
+"row": "49",
+"speaker": "geri",
+"text": "It's either a madman...",
+"file": "films/F01/voice/r049_geri.wav",
+"vo": false,
+"onscreen": true,
+"at": 10933,
+"speechOn": 10936,
+"speechOff": 10976,
+"fileFrames": 46,
+"hot": [
+3
+]
+},
+{
+"id": "r049_poggi",
+"row": "49",
+"speaker": "poggi",
+"text": "...or the Mona Lisa.",
+"file": "films/F01/voice/r049_poggi.wav",
+"vo": false,
+"onscreen": true,
+"at": 10983,
+"speechOn": 10985,
+"speechOff": 11026,
+"fileFrames": 47,
+"hot": [
+2,
+3
+]
+},
+{
+"id": "r049b_narrator",
+"row": "49b",
+"speaker": "narrator",
+"text": "The next day, he wrote to a dealer in Rome. Almost the same offer.",
+"file": "films/F01/voice/r049b_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 11049,
+"speechOn": 11052,
+"speechOff": 11188,
+"fileFrames": 142,
+"hot": [
+9
+]
+},
+{
+"id": "r050_peruggia",
+"row": "50",
+"speaker": "peruggia",
+"text": "It's the real one. I took it myself.",
+"file": "films/F01/voice/r050_peruggia.wav",
+"vo": false,
+"onscreen": true,
+"at": 11204,
+"speechOn": 11214,
+"speechOff": 11289,
+"fileFrames": 89,
+"hot": [
+2
+]
+},
+{
+"id": "r051_geri_a",
+"row": "51",
+"speaker": "geri",
+"text": "And you want...?",
+"file": "films/F01/voice/r051_geri_a.wav",
+"vo": false,
+"onscreen": true,
+"at": 11312,
+"speechOn": 11314,
+"speechOff": 11340,
+"fileFrames": 32,
+"hot": []
+},
+{
+"id": "r051_peruggia",
+"row": "51",
+"speaker": "peruggia",
+"text": "Five hundred thousand lire. For expenses.",
+"file": "films/F01/voice/r051_peruggia.wav",
+"vo": false,
+"onscreen": true,
+"at": 11345,
+"speechOn": 11349,
+"speechOff": 11423,
+"fileFrames": 82,
+"hot": [
+5
+]
+},
+{
+"id": "r051_geri_b",
+"row": "51",
+"speaker": "geri",
+"text": "That's fine. That's not too high.",
+"file": "films/F01/voice/r051_geri_b.wav",
+"vo": false,
+"onscreen": true,
+"at": 11450,
+"speechOn": 11453,
+"speechOff": 11514,
+"fileFrames": 67,
+"hot": [
+1
+]
+},
+{
+"id": "r052_narrator",
+"row": "52",
+"speaker": "narrator",
+"text": "Next day: room twenty, a cheap hotel near the station.",
+"file": "films/F01/voice/r052_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 11535,
+"speechOn": 11540,
+"speechOff": 11639,
+"fileFrames": 108,
+"hot": [
+2,
+6
+]
+},
+{
+"id": "r054_geri",
+"row": "54",
+"speaker": "geri",
+"text": "To our astonished eyes, the divine Mona Lisa appeared, intact and marvellously preserved.",
+"file": "films/F01/voice/r054_geri.wav",
+"vo": true,
+"onscreen": false,
+"at": 11960,
+"speechOn": 11964,
+"speechOff": 12131,
+"fileFrames": 174,
+"hot": [
+2,
+5,
+6,
+7
+]
+},
+{
+"id": "r054_narrator",
+"row": "54",
+"speaker": "narrator",
+"text": "Geri said Peruggia smiled... as if he'd painted it himself.",
+"file": "films/F01/voice/r054_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 12134,
+"speechOn": 12140,
+"speechOff": 12252,
+"fileFrames": 122,
+"hot": [
+2
+]
+},
+{
+"id": "r055_poggi",
+"row": "55",
+"speaker": "poggi",
+"text": "The light in here is very poor. Let's take her to the Uffizi, to compare.",
+"file": "films/F01/voice/r055_poggi.wav",
+"vo": false,
+"onscreen": true,
+"at": 12281,
+"speechOn": 12284,
+"speechOff": 12437,
+"fileFrames": 160,
+"hot": [
+6,
+12
+]
+},
+{
+"id": "r055_geri",
+"row": "55",
+"speaker": "geri",
+"text": "And may I say: what a patriot.",
+"file": "films/F01/voice/r055_geri.wav",
+"vo": false,
+"onscreen": true,
+"at": 12443,
+"speechOn": 12446,
+"speechOff": 12520,
+"fileFrames": 81,
+"hot": [
+6
+]
+},
+{
+"id": "r056_clerk",
+"row": "56",
+"speaker": "clerk",
+"text": "Excuse me! Where are you going with that? Is that hotel property?",
+"file": "films/F01/voice/r056_clerk.wav",
+"vo": false,
+"onscreen": true,
+"at": 12585,
+"speechOn": 12588,
+"speechOff": 12710,
+"fileFrames": 128,
+"hot": [
+10,
+11
+]
+},
+{
+"id": "r057_narrator",
+"row": "57",
+"speaker": "narrator",
+"text": "At the Uffizi, Poggi compared the tiny cracks in the paint with the Louvre's photographs. They matched. It was really her.",
+"file": "films/F01/voice/r057_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 12750,
+"speechOn": 12754,
+"speechOff": 12964,
+"fileFrames": 218,
+"hot": [
+2,
+3,
+13
+]
+},
+{
+"id": "r057_narrator_b",
+"row": "57",
+"speaker": "narrator",
+"text": "So they told the police.",
+"file": "films/F01/voice/r057_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 12990,
+"speechOn": 12994,
+"speechOff": 13043,
+"fileFrames": 56,
+"hot": []
+},
+{
+"id": "r058_narrator_w",
+"row": "58",
+"speaker": "narrator",
+"text": "Peruggia was still at his hotel. Waiting for Geri... and his reward.",
+"file": "films/F01/voice/r058_narrator_w.wav",
+"vo": false,
+"onscreen": false,
+"at": 13084,
+"speechOn": 13086,
+"speechOff": 13206,
+"fileFrames": 125,
+"hot": [
+5,
+8
+]
+},
+{
+"id": "r058_peruggia",
+"row": "58",
+"speaker": "peruggia",
+"text": "Me?",
+"file": "films/F01/voice/r058_peruggia.wav",
+"vo": false,
+"onscreen": true,
+"at": 13246,
+"speechOn": 13248,
+"speechOff": 13265,
+"fileFrames": 22,
+"hot": []
+},
+{
+"id": "r058_narrator_a",
+"row": "58",
+"speaker": "narrator",
+"text": "He'd assumed nobody in Italy could charge him for a theft in France.",
+"file": "films/F01/voice/r058_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 13270,
+"speechOn": 13274,
+"speechOff": 13397,
+"fileFrames": 131,
+"hot": [
+2,
+4,
+12
+]
+},
+{
+"id": "r058_narrator_b",
+"row": "58",
+"speaker": "narrator",
+"text": "Italian law disagreed.",
+"file": "films/F01/voice/r058_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 13409,
+"speechOn": 13412,
+"speechOff": 13448,
+"fileFrames": 42,
+"hot": [
+0,
+1,
+2
+]
+},
+{
+"id": "r057b_narrator",
+"row": "57b",
+"speaker": "narrator",
+"text": "When the news reached Paris, the story goes, one Louvre curator heard it at dinner, called it impossible, and hung up. The Louvre's statement:",
+"file": "films/F01/voice/r057b_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 13492,
+"speechOn": 13494,
+"speechOff": 13734,
+"fileFrames": 252,
+"hot": [
+4,
+9,
+14,
+22,
+23
+]
+},
+{
+"id": "r057b_official",
+"row": "57b",
+"speaker": "official",
+"text": "The curators wish to say nothing... until they have seen the painting.",
+"file": "films/F01/voice/r057b_official.wav",
+"vo": true,
+"onscreen": false,
+"at": 13741,
+"speechOn": 13744,
+"speechOff": 13867,
+"fileFrames": 129,
+"hot": [
+5
+]
+},
+{
+"id": "r059_narrator_a",
+"row": "59",
+"speaker": "narrator",
+"text": "Italy gave her back. But first, she went on tour, as La Gioconda.",
+"file": "films/F01/voice/r059_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 13889,
+"speechOn": 13892,
+"speechOff": 14022,
+"fileFrames": 138,
+"hot": [
+0,
+11,
+12
+]
+},
+{
+"id": "r059_narrator_b",
+"row": "59",
+"speaker": "narrator",
+"text": "Sorry: La Joconde.",
+"file": "films/F01/voice/r059_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 14035,
+"speechOn": 14037,
+"speechOff": 14072,
+"fileFrames": 40,
+"hot": [
+2
+]
+},
+{
+"id": "r059_narrator_c",
+"row": "59",
+"speaker": "narrator",
+"text": "Sorry: the Mona Lisa. Same lady, three passports.",
+"file": "films/F01/voice/r059_narrator_c.wav",
+"vo": false,
+"onscreen": false,
+"at": 14082,
+"speechOn": 14087,
+"speechOff": 14180,
+"fileFrames": 102,
+"hot": [
+2,
+3,
+7
+]
+},
+{
+"id": "r059_narrator_d",
+"row": "59",
+"speaker": "narrator",
+"text": "On the fourth of January, 1914, she returned to the very same wall...",
+"file": "films/F01/voice/r059_narrator_d.wav",
+"vo": false,
+"onscreen": false,
+"at": 14191,
+"speechOn": 14195,
+"speechOff": 14327,
+"fileFrames": 140,
+"hot": [
+4,
+5,
+12
+]
+},
+{
+"id": "r060_narrator",
+"row": "60",
+"speaker": "narrator",
+"text": "...and more than a hundred thousand people came in two days to see her.",
+"file": "films/F01/voice/r060_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 14368,
+"speechOn": 14374,
+"speechOff": 14513,
+"fileFrames": 148,
+"hot": []
+},
+{
+"id": "r061_narrator",
+"row": "61",
+"speaker": "narrator",
+"text": "The theft had turned a celebrated painting into a global celebrity.",
+"file": "films/F01/voice/r061_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 14554,
+"speechOn": 14560,
+"speechOff": 14669,
+"fileFrames": 121,
+"hot": [
+10
+]
+},
+{
+"id": "r062_narrator",
+"row": "62",
+"speaker": "narrator",
+"text": "June 1914. The trial.",
+"file": "films/F01/voice/r062_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 14692,
+"speechOn": 14694,
+"speechOff": 14745,
+"fileFrames": 56,
+"hot": [
+1,
+3
+]
+},
+{
+"id": "r063_judge",
+"row": "63",
+"speaker": "judge",
+"text": "Why did you take it?",
+"file": "films/F01/voice/r063_judge.wav",
+"vo": false,
+"onscreen": true,
+"at": 14768,
+"speechOn": 14770,
+"speechOff": 14814,
+"fileFrames": 49,
+"hot": []
+},
+{
+"id": "r063_peruggia",
+"row": "63",
+"speaker": "peruggia",
+"text": "For Italy! I saw it in a book: carts full of paintings, leaving Italy for France!",
+"file": "films/F01/voice/r063_peruggia.wav",
+"vo": false,
+"onscreen": true,
+"at": 14820,
+"speechOn": 14823,
+"speechOff": 14975,
+"fileFrames": 158,
+"hot": [
+1,
+13,
+15
+]
+},
+{
+"id": "r064_prosecutor",
+"row": "64",
+"speaker": "prosecutor",
+"text": "Leonardo brought it to France himself. King Francis the First bought it. Four hundred years ago.",
+"file": "films/F01/voice/r064_prosecutor.wav",
+"vo": false,
+"onscreen": true,
+"at": 15013,
+"speechOn": 15016,
+"speechOff": 15180,
+"fileFrames": 170,
+"hot": [
+4,
+7
+]
+},
+{
+"id": "r064b_judge",
+"row": "64b",
+"speaker": "judge",
+"text": "And why that painting?",
+"file": "films/F01/voice/r064b_judge.wav",
+"vo": false,
+"onscreen": true,
+"at": 15233,
+"speechOn": 15236,
+"speechOff": 15276,
+"fileFrames": 47,
+"hot": []
+},
+{
+"id": "r064b_peruggia_a",
+"row": "64b",
+"speaker": "peruggia",
+"text": "First I wanted a Raphael. Too big.",
+"file": "films/F01/voice/r064b_peruggia_a.wav",
+"vo": false,
+"onscreen": true,
+"at": 15273,
+"speechOn": 15285,
+"speechOff": 15357,
+"fileFrames": 87,
+"hot": [
+4,
+6
+]
+},
+{
+"id": "r064b_peruggia_b",
+"row": "64b",
+"speaker": "peruggia",
+"text": "The Mona Lisa was smaller. Easier to carry.",
+"file": "films/F01/voice/r064b_peruggia_b.wav",
+"vo": false,
+"onscreen": true,
+"at": 15370,
+"speechOn": 15372,
+"speechOff": 15461,
+"fileFrames": 94,
+"hot": [
+1,
+2,
+4,
+7
+]
+},
+{
+"id": "r064b_narrator",
+"row": "64b",
+"speaker": "narrator",
+"text": "Patriotism. Travel size.",
+"file": "films/F01/voice/r064b_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 15474,
+"speechOn": 15476,
+"speechOff": 15518,
+"fileFrames": 51,
+"hot": [
+1
+]
+},
+{
+"id": "r065_prosecutor",
+"row": "65",
+"speaker": "prosecutor",
+"text": "And your visit to London? To the dealer Duveen?",
+"file": "films/F01/voice/r065_prosecutor.wav",
+"vo": false,
+"onscreen": true,
+"at": 15541,
+"speechOn": 15544,
+"speechOff": 15630,
+"fileFrames": 92,
+"hot": [
+4,
+8
+]
+},
+{
+"id": "r065_peruggia_a",
+"row": "65",
+"speaker": "peruggia",
+"text": "Me? Sell the Mona Lisa to the English? Who says so? It's false!",
+"file": "films/F01/voice/r065_peruggia_a.wav",
+"vo": false,
+"onscreen": true,
+"at": 15636,
+"speechOn": 15639,
+"speechOff": 15752,
+"fileFrames": 120,
+"hot": [
+3,
+4,
+7,
+12
+]
+},
+{
+"id": "r065_peruggia_b",
+"row": "65",
+"speaker": "peruggia",
+"text": "Duveen didn't take me seriously.",
+"file": "films/F01/voice/r065_peruggia_b.wav",
+"vo": false,
+"onscreen": true,
+"at": 15762,
+"speechOn": 15767,
+"speechOff": 15821,
+"fileFrames": 63,
+"hot": [
+4
+]
+},
+{
+"id": "r066_lawyer",
+"row": "66",
+"speaker": "lawyer",
+"text": "Nobody wants this man found guilty!",
+"file": "films/F01/voice/r066_lawyer.wav",
+"vo": false,
+"onscreen": true,
+"at": 15889,
+"speechOn": 15892,
+"speechOff": 15957,
+"fileFrames": 72,
+"hot": [
+0
+]
+},
+{
+"id": "r067_narrator_a",
+"row": "67",
+"speaker": "narrator",
+"text": "So which was he? To Florence, he wrote about Italy. To his father, about a fortune. He told the court's doctor he was sure Italy would give him 'a nice reward'.",
+"file": "films/F01/voice/r067_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 16061,
+"speechOn": 16064,
+"speechOff": 16411,
+"fileFrames": 357,
+"hot": [
+5,
+9,
+15,
+24
+]
+},
+{
+"id": "r067_narrator_b",
+"row": "67",
+"speaker": "narrator",
+"text": "An earlier judge called him neither a fanatical patriot nor an imbecile. At the trial, the prosecution argued he'd done it for money.",
+"file": "films/F01/voice/r067_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 16420,
+"speechOn": 16426,
+"speechOff": 16687,
+"fileFrames": 270,
+"hot": [
+8,
+11,
+14,
+22
+]
+},
+{
+"id": "r067_narrator_c",
+"row": "67",
+"speaker": "narrator",
+"text": "You decide.",
+"file": "films/F01/voice/r067_narrator_c.wav",
+"vo": false,
+"onscreen": false,
+"at": 16698,
+"speechOn": 16702,
+"speechOff": 16727,
+"fileFrames": 31,
+"hot": [
+1
+]
+},
+{
+"id": "r068_narrator",
+"row": "68",
+"speaker": "narrator",
+"text": "A year and fifteen days. On appeal, about seven months, which he'd already served. So he walked out almost straight away.",
+"file": "films/F01/voice/r068_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 16800,
+"speechOn": 16804,
+"speechOff": 17020,
+"fileFrames": 223,
+"hot": [
+6,
+8,
+9,
+16
+]
+},
+{
+"id": "r068b_narrator_a",
+"row": "68b",
+"speaker": "narrator",
+"text": "By then, an archduke had been shot in Sarajevo.",
+"file": "films/F01/voice/r068b_narrator_a.wav",
+"vo": false,
+"onscreen": false,
+"at": 17071,
+"speechOn": 17076,
+"speechOff": 17165,
+"fileFrames": 97,
+"hot": [
+3,
+8
+]
+},
+{
+"id": "r068b_narrator_b",
+"row": "68b",
+"speaker": "narrator",
+"text": "The world had bigger news.",
+"file": "films/F01/voice/r068b_narrator_b.wav",
+"vo": false,
+"onscreen": false,
+"at": 17176,
+"speechOn": 17180,
+"speechOff": 17237,
+"fileFrames": 65,
+"hot": [
+3
+]
+},
+{
+"id": "r069_narrator",
+"row": "69",
+"speaker": "narrator",
+"text": "He went back to his old hotel. It had been renamed... after her. The story goes the staff didn't want a convicted thief, until his lawyers vouched for him.",
+"file": "films/F01/voice/r069_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 17275,
+"speechOn": 17282,
+"speechOff": 17572,
+"fileFrames": 300,
+"hot": [
+6,
+10,
+22,
+25
+]
+},
+{
+"id": "r070_narrator",
+"row": "70",
+"speaker": "narrator",
+"text": "Patriot, thief, or a man who wanted to get rich? Either way, he helped make her the most famous face in the world... and the hotel named after her didn't want him.",
+"file": "films/F01/voice/r070_narrator.wav",
+"vo": false,
+"onscreen": false,
+"at": 17619,
+"speechOn": 17622,
+"speechOff": 17957,
+"fileFrames": 347,
+"hot": [
+0,
+1,
+9,
+18,
+25
+]
+}
+],
+"acts": {
+"COLD OPEN": [
+0,
+1150
+],
+"ACT 1: THE JOB": [
+1150,
+4962
+],
+"ACT 2: THE HUNT": [
+4962,
+9451
+],
+"ACT 3: STUCK": [
+9451,
+13487
+],
+"ACT 4: THE RETURN AND THE TRIAL": [
+13487,
+17274
+],
+"PAYOFF": [
+17274,
+18011
+]
+},
+"midrolls": [
+{
+"label": "MID-ROLL 1",
+"at": 9451
+},
+{
+"label": "MID-ROLL 2",
+"at": 13487
+}
+]
+}

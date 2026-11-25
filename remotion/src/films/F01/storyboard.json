@@ -1,0 +1,413 @@
+{
+ "title": "Film F01 · The Mona Lisa Job · storyboard v1 (script v1.2)",
+ "frames": [
+  {
+   "id": "SB01",
+   "rows": "1-2",
+   "place": "Stairwell",
+   "line": "(no narration)",
+   "gag": "The brass handle comes off in his hand; his own sweating face looks back from the brass. Door still shut.",
+   "key": true
+  },
+  {
+   "id": "SB02",
+   "rows": "3-4",
+   "place": "Stairwell",
+   "line": "PLUMBER: \"Lost your handle?\" PERUGGIA: \"It fell off.\"",
+   "gag": "He sits on a step with the bundle, 'on his break'; the friendly plumber rounds the turn.",
+   "key": false
+  },
+  {
+   "id": "SB03",
+   "rows": "5-6",
+   "place": "Stairwell door",
+   "line": "PLUMBER: \"There you go.\"",
+   "gag": "Cold-open image: the plumber's huge kind smile holding the door; the gallery beyond; her eyes peek out of the smock at us.",
+   "key": true
+  },
+  {
+   "id": "SB04",
+   "rows": "8",
+   "place": "Salon Carré",
+   "line": "GUARD: \"Photographers.\"",
+   "gag": "Pale rectangle, four hooks; the guard's confident thumb over the shoulder.",
+   "key": true
+  },
+  {
+   "id": "SB05",
+   "rows": "9",
+   "place": "Salon Carré",
+   "line": "NARRATOR: \"...the clumsiest perfect crime in history.\"",
+   "gag": "Title card THE MONA LISA JOB over the hooks.",
+   "key": false
+  },
+  {
+   "id": "SB06",
+   "rows": "10",
+   "place": "Building site",
+   "line": "CO-WORKER: \"Oi! Macaroni!\"",
+   "gag": "He drinks the salted wine up the ladder: it fizzes, his moustache uncurls; co-workers smirk below.",
+   "key": false
+  },
+  {
+   "id": "SB07",
+   "rows": "11",
+   "place": "Kerb",
+   "line": "PERUGGIA: \"The best paintings? Italian.\"",
+   "gag": "Co-worker laughing; Peruggia's ears go red.",
+   "key": false
+  },
+  {
+   "id": "SB08",
+   "rows": "12",
+   "place": "Louvre (glazing)",
+   "line": "NARRATOR: \"...on its new glass cases.\"",
+   "gag": "Polishing a pane: his reflection lands right over a masterpiece's face.",
+   "key": false
+  },
+  {
+   "id": "SB09",
+   "rows": "13",
+   "place": "Quick-cut grid",
+   "line": "NARRATOR: \"...a white smock was a hi-vis vest.\"",
+   "gag": "2x2: CLOSED MONDAYS · supervisor loses count of identical smocks · lone guard, endless corridor · photographer strolls off with a painting.",
+   "key": false
+  },
+  {
+   "id": "SB10",
+   "rows": "14",
+   "place": "Louvre front",
+   "line": "OFFICIAL: \"...steal the towers of Notre-Dame!\"",
+   "gag": "The smug official in a top hat; the towers right behind him.",
+   "key": false
+  },
+  {
+   "id": "SB11",
+   "rows": "15",
+   "place": "Split",
+   "line": "NARRATOR: \"Either he'd hidden in a closet... or he just walked in.\"",
+   "gag": "Two versions side by side: closet at night / workers' entrance at dawn.",
+   "key": false
+  },
+  {
+   "id": "SB12",
+   "rows": "16",
+   "place": "Salon Carré, 7:20",
+   "line": "CHIEF: \"They say she's worth a million and a half.\"",
+   "gag": "The chief admiring her, hands behind his back.",
+   "key": false
+  },
+  {
+   "id": "SB13",
+   "rows": "18",
+   "place": "Salon Carré",
+   "line": "NARRATOR: \"About two hundred pounds, with the box.\"",
+   "gag": "Tiny Peruggia folding in half under the huge glass box.",
+   "key": true
+  },
+  {
+   "id": "SB14",
+   "rows": "19",
+   "place": "Stairwell",
+   "line": "(no words)",
+   "gag": "Tidy pile of box, brace and frame on the steps; he wraps the small wooden panel in his smock.",
+   "key": false
+  },
+  {
+   "id": "SB15",
+   "rows": "21",
+   "place": "Quai du Louvre",
+   "line": "NARRATOR: \"...throw something into a ditch.\" (beat) \"The door handle.\"",
+   "gag": "The handle mid-bounce into the ditch; a witness on the bench lowers his newspaper.",
+   "key": false
+  },
+  {
+   "id": "SB16",
+   "rows": "23",
+   "place": "Salon Carré, 8:35",
+   "line": "CHIEF: \"They think *we'd* steal her!\"",
+   "gag": "The chief laughing at the gap.",
+   "key": false
+  },
+  {
+   "id": "SB17",
+   "rows": "24",
+   "place": "Salon Carré time-lapse",
+   "line": "NARRATOR: \"Monday passed. Nobody asked.\"",
+   "gag": "Evening light: a cleaner carefully dusts the four empty hooks. DAYS MISSING: 1.",
+   "key": false
+  },
+  {
+   "id": "SB18",
+   "rows": "25-26",
+   "place": "Salon Carré",
+   "line": "GUARD (pale): \"...They don't have her.\"",
+   "gag": "Béroud at his easel facing four hooks; the guard back, pale.",
+   "key": false
+  },
+  {
+   "id": "SB19",
+   "rows": "26b",
+   "place": "Acting head's office",
+   "line": "CURATOR: \"In private hands, the picture is worthless.\"",
+   "gag": "His pen drops and keeps falling, a long way past the desk.",
+   "key": false
+  },
+  {
+   "id": "SB20",
+   "rows": "27",
+   "place": "Newsreel",
+   "line": "NARRATOR: \"The borders? Checked.\"",
+   "gag": "Newsreel frame: a border guard opens a trunk; leaflets with her face flutter down.",
+   "key": false
+  },
+  {
+   "id": "SB21",
+   "rows": "28",
+   "place": "Street",
+   "line": "NEWSBOY: \"...what insane lover...?!\"",
+   "gag": "Newsboy on a crate; a passing gentleman offended at 'insane lover'.",
+   "key": false
+  },
+  {
+   "id": "SB22",
+   "rows": "29-30",
+   "place": "Bertillon's lab",
+   "line": "NARRATOR: \"...couldn't search them by fingerprint.\"",
+   "gag": "Bertillon with the thumbprint; the filing drawer slides out into the distance.",
+   "key": false
+  },
+  {
+   "id": "SB23",
+   "rows": "31-32",
+   "place": "Café terrace",
+   "line": "MR. SURE: \"Obviously a criminal mastermind. Monocle. Yacht.\"",
+   "gag": "Rumour bubbles (yacht, monocle, map pins); Mr. Sure in a boater at the next table.",
+   "key": true
+  },
+  {
+   "id": "SB24",
+   "rows": "33",
+   "place": "His room",
+   "line": "NARRATOR: \"One room. Rue de l'Hôpital Saint-Louis.\"",
+   "gag": "Peruggia eating soup; the cloth corner lifts in the draught: her eyes.",
+   "key": true
+  },
+  {
+   "id": "SB25",
+   "rows": "34-35",
+   "place": "Apollinaire's flat + sepia inset",
+   "line": "NARRATOR: \"...sold some to his friend... Pablo Picasso.\"",
+   "gag": "Apollinaire marched out by police; inset: little stone heads sold to Picasso.",
+   "key": false
+  },
+  {
+   "id": "SB26",
+   "rows": "36",
+   "place": "The Seine, midnight",
+   "line": "NARRATOR: \"...couldn't bring themselves to throw them in.\"",
+   "gag": "Picasso and Apollinaire frozen mid-swing with the suitcase.",
+   "key": false
+  },
+  {
+   "id": "SB27",
+   "rows": "37",
+   "place": "Magistrate's office",
+   "line": "PICASSO: \"I have never seen this man.\"",
+   "gag": "Picasso looks anywhere but at Apollinaire; Apollinaire's jaw drops.",
+   "key": true
+  },
+  {
+   "id": "SB28",
+   "rows": "39",
+   "place": "Salon Carré queue / cabaret",
+   "line": "SINGERS: \"...except on Mondays!\"",
+   "gag": "Two panels: the queue at the empty wall, flowers, Kafka taking notes / chorus in Mona Lisa masks.",
+   "key": false
+  },
+  {
+   "id": "SB29",
+   "rows": "40-42",
+   "place": "His room",
+   "line": "DETECTIVE: \"Where were you on Monday morning?\"",
+   "gag": "Played straight: detective's hand on the storeroom latch; Peruggia frozen pouring coffee.",
+   "key": true
+  },
+  {
+   "id": "SB30",
+   "rows": "43",
+   "place": "His room, candlelight",
+   "line": "PERUGGIA (V.O.): \"I will make my fortune...\"",
+   "gag": "Letter to his father by candle, the covered rectangle beside him. DAYS MISSING: 123.",
+   "key": false
+  },
+  {
+   "id": "SB31",
+   "rows": "44",
+   "place": "Outside his window (midpoint)",
+   "line": "NARRATOR: \"...a very expensive tablecloth.\"",
+   "gag": "Pull-back: one man, one painting, a tiny room; outside, her face on every wall.",
+   "key": true
+  },
+  {
+   "id": "SB32",
+   "rows": "45",
+   "place": "His room, seasons",
+   "line": "NARRATOR: \"...a wooden case, with a false bottom.\"",
+   "gag": "He builds the white wooden case; she slides into the false bottom.",
+   "key": false
+  },
+  {
+   "id": "SB33",
+   "rows": "46",
+   "place": "Salon Carré, 1912",
+   "line": "NARRATOR: \"...hung a Raphael in her place.\"",
+   "gag": "The deeply uncomfortable Raphael in her spot.",
+   "key": false
+  },
+  {
+   "id": "SB34",
+   "rows": "47",
+   "place": "London, Duveen",
+   "line": "NARRATOR: \"Duveen's advice: give it back to the Louvre.\"",
+   "gag": "Peruggia gesturing big; Duveen pointing firmly back towards Paris.",
+   "key": false
+  },
+  {
+   "id": "SB35",
+   "rows": "48 / 49b",
+   "place": "His table",
+   "line": "NARRATOR: \"...and a twenty-five percent discount.\"",
+   "gag": "Signing 'Leonard V.' with an enormous flourish; the second letter to ROME waiting.",
+   "key": false
+  },
+  {
+   "id": "SB36",
+   "rows": "49",
+   "place": "Geri's shop / Uffizi",
+   "line": "GERI: \"It's either a madman...\" POGGI: \"...or the Mona Lisa.\"",
+   "gag": "Geri's eyebrow climbing off his face / Poggi's folder of Louvre photos.",
+   "key": false
+  },
+  {
+   "id": "SB37",
+   "rows": "50-51",
+   "place": "Geri's shop, blinds down",
+   "line": "GERI: \"That's fine. That's not too high.\"",
+   "gag": "'Five hundred thousand lire.' Geri not blinking. DAYS MISSING: 842.",
+   "key": false
+  },
+  {
+   "id": "SB38",
+   "rows": "53",
+   "place": "Hotel Tripoli, room 20",
+   "line": "(no narration)",
+   "gag": "The trunk: a mandolin mid-air (twang); Geri's and Poggi's faces sinking.",
+   "key": true
+  },
+  {
+   "id": "SB39",
+   "rows": "54",
+   "place": "Room 20",
+   "line": "GERI (V.O.): \"...the divine Mona Lisa appeared.\"",
+   "gag": "The reveal, played straight: red silk, her face in warm light, two men leaning in.",
+   "key": true
+  },
+  {
+   "id": "SB40",
+   "rows": "55-56",
+   "place": "Room 20 / lobby",
+   "line": "CLERK: \"Is that hotel property?\"",
+   "gag": "Peruggia hands her over, hand on heart / the clerk vaults the counter.",
+   "key": false
+  },
+  {
+   "id": "SB41",
+   "rows": "57 / 57b",
+   "place": "Uffizi / Paris dinner",
+   "line": "NARRATOR: \"A perfect match.\"",
+   "gag": "The cracks match under the magnifier / a curator hangs up at dinner.",
+   "key": false
+  },
+  {
+   "id": "SB42",
+   "rows": "58",
+   "place": "Hotel room",
+   "line": "NARRATOR: \"Italian law disagreed.\"",
+   "gag": "Arrest: moustache drooping one side, cuffs click.",
+   "key": false
+  },
+  {
+   "id": "SB43",
+   "rows": "59-60",
+   "place": "Salon Carré, 1914",
+   "line": "NARRATOR: \"...a hundred thousand people came in two days.\"",
+   "gag": "The Raphael carried off, still uncomfortable; the queue round the block. DAYS MISSING stops at 867.",
+   "key": false
+  },
+  {
+   "id": "SB44",
+   "rows": "63-64",
+   "place": "Courtroom",
+   "line": "PROSECUTOR: \"King Francis the First bought it. Four hundred years ago.\"",
+   "gag": "Francis I portrait raised; Peruggia's patriotic balloon deflating.",
+   "key": false
+  },
+  {
+   "id": "SB45",
+   "rows": "65",
+   "place": "Courtroom",
+   "line": "PERUGGIA: \"Duveen didn't take me seriously.\"",
+   "gag": "The courtroom laughing; Peruggia not getting why.",
+   "key": false
+  },
+  {
+   "id": "SB46",
+   "rows": "67",
+   "place": "Split screen",
+   "line": "NARRATOR: \"So which was he? ... You decide.\"",
+   "gag": "Played straight: two Peruggias (Italy letter / fortune letter + 500,000 lire tag) shrug at each other; her eyes between.",
+   "key": false
+  },
+  {
+   "id": "SB47",
+   "rows": "68 / 68b",
+   "place": "Card / gutter",
+   "line": "NARRATOR: \"The world had bigger news.\"",
+   "gag": "ONE YEAR FIFTEEN DAYS stamped SEVEN MONTHS / his photo blown into the gutter under SARAJEVO.",
+   "key": false
+  },
+  {
+   "id": "SB48",
+   "rows": "69",
+   "place": "Florence street, hotel front",
+   "line": "NARRATOR: \"...the hotel named after her didn't want him.\"",
+   "gag": "HOTEL LA GIOCONDA: the clerk with folded arms; tiny lawyers pop in at the edge.",
+   "key": true
+  },
+  {
+   "id": "SB49",
+   "rows": "70",
+   "place": "Hotel window",
+   "line": "NARRATOR: \"...the most famous face in the world...\"",
+   "gag": "Proof on the windowsill nudging the postcard flat.",
+   "key": false
+  },
+  {
+   "id": "T1",
+   "rows": "package",
+   "place": "Thumbnail A",
+   "line": "(no text)",
+   "gag": "Plumber's big innocent smile holding the door; Peruggia nervous but trying to belong; her eyes at the viewer.",
+   "key": false
+  },
+  {
+   "id": "T2",
+   "rows": "package",
+   "place": "Thumbnail B",
+   "line": "(no text)",
+   "gag": "The empty wall: four hooks, pale rectangle; the guard's total-confidence shrug.",
+   "key": false
+  }
+ ]
+}

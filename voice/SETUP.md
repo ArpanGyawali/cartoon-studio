@@ -86,6 +86,10 @@ $PY voice/tts.py jobs jobs.jsonl                                           # bat
 - New roles: the F01 speaking parts (peruggia, geri, poggi, judge, prosecutor, lawyer, clerk, plumber, guard, chief,
   beroud, official, newsboy, detective, magistrate, coworker, picasso). All guarantees are unchanged: refs only from
   this script, sha256 manifest, hard fail, no fallback voice; existing refs and roles validate as before.
+- Two more roles (2026-11-23, F01 final voices, script v1.2): `curator` (the Louvre's acting head) and `singers` (the
+  cabaret chorus: a lead ref plus two backing refs, all role `singers`, told apart by their voice tag in the file name,
+  e.g. `ref_singers_ff_siwis.wav`, `ref_singers_mix_ff_siwis50_af_bella50.wav`). Only the `ROLES` tuple changed; the
+  guarantees above are untouched. Pipeline: `films/F01-mona-lisa/voice/final.py` (`run_final.sh`).
 
 Audition pipeline: `voice/audition/` (plan.json -> make_jobs.py -> run_audition.sh (GPU) -> score.sh (CPU)).
 Results: `voice/audition/RESULTS.md`.

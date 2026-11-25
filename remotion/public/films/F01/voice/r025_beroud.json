@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/remotion/public/films/F01/voice/r025_beroud.wav",
+    "duration": 1.22
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.35, "value": "X" },
+    { "start": 0.35, "end": 0.43, "value": "C" },
+    { "start": 0.43, "end": 0.51, "value": "A" },
+    { "start": 0.51, "end": 1.10, "value": "B" },
+    { "start": 1.10, "end": 1.22, "value": "X" }
+  ]
+}
