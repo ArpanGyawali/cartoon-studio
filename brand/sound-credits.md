@@ -349,3 +349,17 @@ Voices are synthetic: Chatterbox voice transfer from Kokoro reference voices (no
 | F01 Singers (new, lead) | ff_siwis | cartoon_voice/refs/ref_singers_ff_siwis.wav (960871bf6672...) | std | 0.90 | 0.30 | 0.85 | per line |
 | F01 Singers (new, backing x2) | blends ff_siwis 50 + af_bella 50; ff_siwis 50 + bf_lily 50 | cartoon_voice/refs/ref_singers_mix_ff_siwis50_af_bella50.wav (10986204b640...), ref_singers_mix_ff_siwis50_bf_lily50.wav (a627f2c2f505...) | std | 0.90 | 0.30 | 0.85 | per line; word-aligned to the lead and layered at -5 / -7 dB |
 | Post-processing, F01 final | n/a | episodes/002-brown-mms/voice/voice_pipeline.py `master()` (reused read-only by final.py) | 48 kHz / 24-bit, -20 dBFS RMS, -3 dBFS peak cap | narrator SoX tempo + pitch -150 | Mr. Sure +5 st / formants +2.5 | characters: SoX tempo toward 160-175 wpm (clamp 0.85-1.10), no pitch | |
+
+## F01 music (2026-11-25, film v5)
+- Creator's choice: free public-domain music (A/B test, B = with music). Source catalogue: FreePD.com, closed in 2025; its licence line, "This music is all licensed CC0 1.0 Universal Public Domain Dedication.", is kept as `films/F01-mona-lisa/licences/freepd-home-wayback-20241231.html` (https://web.archive.org/web/20241231185827/https://freepd.com/). Each track's title and composer checked on the archived category pages. Files from the mirror https://a.ocv.me/pub/stuff/music/freepd/ (2026-11-25). Cue sheet: `films/F01-mona-lisa/sound.md`.
+
+| Track | Composer | Folder | sha256 (mp3) |
+| --- | --- | --- | --- |
+| Comic Game Loop - Mischief | Kevin MacLeod | comedy | e90b8f67d668f2e561ba6ce822050d0bcd4303961cdc120ef377e692f7635a7f |
+| Managing Mischief | Bryan Teoh | comedy | bd4edf542d4875e79de7aa70a2d64aaab84624b22c4bb60b311a2a8590a4fb0b |
+| A Waltz For Naseem | dogsounds | misc | 989363a9d03c6ac5a511cb6c5df6e64ae12e20c8917c6a4d2c02c74b93de23f2 |
+| Attic Secrets | Rafael Krux | comedy | 7a62538c2c1467340e10c7500c1f266fb6466756699934e9d766bf08954482f0 |
+| Wakka Wakka | Bryan Teoh | comedy | de261ef809e92732806ebd51534da59b1dda8aee9c9f8bd062c4234aa30eb10c |
+| Village Tarantella | Kevin MacLeod | world | d0daa7fdfd629e8dc2b9efcde93dbc2fb4c7cc1c05bf501f523b729582a46b06 |
+
+F01 end-scene voice: r071_sure (Mr. Sure, am_puck ref, seed 303, SMUG set, same chain as the film's other Sure lines); pipeline `films/F01-mona-lisa/voice/v16.py`.

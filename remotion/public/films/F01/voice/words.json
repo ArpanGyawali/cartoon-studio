@@ -7136,5 +7136,45 @@
     "end": 3.64
    }
   ]
+ },
+ "r071_sure": {
+  "duration": 3.02,
+  "words": [
+   {
+    "text": "Case",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "closed.",
+    "start": 0.28,
+    "end": 1.02
+   },
+   {
+    "text": "It",
+    "start": 1.54,
+    "end": 1.62
+   },
+   {
+    "text": "was",
+    "start": 1.62,
+    "end": 1.82
+   },
+   {
+    "text": "obviously",
+    "start": 1.82,
+    "end": 2.38
+   },
+   {
+    "text": "the",
+    "start": 2.38,
+    "end": 2.58
+   },
+   {
+    "text": "plumber.",
+    "start": 2.58,
+    "end": 2.9
+   }
+  ]
  }
 }

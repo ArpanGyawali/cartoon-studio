@@ -146,7 +146,7 @@ Funny moves (`remotion/src/rigs/moves/`, added 2026-11-24 for F01; each `move({ 
 
 ## 13. Long-form films (8-10 min, 1920x1080; decided 2026-11-21)
 Identity: **True story. Movie treatment. Comedy delivery.** The step-by-step pipeline is the `film` skill (`.claude/skills/film/`). One extraordinary true story told like a comedy movie. Shorts stay the discovery engine (3-5 a week); about one film a month (expect ~6 weeks for film one).
-- **Slate:** Mona Lisa theft (1911), Timothy Dexter, Operation Mincemeat (restrained: never joke about Glyndwr Michael), Great Diamond Hoax of 1872 (pending creator OK; backup Cardiff Giant), then Mr. Sure's first original mini-movie (not Dexter's "fool keeps winning" plot).
+- **Slate:** Mona Lisa theft (1911), Timothy Dexter, Operation Mincemeat (LOCKED as F02, creator 2026-11-25; restrained: never joke about Glyndwr Michael), Great Diamond Hoax of 1872 (pending creator OK; backup Cardiff Giant), then Mr. Sure's first original mini-movie (not Dexter's "fool keeps winning" plot).
 - **Story gate:** 10+ developments that change what the viewer believes (a surprising fact is not a beat), 3+ major reversals, a midpoint twist, a payoff. No invented events to fill time. Minimum 8 min (mid-rolls); otherwise as long as the story needs.
 - **Shape (guide, not formula):** cold open 0-0:30 on the most absurd moment, characters, the plan, escalation, midpoint twist ~4:30-5:30, things get worse, final confrontation, ironic payoff.
 - **Packaging first:** title + thumbnail written before the script; if nobody would click, the story isn't ready. Use YouTube Test & Compare with 2-3 thumbnails.

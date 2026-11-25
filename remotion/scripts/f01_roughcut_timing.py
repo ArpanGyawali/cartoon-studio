@@ -36,8 +36,9 @@ TAIL = 0.8   # s of picture after a row's last line (plus the script hold); v3: 
 TAIL_PLAIN = 0.60  # v1.4: rows of acts 1-4 with no gag after the words (no EXTRA) leave a little sooner (film under 10:00)
 PLAIN_OFF = {"7", "8", "9", "44", "54", "67", "69", "70"}  # protected beats keep the full TAIL
 EXTRA = {"10": 0.6, "21": 0.4, "23": 0.6, "26": 0.6, "26b": 0.4, "38": 0.4, "42": 0.8, "55": 1.2,
-         "56": 0.4, "57": 0.4, "58": 0.5, "59": 0.5, "60": 0.5, "64": 0.8, "66": 2.5, "68": 0.8, "68b": 0.4, "69": 0.6}
-END_BLACK = 1.0  # row 70 "cut to black"
+         "56": 0.4, "57": 0.4, "58": 0.5, "59": 0.5, "60": 0.5, "64": 0.8, "66": 2.5, "67": 2.6, "68": 0.8, "68b": 0.4, "69": 0.6, "71": 8.0}
+END_BLACK = 0.4  # row 70 "cut to black", then the end scene (row 71; no black at the very end: end screen)
+GAP_AFTER = {"r045_narrator_b": 2.3}  # s after this line: the subscribe sign (row 45)
 MIDROLL_AFTER = {"44": "MID-ROLL 1", "58": "MID-ROLL 2"}
 
 # rows whose picture is one storyboard frame -> SB id (framing per row lives in framing.ts)
@@ -115,7 +116,7 @@ def main():
                     id=lid, row=r["row"], speaker=m["speaker"], text=m["text"], file=f"films/F01/voice/{m['file']}",
                     vo=m["vo"], onscreen=m["onscreen"], at=fr(at), speechOn=fr(t), speechOff=fr(at + off),
                     fileFrames=int(np.ceil(dur * FPS)), hot=hot_words(words[lid]["words"])))
-                t = at + off + l["pause_after"]
+                t = at + off + l["pause_after"] + GAP_AFTER.get(lid, 0.0)
             plain = r["act"].startswith("ACT") and r["row"] not in EXTRA and r["row"] not in PLAIN_OFF
             t += r["hold"] + (TAIL_PLAIN if plain else TAIL) + EXTRA.get(r["row"], 0.0)
         if r["row"] == "70":

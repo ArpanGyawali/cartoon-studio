@@ -1,17 +1,26 @@
-# Film F01 sound: music cue sheet (A/B test, 2026-11-25; not yet approved for the whole film)
+# Film F01 sound: music cue sheet (film v5, 2026-11-25; creator chose B after the A/B test)
 
 Creator's decisions: free public-domain/CC0 music; first an A/B test. Principle: spotted music (a quarter of the film at most), never under punchlines, 11-13 dB below the voice, no lyrics.
 Placement and mix: `remotion/scripts/f01_score.py` (row/line anchors, so it survives re-timing). Test clips: `renders/F01-music-test-A-no-music.mp4`, `-B-music.mp4`.
 
 Licence: FreePD.com, "This music is all licensed CC0 1.0 Universal" (site closed 2025; evidence: `licences/freepd-home-wayback-20241231.html`, https://web.archive.org/web/20241231185827/https://freepd.com/). Files from the mirror https://a.ocv.me/pub/stuff/music/freepd/ on 2026-11-25. Log in brand/sound-credits.md if used in the released film.
 
-| Cue | Track (composer) | Where |
+| Row | Track (composer) | Where, and why |
 |---|---|---|
-| 1 | Comic Game Loop - Mischief (Kevin MacLeod) | rows 1-2, stops dead on the clink |
-| 2 | same | title card, stops dead before "Hold that thought." |
-| 3 | Managing Mischief (Bryan Teoh) | row 17 theft, stops before "Slight problem" |
-| 4 | same | row 19 stairs |
-| 5 | A Waltz For Naseem (dogsounds) | row 54 reveal |
+| 1-2 | Comic Game Loop - Mischief (MacLeod) | sneaking; dies on the clink |
+| 8-9 | same (title theme) | title card; stops dead before "Hold that thought." |
+| 17 | Managing Mischief (Teoh) | the theft; stops before "Slight problem" |
+| 19 | same | the stairs |
+| 22 | Comic Game Loop | jaunty, home with her |
+| 27 | Attic Secrets (Krux) | France panics; under the newsreel |
+| 36 | Wakka Wakka (Teoh) | Picasso and the poet; cut dead for the courtroom |
+| 44 | A Waltz For Naseem (dogsounds) | after "expensive tablecloth", a little sad |
+| 45 | same | two years in a trunk |
+| 54 | same | the red-silk reveal, sincere |
+| 59-61 | Village Tarantella (MacLeod) | the Italian tour |
+| 71 | Comic Game Loop | end scene, after the bell |
+
+Silence on purpose: "You decide." and the ballot (one plink), the courtroom lines, rows 57-58, the closing question, the cold-open hold. Music is 17% of the film, 9-12 dB under any voice, -14.1 LUFS. Build: `f01_score.py`, then `f01_music/final.sh` (punim0406; `-aac_coder fast -b:a 320k`, the default coder had a +2.8 dB glitch at 7:12.6).
 
 ## sha256 of the candidates
 - 8f8ff32f7b52535ae90336c410f0cd26c8190869cb6ef4382b5fddc9b29eff53  Alls_Fair_In_Love.mp3

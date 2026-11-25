@@ -84,23 +84,44 @@ const PA = { c: PERUGGIA_SHIRT, x: 600, y: 1220, s: 1.62, f: 1 as const };
 const ML = { x: 1340, y: 560, w: 330 };
 const mlFace: Pt = [ML.x, ML.y - 0.305 * ML.w];
 
+// the subscribe sign: drops on two ropes after "Same roommate." and both of them look up at it
+export const SIGN = lineOff(NB) + 4;
+const Sign: React.FC = () => {
+  const f = useFilmFrame();
+  if (f < SIGN) return null;
+  const d = ramp(f, SIGN, SIGN + 11, "pop");
+  const sway = 2.2 * wobble(f, SIGN + 4, 40, 2) + 0.5 * Math.sin(f * 0.09);
+  return (
+    <g transform={`translate(960 ${lerp(-330, 0, d)}) rotate(${sway} 0 -220)`}>
+      <path d="M -380 -260 V 30 M 380 -260 V 30" {...st(11, "#6B4A2E")} />
+      <rect x={-520} y={26} width={1040} height={216} rx={14} {...inked("#E9C98A", 7)} />
+      <path d="M -520 96 q 260 14 520 0 t 520 0 M -520 178 q 260 -12 520 0 t 520 0" fill="none" stroke="#D2AC68" strokeWidth={4} />
+      <text y={112} textAnchor="middle" fontFamily={periodFont} fontWeight={900} fontSize={66} fill="#3A2E26">He waited two years.</text>
+      <text y={198} textAnchor="middle" fontFamily={periodFont} fontWeight={900} fontSize={66} fill="#B4332A">Subscribing takes one second.</text>
+    </g>
+  );
+};
+
 const Roommates: React.FC = () => {
   const f = useFilmFrame();
   const [at, view, acc] = seasonAt(f);
   const k = ramp(f, at, at + 7, "pop");
   const ks = at === R45 ? 1 : k;
-  const look: Pt = [lerp(lerp(-1.2, 0, ramp(f, R45 + 10, R45 + 17)), -1.1, ramp(f, ROOMMATE, ROOMMATE + 6) * (1 - ramp(f, ROOMMATE + 12, ROOMMATE + 18))), 0];
+  const up = ramp(f, SIGN + 10, SIGN + 16) * (1 - ramp(f, SIGN + 34, SIGN + 40));
+  const look: Pt = [lerp(lerp(-1.2, 0, ramp(f, R45 + 10, R45 + 17)), -1.1, ramp(f, ROOMMATE, ROOMMATE + 6) * (1 - ramp(f, ROOMMATE + 12, ROOMMATE + 18))) - 0.3 * up, -1 * up];
   const lids = lerp(0.2, 0.75, ramp(f, ROOMMATE + 12, ROOMMATE + 18));
   return (
     <Shot
       from={R45} to={DAMP} clamp={false}
       set={<><Cam cx={850} cy={470} zoom={1.25}><PeruggiaRoom view={view} table={false} bed={false} /></Cam><Calendar x={300} y={240} /></>}
+      overlay={<Sign />}
       cam={[
         cut(R45, aim(mlFace, 3.1, 960, 520)), // re-hook: her face, eyes land on us
         push(R45 + 17, 24, [960, 520, 1.06], "smooth"), // two years of him and her, side by side
         push(R45 + 41, SAMEROOM - R45 - 41, [960, 515, 1.1]),
         cut(SAMEROOM, [965, 475, 1.3]),
-        push(SAMEROOM + 1, DAMP - SAMEROOM, [985, 470, 1.4]),
+        push(SAMEROOM + 1, SIGN - SAMEROOM, [985, 470, 1.36]),
+        push(SIGN - 2, 12, [965, 505, 1.16], "smooth"), // room for the sign above their heads
       ]}
     >
       <Chair x={PA.x} y={930} s={1.2} />
@@ -116,6 +137,8 @@ const Roommates: React.FC = () => {
           { at: -1e9, e: xp(X.smile, { look: [0.2, 0], lid: 0.4 }) },
           { at: SAMEROOM + 4, e: xp(X.kind, { look: [1, -0.05] }) },
           { at: ROOMMATE - 2, e: xp(X.admire, { look: [1, -0.1], mouth: "beam", tilt: -10 }), take: true },
+          { at: SIGN + 10, e: xp(X.eyebrow, { look: [0.6, -1], mouth: "flat" }), take: true }, // reads it
+          { at: SIGN + 40, e: xp(X.polite, { look: [0, 0.1], mouth: "forced" }), take: true }, // ...to us
         ]}
         arms={[
           { at: -1e9, a: { frontElbow: [110, -300], frontHand: [170, -320], backElbow: [40, -300], backHand: [120, -280] } },

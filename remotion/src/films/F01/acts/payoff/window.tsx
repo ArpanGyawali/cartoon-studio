@@ -32,7 +32,7 @@ export const TAP = DIDNT + 3; // the button: before "him"
 const PAW = W("after") + 4;
 export const FLAT = TAP + 9;
 export const PLUCK = lineOff(N) + 10;
-export const BLACK = END - 30;
+export const BLACK = END - 12;
 
 // ---------- the reflection ----------
 const RC = { cx: 1430, cy: 585, z: 3 };

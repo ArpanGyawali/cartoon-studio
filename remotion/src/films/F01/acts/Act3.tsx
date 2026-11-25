@@ -4,7 +4,7 @@ import { ACTS } from "../roughcut/timing";
 import { Film, type SfxCue } from "../anim/Shot";
 import { lineOff } from "../anim/clock";
 import { BUBBLES } from "./act3/bubbles";
-import { BACK, BOTTOM, DRIP, HANG, HITS, Rows45to47, SAW_STROKES } from "./act3/rows45_47";
+import { BACK, BOTTOM, DRIP, HANG, HITS, Rows45to47, SAW_STROKES, SIGN } from "./act3/rows45_47";
 import { KISS, Rows48to51 } from "./act3/rows48_51";
 import { Rows52to55 } from "./act3/rows52_55";
 import { CLICK57, DROOP1, DROOP2, POPCLOUD, Rows56to58 } from "./act3/rows56_58";
@@ -15,6 +15,9 @@ export const F01_ACT3_FRAMES = ACTS[3].to - ACTS[3].from;
 // act-only cues (licensed files logged in brand/sound-credits.md; the rows' own cues come from roughcut/sfx.ts)
 const SFX: SfxCue[] = [
   { at: F01_ACT3_FROM + 12, file: "sfx/v2_plink.wav", gain: 0.4 }, // her eyes land on us
+  { at: SIGN, file: "sfx/whoosh.wav", gain: 0.25 }, // the subscribe sign drops
+  { at: SIGN + 7, file: "episodes/003/sfx/pole_bonk.wav", gain: 0.35 },
+  { at: SIGN + 40, file: "sfx/v2_plink.wav", gain: 0.35 }, // he looks at us
   { at: DRIP, file: "episodes/005/sfx/plip.wav", gain: 0.55 },
   { at: BACK - 3, file: "episodes/006/sfx/door_bang.wav", gain: 0.3 }, // the friend gives her back
   ...SAW_STROKES.map((at) => ({ at, file: "episodes/005/sfx/scritch.wav", gain: 0.35 })), // saw

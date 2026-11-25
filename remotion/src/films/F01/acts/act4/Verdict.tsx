@@ -29,7 +29,8 @@ const TRIAL = w7(NB, 12) - 5;
 const DROP = w7(NB, "argued") + 6; // the prosecution's argument lands in the pan
 const MONEY = w7(NB, "money");
 const DECIDE = lineOn(NC) - 4;
-const HER = lineOff(NC) + 4; // push in on her
+const BALLOT = lineOff(NC) - 3; // two ballot boxes rise: the film's question, for the comments
+const HER = R68 - 60; // push in on her
 
 const armsHold = (up: number): ArmsX => ({ frontElbow: [60, -270], frontHand: [76, -206], backElbow: [lerp(-70, -150, up), lerp(-280, -330, up)], backHand: [lerp(-90, -200, up), lerp(-190, -345, up)] });
 const Mine: React.FC<{ side: "L" | "R"; e: ExprKey[]; up: number; shrugAt?: number; seed: string }> = ({ side, e, up, shrugAt = 1e9, seed }) => (
@@ -39,6 +40,40 @@ const Mine: React.FC<{ side: "L" | "R"; e: ExprKey[]; up: number; shrugAt?: numb
     moves={[shrug({ at: shrugAt, len: 28, intensity: 0.8 })]}
   />
 );
+/** One ballot box (front), a paper dropping in; `k` 0..1 rise. */
+const BallotBox: React.FC<{ x: number; label: string; color: string; at: number; drop: number }> = ({ x, label, color, at, drop }) => {
+  const f = useFilmFrame();
+  const k = ramp(f, at, at + 10, "pop");
+  const p = ramp(f, drop, drop + 12, "in");
+  if (f < at) return null;
+  return (
+    <g transform={`translate(${x} ${lerp(1180, 720, k) + 5 * bump(f, drop + 11, 7)})`}>
+      {f >= drop - 8 && p < 1 ? <g transform={`translate(0 ${lerp(-190, 20, p)}) rotate(${lerp(-12, 0, p)})`}><rect x={-46} y={-64} width={92} height={110} rx={4} {...inked("#FBF8EE", 5)} /><path d="M -22 -22 l 14 18 l 30 -40" fill="none" stroke={color} strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" /></g> : null}
+      <path d="M -225 0 L 225 0 L 225 270 L -225 270 Z" {...inked("#C08A55", 7)} />
+      <path d="M -240 -26 H 240 V 22 H -240 Z" {...inked("#A8743F", 7)} />
+      <rect x={-74} y={-10} width={148} height={14} rx={6} fill="#2A1A10" />
+      <rect x={-190} y={60} width={380} height={124} rx={12} {...inked("#F7F3E9", 6)} />
+      <text y={148} textAnchor="middle" fontFamily={periodFont} fontWeight={900} fontSize={78} fill={color}>{label}</text>
+    </g>
+  );
+};
+const Ballots: React.FC = () => {
+  const f = useFilmFrame();
+  if (f < BALLOT) return null;
+  const c = ramp(f, BALLOT + 14, BALLOT + 24, "pop");
+  return (
+    <g>
+      <BallotBox x={330} label="PATRIOT" color="#1E7A3F" at={BALLOT} drop={BALLOT + 20} />
+      <BallotBox x={1590} label="THIEF" color="#B4332A" at={BALLOT + 5} drop={BALLOT + 28} />
+      <g transform={`translate(960 800) scale(${c})`}>
+        <rect x={-262} y={-88} width={524} height={176} rx={26} {...inked("#FFF7DA", 7)} />
+        <text y={-14} textAnchor="middle" fontFamily={periodFont} fontWeight={900} fontSize={66} fill="#3A2E26">VOTE</text>
+        <text y={56} textAnchor="middle" fontFamily={periodFont} fontWeight={900} fontSize={56} fill="#B4332A">in the comments</text>
+      </g>
+    </g>
+  );
+};
+
 const SplitShot: React.FC<{ from: number; to: number; phase: "ask" | "verdict" }> = ({ from, to, phase }) => {
   const f = useFilmFrame();
   const tilt = phase === "ask"
@@ -89,6 +124,7 @@ const SplitShot: React.FC<{ from: number; to: number; phase: "ask" | "verdict" }
       {phase === "verdict" ? (
         <g>
           {f >= TRIAL + 10 ? <g transform={`translate(${f < DROP ? 1143 : panX} ${scrollY}) rotate(${f < DROP ? -6 : tilt * 8})`}><rect x={-118} y={-34} width={236} height={68} rx={30} {...inked("#F3EAD3", 5)} /><text x={0} y={12} textAnchor="middle" fontFamily={periodFont} fontWeight={900} fontSize={34} fill="#7F2338">FOR MONEY</text></g> : null}
+          <Ballots />
           {robe > 0.01 ? <g transform={`translate(1143 ${scrollY - 74 + (f >= DROP ? -700 * (1 - robe) : 0)})`}><path d="M -10 0 Q 30 -260 220 -760" {...st(116)} /><path d="M -10 0 Q 30 -260 220 -760" {...st(104, "#1F1E24")} /><rect x={-46} y={-30} width={84} height={38} rx={8} {...inked("#F4F1EA", 4)} /><circle cx={-6} cy={16} r={34} {...inked("#EDBB98", 5)} /></g> : null}
         </g>
       ) : null}
@@ -358,6 +394,12 @@ export const VERDICT_SFX = [
   { at: PAT_X + 1, file: "episodes/005/sfx/scritch.wav", gain: 0.28 },
   { at: IMB_X + 1, file: "episodes/005/sfx/scritch.wav", gain: 0.28 },
   { at: DROP + 2, file: "episodes/003/sfx/paper_slide.wav", gain: 0.3 },
+  { at: BALLOT + 2, file: "episodes/003/sfx/bowl_clunk.wav", gain: 0.3 },
+  { at: BALLOT + 7, file: "episodes/003/sfx/bowl_clunk.wav", gain: 0.3 },
+  { at: BALLOT + 31, file: "episodes/003/sfx/paper_slide.wav", gain: 0.3 },
+  { at: BALLOT + 15, file: "sfx/pop.wav", gain: 0.35 },
+  { at: HER + 20, file: "sfx/v2_plink.wav", gain: 0.4 }, // her eyes: left...
+  { at: BALLOT + 39, file: "episodes/003/sfx/paper_slide.wav", gain: 0.3 },
   { at: GAVEL2 + 2, file: "episodes/003/sfx/pole_bonk.wav", gain: 0.5 },
   { at: GAVEL2 + 24, file: "episodes/003/sfx/pole_bonk.wav", gain: 0.16 },
   { at: GAVEL2 + 46, file: "episodes/003/sfx/pole_bonk.wav", gain: 0.07 },

@@ -41,6 +41,7 @@ import r065_peruggia_a from "../../../../public/films/F01/voice/r065_peruggia_a.
 import r065_peruggia_b from "../../../../public/films/F01/voice/r065_peruggia_b.json";
 import r065_prosecutor from "../../../../public/films/F01/voice/r065_prosecutor.json";
 import r066_lawyer from "../../../../public/films/F01/voice/r066_lawyer.json";
+import r071_sure from "../../../../public/films/F01/voice/r071_sure.json";
 
 export const MOUTHS: Record<string, RhubarbJson> = {
   "r004_peruggia": r004_peruggia as RhubarbJson,
@@ -83,4 +84,5 @@ export const MOUTHS: Record<string, RhubarbJson> = {
   "r065_peruggia_b": r065_peruggia_b as RhubarbJson,
   "r065_prosecutor": r065_prosecutor as RhubarbJson,
   "r066_lawyer": r066_lawyer as RhubarbJson,
+  "r071_sure": r071_sure as RhubarbJson,
 };

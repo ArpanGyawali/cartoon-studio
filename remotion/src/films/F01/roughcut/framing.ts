@@ -206,4 +206,5 @@ export const FRAMING: Record<string, Shot[]> = {
     { sb: "SB48", at: Wd("r069_narrator", "lawyers"), a: [1520, 820, 2.4], b: [1520, 820, 2.5] }, // tiny lawyers
   ],
   "70": [{ sb: "SB49", a: W, b: [1100, 520, 1.3] }],
+  "71": [{ sb: "SB49", a: W, b: W }], // end scene (payoff/endscene.tsx)
 };

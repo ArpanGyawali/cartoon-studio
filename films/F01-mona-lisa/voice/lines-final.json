@@ -857,6 +857,17 @@
    "lines": [
     "r070_narrator"
    ]
+  },
+  {
+   "row": "71",
+   "num": 71,
+   "act": "PAYOFF",
+   "time": 548,
+   "slot": 11,
+   "hold": 0.0,
+   "lines": [
+    "r071_sure"
+   ]
   }
  ],
  "lines": [
@@ -2813,6 +2824,23 @@
    "changed": false,
    "key": true,
    "cls": "big",
+   "button": false
+  },
+  {
+   "id": "r071_sure",
+   "row": "71",
+   "speaker": "sure",
+   "text": "Case closed. It was obviously the plumber.",
+   "tts": "Case closed. It was obviously the plumber.",
+   "note": "end scene (engagement), creator-approved 2026-11-25",
+   "pre_pause": 0.0,
+   "pause_after": 0.0,
+   "vo": false,
+   "onscreen": true,
+   "aside": false,
+   "changed": false,
+   "key": true,
+   "cls": "char",
    "button": false
   }
  ]

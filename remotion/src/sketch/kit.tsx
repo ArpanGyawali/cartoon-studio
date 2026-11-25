@@ -61,6 +61,8 @@ export type Look = {
 export type MouthKind =
   | "neutral" | "flat" | "grimace" | "smirk" | "smile" | "grin" | "open" | "o" | "wavy"
   | "frown" | "forced" | "tiny"
+  /** Giddy, open-biased lip-sync shapes (Sketch #006 shot 2): beam (closed-ish consonants), cheer (open), whoop (widest). */
+  | "beam" | "cheer" | "whoop"
   | "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "X";
 
 export type Expr = {
@@ -76,6 +78,8 @@ export type Expr = {
   sweat?: boolean;
   tremble?: boolean;
   blush?: boolean;
+  /** 0..1: sparkly eyes (a star glint replaces the round catchlight, plus a second small glint). */
+  sparkle?: number;
 };
 
 export const EXPR = {
@@ -162,7 +166,14 @@ const Eye: React.FC<{ look: Look; e: Expr; cx: number; cy: number; k: number }> 
     <g>
       <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill="#FFFFFF" />
       <circle cx={px} cy={py} r={pr} fill={INK} />
-      <circle cx={px + pr * 0.35} cy={py - pr * 0.35} r={Math.max(1.6, pr * 0.28)} fill="#FFFFFF" />
+      {e.sparkle && e.sparkle > 0.02 ? (
+        <g fill="#FFFFFF">
+          <path transform={`translate(${px + pr * 0.3} ${py - pr * 0.32}) scale(${pr * 0.78 * e.sparkle})`} d="M 0 -1 Q 0.14 -0.14 1 0 Q 0.14 0.14 0 1 Q -0.14 0.14 -1 0 Q -0.14 -0.14 0 -1 Z" />
+          <circle cx={px - pr * 0.4} cy={py + pr * 0.42} r={Math.max(1.4, pr * 0.16 * e.sparkle)} />
+        </g>
+      ) : (
+        <circle cx={px + pr * 0.35} cy={py - pr * 0.35} r={Math.max(1.6, pr * 0.28)} fill="#FFFFFF" />
+      )}
       {e.lid > 0.02 ? <path d={`M ${cx - hw} ${cut} A ${rx} ${ry} 0 ${cut > cy ? 1 : 0} 1 ${cx + hw} ${cut} Z`} {...inked(look.skin, lw)} /> : null}
       <ellipse cx={cx} cy={cy} rx={rx} ry={ry} {...stroke(lw)} />
     </g>
@@ -244,6 +255,12 @@ export const Mouth: React.FC<{ kind: MouthKind; x: number; y: number }> = ({ kin
       return <path d={`M ${x - w * 0.38} ${y - 4} Q ${x} ${y + w * 0.34} ${x + w * 0.38} ${y - 4}`} {...stroke(lw)} />;
     case "grin":
       return open(w * 0.45, -4, 34, true, true);
+    case "beam":
+      return open(w * 0.56, -6, 42, true, true);
+    case "cheer":
+      return open(w * 0.58, -12, 62, true, true);
+    case "whoop":
+      return open(w * 0.62, -16, 80, true, true);
     case "open":
       return open(w * 0.3, -10, 34, false, true);
     case "o":

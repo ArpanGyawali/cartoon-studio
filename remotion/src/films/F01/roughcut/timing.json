@@ -1,5 +1,5 @@
 {
-"total": 18011,
+"total": 18496,
 "rows": [
 {
 "row": "1",
@@ -550,7 +550,7 @@
 {
 "row": "45",
 "act": "ACT 3: STUCK",
-"to": 9812,
+"to": 9881,
 "hold": 0.0,
 "planned": 12,
 "lines": [
@@ -564,19 +564,19 @@
 {
 "row": "46",
 "act": "ACT 3: STUCK",
-"to": 9946,
+"to": 10014,
 "hold": 0.0,
 "planned": 5,
 "lines": [
 "r046_narrator"
 ],
 "visualOnly": false,
-"from": 9812
+"from": 9881
 },
 {
 "row": "47",
 "act": "ACT 3: STUCK",
-"to": 10346,
+"to": 10414,
 "hold": 0.0,
 "planned": 12,
 "lines": [
@@ -584,12 +584,12 @@
 "r047_narrator_b"
 ],
 "visualOnly": false,
-"from": 9946
+"from": 10014
 },
 {
 "row": "48",
 "act": "ACT 3: STUCK",
-"to": 10928,
+"to": 10996,
 "hold": 0.0,
 "planned": 15,
 "lines": [
@@ -599,12 +599,12 @@
 "r048_narrator_c"
 ],
 "visualOnly": false,
-"from": 10346
+"from": 10414
 },
 {
 "row": "49",
 "act": "ACT 3: STUCK",
-"to": 11044,
+"to": 11112,
 "hold": 0.0,
 "planned": 5,
 "lines": [
@@ -612,36 +612,36 @@
 "r049_poggi"
 ],
 "visualOnly": false,
-"from": 10928
+"from": 10996
 },
 {
 "row": "49b",
 "act": "ACT 3: STUCK",
-"to": 11206,
+"to": 11274,
 "hold": 0.0,
 "planned": 5,
 "lines": [
 "r049b_narrator"
 ],
 "visualOnly": false,
-"from": 11044
+"from": 11112
 },
 {
 "row": "50",
 "act": "ACT 3: STUCK",
-"to": 11307,
+"to": 11375,
 "hold": 0.0,
 "planned": 5,
 "lines": [
 "r050_peruggia"
 ],
 "visualOnly": false,
-"from": 11206
+"from": 11274
 },
 {
 "row": "51",
 "act": "ACT 3: STUCK",
-"to": 11532,
+"to": 11600,
 "hold": 0.0,
 "planned": 8,
 "lines": [
@@ -650,34 +650,34 @@
 "r051_geri_b"
 ],
 "visualOnly": false,
-"from": 11307
+"from": 11375
 },
 {
 "row": "52",
 "act": "ACT 3: STUCK",
-"to": 11657,
+"to": 11725,
 "hold": 0.0,
 "planned": 5,
 "lines": [
 "r052_narrator"
 ],
 "visualOnly": false,
-"from": 11532
+"from": 11600
 },
 {
 "row": "53",
 "act": "ACT 3: STUCK",
-"to": 11957,
+"to": 12025,
 "hold": 0.0,
 "planned": 10,
 "lines": [],
 "visualOnly": true,
-"from": 11657
+"from": 11725
 },
 {
 "row": "54",
 "act": "ACT 3: STUCK",
-"to": 12276,
+"to": 12344,
 "hold": 0.0,
 "planned": 11,
 "lines": [
@@ -685,12 +685,12 @@
 "r054_narrator"
 ],
 "visualOnly": false,
-"from": 11957
+"from": 12025
 },
 {
 "row": "55",
 "act": "ACT 3: STUCK",
-"to": 12580,
+"to": 12648,
 "hold": 0.0,
 "planned": 7,
 "lines": [
@@ -698,24 +698,24 @@
 "r055_geri"
 ],
 "visualOnly": false,
-"from": 12276
+"from": 12344
 },
 {
 "row": "56",
 "act": "ACT 3: STUCK",
-"to": 12746,
+"to": 12814,
 "hold": 0.0,
 "planned": 6,
 "lines": [
 "r056_clerk"
 ],
 "visualOnly": false,
-"from": 12580
+"from": 12648
 },
 {
 "row": "57",
 "act": "ACT 3: STUCK",
-"to": 13079,
+"to": 13147,
 "hold": 0.0,
 "planned": 8,
 "lines": [
@@ -723,12 +723,12 @@
 "r057_narrator_b"
 ],
 "visualOnly": false,
-"from": 12746
+"from": 12814
 },
 {
 "row": "58",
 "act": "ACT 3: STUCK",
-"to": 13487,
+"to": 13555,
 "hold": 0.0,
 "planned": 10,
 "lines": [
@@ -738,12 +738,12 @@
 "r058_narrator_b"
 ],
 "visualOnly": false,
-"from": 13079
+"from": 13147
 },
 {
 "row": "57b",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 13885,
+"to": 13953,
 "hold": 0.0,
 "planned": 12,
 "lines": [
@@ -751,12 +751,12 @@
 "r057b_official"
 ],
 "visualOnly": false,
-"from": 13487
+"from": 13555
 },
 {
 "row": "59",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 14366,
+"to": 14434,
 "hold": 0.0,
 "planned": 7,
 "lines": [
@@ -766,48 +766,48 @@
 "r059_narrator_d"
 ],
 "visualOnly": false,
-"from": 13885
+"from": 13953
 },
 {
 "row": "60",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 14552,
+"to": 14620,
 "hold": 0.0,
 "planned": 5,
 "lines": [
 "r060_narrator"
 ],
 "visualOnly": false,
-"from": 14366
+"from": 14434
 },
 {
 "row": "61",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 14687,
+"to": 14755,
 "hold": 0.0,
 "planned": 5,
 "lines": [
 "r061_narrator"
 ],
 "visualOnly": false,
-"from": 14552
+"from": 14620
 },
 {
 "row": "62",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 14763,
+"to": 14831,
 "hold": 0.0,
 "planned": 4,
 "lines": [
 "r062_narrator"
 ],
 "visualOnly": false,
-"from": 14687
+"from": 14755
 },
 {
 "row": "63",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 14993,
+"to": 15061,
 "hold": 0.0,
 "planned": 7,
 "lines": [
@@ -815,24 +815,24 @@
 "r063_peruggia"
 ],
 "visualOnly": false,
-"from": 14763
+"from": 14831
 },
 {
 "row": "64",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 15228,
+"to": 15296,
 "hold": 0.0,
 "planned": 8,
 "lines": [
 "r064_prosecutor"
 ],
 "visualOnly": false,
-"from": 14993
+"from": 15061
 },
 {
 "row": "64b",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 15536,
+"to": 15604,
 "hold": 0.0,
 "planned": 7,
 "lines": [
@@ -842,12 +842,12 @@
 "r064b_narrator"
 ],
 "visualOnly": false,
-"from": 15228
+"from": 15296
 },
 {
 "row": "65",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 15884,
+"to": 15952,
 "hold": 1.5,
 "planned": 12,
 "lines": [
@@ -856,24 +856,24 @@
 "r065_peruggia_b"
 ],
 "visualOnly": false,
-"from": 15536
+"from": 15604
 },
 {
 "row": "66",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 16056,
+"to": 16124,
 "hold": 0.0,
 "planned": 5,
 "lines": [
 "r066_lawyer"
 ],
 "visualOnly": false,
-"from": 15884
+"from": 15952
 },
 {
 "row": "67",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 16796,
+"to": 16942,
 "hold": 1.5,
 "planned": 16,
 "lines": [
@@ -882,24 +882,24 @@
 "r067_narrator_c"
 ],
 "visualOnly": false,
-"from": 16056
+"from": 16124
 },
 {
 "row": "68",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 17068,
+"to": 17214,
 "hold": 0.0,
 "planned": 9,
 "lines": [
 "r068_narrator"
 ],
 "visualOnly": false,
-"from": 16796
+"from": 16942
 },
 {
 "row": "68b",
 "act": "ACT 4: THE RETURN AND THE TRIAL",
-"to": 17274,
+"to": 17420,
 "hold": 0.0,
 "planned": 5,
 "lines": [
@@ -907,31 +907,43 @@
 "r068b_narrator_b"
 ],
 "visualOnly": false,
-"from": 17068
+"from": 17214
 },
 {
 "row": "69",
 "act": "PAYOFF",
-"to": 17614,
+"to": 17760,
 "hold": 0.0,
 "planned": 11,
 "lines": [
 "r069_narrator"
 ],
 "visualOnly": false,
-"from": 17274
+"from": 17420
 },
 {
 "row": "70",
 "act": "PAYOFF",
-"to": 18011,
+"to": 18139,
 "hold": 0.0,
 "planned": 10,
 "lines": [
 "r070_narrator"
 ],
 "visualOnly": false,
-"from": 17614
+"from": 17760
+},
+{
+"row": "71",
+"act": "PAYOFF",
+"to": 18496,
+"hold": 0.0,
+"planned": 11,
+"lines": [
+"r071_sure"
+],
+"visualOnly": false,
+"from": 18139
 }
 ],
 "lines": [
@@ -1951,9 +1963,9 @@
 "file": "films/F01/voice/r045_narrator_c.wav",
 "vo": false,
 "onscreen": false,
-"at": 9561,
-"speechOn": 9565,
-"speechOff": 9794,
+"at": 9630,
+"speechOn": 9634,
+"speechOff": 9863,
 "fileFrames": 248,
 "hot": [
 1,
@@ -1969,9 +1981,9 @@
 "file": "films/F01/voice/r046_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 9816,
-"speechOn": 9820,
-"speechOff": 9927,
+"at": 9886,
+"speechOn": 9888,
+"speechOff": 9996,
 "fileFrames": 115,
 "hot": [
 1,
@@ -1986,9 +1998,9 @@
 "file": "films/F01/voice/r047_narrator_a.wav",
 "vo": false,
 "onscreen": false,
-"at": 9948,
-"speechOn": 9954,
-"speechOff": 10243,
+"at": 10016,
+"speechOn": 10022,
+"speechOff": 10311,
 "fileFrames": 299,
 "hot": [
 1,
@@ -2007,9 +2019,9 @@
 "file": "films/F01/voice/r047_narrator_b.wav",
 "vo": false,
 "onscreen": false,
-"at": 10255,
-"speechOn": 10258,
-"speechOff": 10328,
+"at": 10323,
+"speechOn": 10326,
+"speechOff": 10396,
 "fileFrames": 75,
 "hot": [
 5
@@ -2023,9 +2035,9 @@
 "file": "films/F01/voice/r048_narrator_a.wav",
 "vo": false,
 "onscreen": false,
-"at": 10350,
-"speechOn": 10354,
-"speechOff": 10462,
+"at": 10418,
+"speechOn": 10422,
+"speechOff": 10530,
 "fileFrames": 116,
 "hot": [
 10
@@ -2039,9 +2051,9 @@
 "file": "films/F01/voice/r048_peruggia.wav",
 "vo": true,
 "onscreen": false,
-"at": 10469,
-"speechOn": 10471,
-"speechOff": 10701,
+"at": 10537,
+"speechOn": 10539,
+"speechOff": 10769,
 "fileFrames": 235,
 "hot": [
 4,
@@ -2058,9 +2070,9 @@
 "file": "films/F01/voice/r048_narrator_b.wav",
 "vo": false,
 "onscreen": false,
-"at": 10707,
-"speechOn": 10710,
-"speechOff": 10826,
+"at": 10775,
+"speechOn": 10778,
+"speechOff": 10894,
 "fileFrames": 123,
 "hot": [
 10
@@ -2074,9 +2086,9 @@
 "file": "films/F01/voice/r048_narrator_c.wav",
 "vo": false,
 "onscreen": false,
-"at": 10837,
-"speechOn": 10841,
-"speechOff": 10910,
+"at": 10905,
+"speechOn": 10909,
+"speechOff": 10978,
 "fileFrames": 76,
 "hot": [
 1,
@@ -2092,9 +2104,9 @@
 "file": "films/F01/voice/r049_geri.wav",
 "vo": false,
 "onscreen": true,
-"at": 10933,
-"speechOn": 10936,
-"speechOff": 10976,
+"at": 11001,
+"speechOn": 11004,
+"speechOff": 11044,
 "fileFrames": 46,
 "hot": [
 3
@@ -2108,9 +2120,9 @@
 "file": "films/F01/voice/r049_poggi.wav",
 "vo": false,
 "onscreen": true,
-"at": 10983,
-"speechOn": 10985,
-"speechOff": 11026,
+"at": 11051,
+"speechOn": 11053,
+"speechOff": 11094,
 "fileFrames": 47,
 "hot": [
 2,
@@ -2125,9 +2137,9 @@
 "file": "films/F01/voice/r049b_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 11049,
-"speechOn": 11052,
-"speechOff": 11188,
+"at": 11117,
+"speechOn": 11120,
+"speechOff": 11256,
 "fileFrames": 142,
 "hot": [
 9
@@ -2141,9 +2153,9 @@
 "file": "films/F01/voice/r050_peruggia.wav",
 "vo": false,
 "onscreen": true,
-"at": 11204,
-"speechOn": 11214,
-"speechOff": 11289,
+"at": 11272,
+"speechOn": 11282,
+"speechOff": 11357,
 "fileFrames": 89,
 "hot": [
 2
@@ -2157,9 +2169,9 @@
 "file": "films/F01/voice/r051_geri_a.wav",
 "vo": false,
 "onscreen": true,
-"at": 11312,
-"speechOn": 11314,
-"speechOff": 11340,
+"at": 11380,
+"speechOn": 11382,
+"speechOff": 11408,
 "fileFrames": 32,
 "hot": []
 },
@@ -2171,9 +2183,9 @@
 "file": "films/F01/voice/r051_peruggia.wav",
 "vo": false,
 "onscreen": true,
-"at": 11345,
-"speechOn": 11349,
-"speechOff": 11423,
+"at": 11413,
+"speechOn": 11417,
+"speechOff": 11491,
 "fileFrames": 82,
 "hot": [
 5
@@ -2187,9 +2199,9 @@
 "file": "films/F01/voice/r051_geri_b.wav",
 "vo": false,
 "onscreen": true,
-"at": 11450,
-"speechOn": 11453,
-"speechOff": 11514,
+"at": 11518,
+"speechOn": 11521,
+"speechOff": 11582,
 "fileFrames": 67,
 "hot": [
 1
@@ -2203,9 +2215,9 @@
 "file": "films/F01/voice/r052_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 11535,
-"speechOn": 11540,
-"speechOff": 11639,
+"at": 11603,
+"speechOn": 11608,
+"speechOff": 11707,
 "fileFrames": 108,
 "hot": [
 2,
@@ -2220,9 +2232,9 @@
 "file": "films/F01/voice/r054_geri.wav",
 "vo": true,
 "onscreen": false,
-"at": 11960,
-"speechOn": 11964,
-"speechOff": 12131,
+"at": 12028,
+"speechOn": 12032,
+"speechOff": 12199,
 "fileFrames": 174,
 "hot": [
 2,
@@ -2239,9 +2251,9 @@
 "file": "films/F01/voice/r054_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 12134,
-"speechOn": 12140,
-"speechOff": 12252,
+"at": 12202,
+"speechOn": 12208,
+"speechOff": 12320,
 "fileFrames": 122,
 "hot": [
 2
@@ -2255,9 +2267,9 @@
 "file": "films/F01/voice/r055_poggi.wav",
 "vo": false,
 "onscreen": true,
-"at": 12281,
-"speechOn": 12284,
-"speechOff": 12437,
+"at": 12349,
+"speechOn": 12352,
+"speechOff": 12505,
 "fileFrames": 160,
 "hot": [
 6,
@@ -2272,9 +2284,9 @@
 "file": "films/F01/voice/r055_geri.wav",
 "vo": false,
 "onscreen": true,
-"at": 12443,
-"speechOn": 12446,
-"speechOff": 12520,
+"at": 12511,
+"speechOn": 12514,
+"speechOff": 12588,
 "fileFrames": 81,
 "hot": [
 6
@@ -2288,9 +2300,9 @@
 "file": "films/F01/voice/r056_clerk.wav",
 "vo": false,
 "onscreen": true,
-"at": 12585,
-"speechOn": 12588,
-"speechOff": 12710,
+"at": 12653,
+"speechOn": 12656,
+"speechOff": 12778,
 "fileFrames": 128,
 "hot": [
 10,
@@ -2305,9 +2317,9 @@
 "file": "films/F01/voice/r057_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 12750,
-"speechOn": 12754,
-"speechOff": 12964,
+"at": 12818,
+"speechOn": 12822,
+"speechOff": 13032,
 "fileFrames": 218,
 "hot": [
 2,
@@ -2323,9 +2335,9 @@
 "file": "films/F01/voice/r057_narrator_b.wav",
 "vo": false,
 "onscreen": false,
-"at": 12990,
-"speechOn": 12994,
-"speechOff": 13043,
+"at": 13058,
+"speechOn": 13062,
+"speechOff": 13111,
 "fileFrames": 56,
 "hot": []
 },
@@ -2337,9 +2349,9 @@
 "file": "films/F01/voice/r058_narrator_w.wav",
 "vo": false,
 "onscreen": false,
-"at": 13084,
-"speechOn": 13086,
-"speechOff": 13206,
+"at": 13152,
+"speechOn": 13154,
+"speechOff": 13274,
 "fileFrames": 125,
 "hot": [
 5,
@@ -2354,9 +2366,9 @@
 "file": "films/F01/voice/r058_peruggia.wav",
 "vo": false,
 "onscreen": true,
-"at": 13246,
-"speechOn": 13248,
-"speechOff": 13265,
+"at": 13314,
+"speechOn": 13316,
+"speechOff": 13333,
 "fileFrames": 22,
 "hot": []
 },
@@ -2368,9 +2380,9 @@
 "file": "films/F01/voice/r058_narrator_a.wav",
 "vo": false,
 "onscreen": false,
-"at": 13270,
-"speechOn": 13274,
-"speechOff": 13397,
+"at": 13338,
+"speechOn": 13342,
+"speechOff": 13465,
 "fileFrames": 131,
 "hot": [
 2,
@@ -2386,9 +2398,9 @@
 "file": "films/F01/voice/r058_narrator_b.wav",
 "vo": false,
 "onscreen": false,
-"at": 13409,
-"speechOn": 13412,
-"speechOff": 13448,
+"at": 13477,
+"speechOn": 13480,
+"speechOff": 13516,
 "fileFrames": 42,
 "hot": [
 0,
@@ -2404,9 +2416,9 @@
 "file": "films/F01/voice/r057b_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 13492,
-"speechOn": 13494,
-"speechOff": 13734,
+"at": 13560,
+"speechOn": 13562,
+"speechOff": 13802,
 "fileFrames": 252,
 "hot": [
 4,
@@ -2424,9 +2436,9 @@
 "file": "films/F01/voice/r057b_official.wav",
 "vo": true,
 "onscreen": false,
-"at": 13741,
-"speechOn": 13744,
-"speechOff": 13867,
+"at": 13809,
+"speechOn": 13812,
+"speechOff": 13935,
 "fileFrames": 129,
 "hot": [
 5
@@ -2440,9 +2452,9 @@
 "file": "films/F01/voice/r059_narrator_a.wav",
 "vo": false,
 "onscreen": false,
-"at": 13889,
-"speechOn": 13892,
-"speechOff": 14022,
+"at": 13957,
+"speechOn": 13960,
+"speechOff": 14090,
 "fileFrames": 138,
 "hot": [
 0,
@@ -2458,9 +2470,9 @@
 "file": "films/F01/voice/r059_narrator_b.wav",
 "vo": false,
 "onscreen": false,
-"at": 14035,
-"speechOn": 14037,
-"speechOff": 14072,
+"at": 14103,
+"speechOn": 14105,
+"speechOff": 14140,
 "fileFrames": 40,
 "hot": [
 2
@@ -2474,9 +2486,9 @@
 "file": "films/F01/voice/r059_narrator_c.wav",
 "vo": false,
 "onscreen": false,
-"at": 14082,
-"speechOn": 14087,
-"speechOff": 14180,
+"at": 14150,
+"speechOn": 14155,
+"speechOff": 14248,
 "fileFrames": 102,
 "hot": [
 2,
@@ -2492,9 +2504,9 @@
 "file": "films/F01/voice/r059_narrator_d.wav",
 "vo": false,
 "onscreen": false,
-"at": 14191,
-"speechOn": 14195,
-"speechOff": 14327,
+"at": 14259,
+"speechOn": 14263,
+"speechOff": 14395,
 "fileFrames": 140,
 "hot": [
 4,
@@ -2510,9 +2522,9 @@
 "file": "films/F01/voice/r060_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 14368,
-"speechOn": 14374,
-"speechOff": 14513,
+"at": 14436,
+"speechOn": 14442,
+"speechOff": 14581,
 "fileFrames": 148,
 "hot": []
 },
@@ -2524,9 +2536,9 @@
 "file": "films/F01/voice/r061_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 14554,
-"speechOn": 14560,
-"speechOff": 14669,
+"at": 14622,
+"speechOn": 14628,
+"speechOff": 14737,
 "fileFrames": 121,
 "hot": [
 10
@@ -2540,9 +2552,9 @@
 "file": "films/F01/voice/r062_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 14692,
-"speechOn": 14694,
-"speechOff": 14745,
+"at": 14760,
+"speechOn": 14762,
+"speechOff": 14813,
 "fileFrames": 56,
 "hot": [
 1,
@@ -2557,9 +2569,9 @@
 "file": "films/F01/voice/r063_judge.wav",
 "vo": false,
 "onscreen": true,
-"at": 14768,
-"speechOn": 14770,
-"speechOff": 14814,
+"at": 14836,
+"speechOn": 14838,
+"speechOff": 14882,
 "fileFrames": 49,
 "hot": []
 },
@@ -2571,9 +2583,9 @@
 "file": "films/F01/voice/r063_peruggia.wav",
 "vo": false,
 "onscreen": true,
-"at": 14820,
-"speechOn": 14823,
-"speechOff": 14975,
+"at": 14888,
+"speechOn": 14891,
+"speechOff": 15042,
 "fileFrames": 158,
 "hot": [
 1,
@@ -2589,9 +2601,9 @@
 "file": "films/F01/voice/r064_prosecutor.wav",
 "vo": false,
 "onscreen": true,
-"at": 15013,
-"speechOn": 15016,
-"speechOff": 15180,
+"at": 15081,
+"speechOn": 15084,
+"speechOff": 15248,
 "fileFrames": 170,
 "hot": [
 4,
@@ -2606,9 +2618,9 @@
 "file": "films/F01/voice/r064b_judge.wav",
 "vo": false,
 "onscreen": true,
-"at": 15233,
-"speechOn": 15236,
-"speechOff": 15276,
+"at": 15301,
+"speechOn": 15304,
+"speechOff": 15344,
 "fileFrames": 47,
 "hot": []
 },
@@ -2620,9 +2632,9 @@
 "file": "films/F01/voice/r064b_peruggia_a.wav",
 "vo": false,
 "onscreen": true,
-"at": 15273,
-"speechOn": 15285,
-"speechOff": 15357,
+"at": 15341,
+"speechOn": 15353,
+"speechOff": 15425,
 "fileFrames": 87,
 "hot": [
 4,
@@ -2637,9 +2649,9 @@
 "file": "films/F01/voice/r064b_peruggia_b.wav",
 "vo": false,
 "onscreen": true,
-"at": 15370,
-"speechOn": 15372,
-"speechOff": 15461,
+"at": 15438,
+"speechOn": 15440,
+"speechOff": 15529,
 "fileFrames": 94,
 "hot": [
 1,
@@ -2656,9 +2668,9 @@
 "file": "films/F01/voice/r064b_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 15474,
-"speechOn": 15476,
-"speechOff": 15518,
+"at": 15542,
+"speechOn": 15544,
+"speechOff": 15586,
 "fileFrames": 51,
 "hot": [
 1
@@ -2672,9 +2684,9 @@
 "file": "films/F01/voice/r065_prosecutor.wav",
 "vo": false,
 "onscreen": true,
-"at": 15541,
-"speechOn": 15544,
-"speechOff": 15630,
+"at": 15609,
+"speechOn": 15612,
+"speechOff": 15698,
 "fileFrames": 92,
 "hot": [
 4,
@@ -2689,9 +2701,9 @@
 "file": "films/F01/voice/r065_peruggia_a.wav",
 "vo": false,
 "onscreen": true,
-"at": 15636,
-"speechOn": 15639,
-"speechOff": 15752,
+"at": 15704,
+"speechOn": 15707,
+"speechOff": 15820,
 "fileFrames": 120,
 "hot": [
 3,
@@ -2708,9 +2720,9 @@
 "file": "films/F01/voice/r065_peruggia_b.wav",
 "vo": false,
 "onscreen": true,
-"at": 15762,
-"speechOn": 15767,
-"speechOff": 15821,
+"at": 15830,
+"speechOn": 15835,
+"speechOff": 15889,
 "fileFrames": 63,
 "hot": [
 4
@@ -2724,9 +2736,9 @@
 "file": "films/F01/voice/r066_lawyer.wav",
 "vo": false,
 "onscreen": true,
-"at": 15889,
-"speechOn": 15892,
-"speechOff": 15957,
+"at": 15957,
+"speechOn": 15960,
+"speechOff": 16025,
 "fileFrames": 72,
 "hot": [
 0
@@ -2740,9 +2752,9 @@
 "file": "films/F01/voice/r067_narrator_a.wav",
 "vo": false,
 "onscreen": false,
-"at": 16061,
-"speechOn": 16064,
-"speechOff": 16411,
+"at": 16129,
+"speechOn": 16132,
+"speechOff": 16479,
 "fileFrames": 357,
 "hot": [
 5,
@@ -2759,9 +2771,9 @@
 "file": "films/F01/voice/r067_narrator_b.wav",
 "vo": false,
 "onscreen": false,
-"at": 16420,
-"speechOn": 16426,
-"speechOff": 16687,
+"at": 16488,
+"speechOn": 16494,
+"speechOff": 16755,
 "fileFrames": 270,
 "hot": [
 8,
@@ -2778,9 +2790,9 @@
 "file": "films/F01/voice/r067_narrator_c.wav",
 "vo": false,
 "onscreen": false,
-"at": 16698,
-"speechOn": 16702,
-"speechOff": 16727,
+"at": 16766,
+"speechOn": 16770,
+"speechOff": 16795,
 "fileFrames": 31,
 "hot": [
 1
@@ -2794,9 +2806,9 @@
 "file": "films/F01/voice/r068_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 16800,
-"speechOn": 16804,
-"speechOff": 17020,
+"at": 16946,
+"speechOn": 16950,
+"speechOff": 17166,
 "fileFrames": 223,
 "hot": [
 6,
@@ -2813,9 +2825,9 @@
 "file": "films/F01/voice/r068b_narrator_a.wav",
 "vo": false,
 "onscreen": false,
-"at": 17071,
-"speechOn": 17076,
-"speechOff": 17165,
+"at": 17217,
+"speechOn": 17222,
+"speechOff": 17311,
 "fileFrames": 97,
 "hot": [
 3,
@@ -2830,9 +2842,9 @@
 "file": "films/F01/voice/r068b_narrator_b.wav",
 "vo": false,
 "onscreen": false,
-"at": 17176,
-"speechOn": 17180,
-"speechOff": 17237,
+"at": 17322,
+"speechOn": 17326,
+"speechOff": 17383,
 "fileFrames": 65,
 "hot": [
 3
@@ -2846,9 +2858,9 @@
 "file": "films/F01/voice/r069_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 17275,
-"speechOn": 17282,
-"speechOff": 17572,
+"at": 17421,
+"speechOn": 17428,
+"speechOff": 17718,
 "fileFrames": 300,
 "hot": [
 6,
@@ -2865,9 +2877,9 @@
 "file": "films/F01/voice/r070_narrator.wav",
 "vo": false,
 "onscreen": false,
-"at": 17619,
-"speechOn": 17622,
-"speechOff": 17957,
+"at": 17765,
+"speechOn": 17768,
+"speechOff": 18103,
 "fileFrames": 347,
 "hot": [
 0,
@@ -2875,6 +2887,23 @@
 9,
 18,
 25
+]
+},
+{
+"id": "r071_sure",
+"row": "71",
+"speaker": "sure",
+"text": "Case closed. It was obviously the plumber.",
+"file": "films/F01/voice/r071_sure.wav",
+"vo": false,
+"onscreen": true,
+"at": 18145,
+"speechOn": 18146,
+"speechOff": 18232,
+"fileFrames": 91,
+"hot": [
+1,
+6
 ]
 }
 ],
@@ -2893,15 +2922,15 @@
 ],
 "ACT 3: STUCK": [
 9451,
-13487
+13555
 ],
 "ACT 4: THE RETURN AND THE TRIAL": [
-13487,
-17274
+13555,
+17420
 ],
 "PAYOFF": [
-17274,
-18011
+17420,
+18496
 ]
 },
 "midrolls": [
@@ -2911,7 +2940,7 @@
 },
 {
 "label": "MID-ROLL 2",
-"at": 13487
+"at": 13555
 }
 ]
 }

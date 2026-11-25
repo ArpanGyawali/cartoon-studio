@@ -318,3 +318,6 @@ Re-voiced with the same narrator ref, master, tempo and pitch rules as v3 (`v14.
 
 ## v5 (2026-11-25): r066_lawyer
 "Nobody wants this man found guilty!" (paraphrase of Q16; `v15.py`): same lawyer ref and settings, seed 101, 165 wpm, WER 0.00, new Rhubarb lip sync. Old file backed up in `cartoon_voice/f01/final/lawyer_v3/`. `timing-final-v5.json` = the film v3 timing.
+
+## v6: end-scene line (2026-11-25)
+New row 71, `r071_sure` "Case closed. It was obviously the plumber." (`v16.py`, CPU; 8 seeds, pick s303, ASR word for word). `lines-final.json` has 116 lines.
