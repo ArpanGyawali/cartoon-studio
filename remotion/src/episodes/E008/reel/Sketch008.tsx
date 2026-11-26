@@ -262,12 +262,12 @@ export const Sketch008: React.FC<{ noCaptions?: boolean; coverTitle?: boolean; u
       <Sound />
       <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0 }}>
         {el}
-        <Title />
+        {coverTitle ? null : <Title />}
         {noCaptions ? null : <Captions f={f} />}
         {coverTitle ? (
           <g transform="translate(540 1580) rotate(-2)">
             <rect x={-450} y={-104} width={900} height={216} rx={34} fill="#FFC857" stroke={INK} strokeWidth={8} />
-            <text textAnchor="middle" fontFamily={fonts.display} fontWeight={800} fontSize={84} fill={INK}><tspan x={0} y={-14}>"WHAT'S LACKING</tspan><tspan x={0} y={74} fill="#C8323B">IN YOU?"</tspan></text>
+            <text textAnchor="middle" fontFamily={fonts.display} fontWeight={800} fontSize={88} fill={INK}><tspan x={0} y={-14}>My single friend</tspan><tspan x={0} y={78} fill="#C8323B">every night</tspan></text>
           </g>
         ) : null}
       </svg>
