@@ -9,6 +9,9 @@
 import React from "react";
 import type { Expr } from "../../../sketch/kit";
 import { blink } from "../../../lib/springs";
+import { blinkV2 } from "../../../lib/look";
+import { CAM_V2 } from "../../../rigs/moves/camera";
+import { PerformerLight } from "./look";
 import { clamp01, EASE, gaitLegs, lerp, combineMoves, seedNum, type EaseName, type Legs, type Move } from "../../../rigs/moves";
 import { Person, type CastMember, type PersonProps } from "../cast/Person";
 import { useFilmFrame } from "./clock";
@@ -52,6 +55,8 @@ export type PerformerProps = Omit<PersonProps, "e" | "arms" | "mouth" | "legs" |
   between?: Slot;
   behind?: Slot;
   headOverlay?: Slot;
+  /** Look v2.1 floor contact shadow (default on; turn off when the feet are hidden behind furniture or off a surface). */
+  shadow?: boolean;
   /** Hidden outside [from, to) (global frames). */
   from?: number;
   to?: number;
@@ -96,7 +101,7 @@ const poseAt = (f: number, keys: PoseKey[]) => {
 
 export const Performer: React.FC<PerformerProps> = (props) => {
   const f = useFilmFrame();
-  const { c, x, y, s, f: facing = 1, e, arms, speaker, lines: lineIds, mouthStyle = "plain", seed, blinks = true, moves = [], path = [], pose = [], idle = 1, accents = 1, frontProp, backProp, between, behind, headOverlay, from, to, stance: stance0 = "stand", lean: lean0 = 0, sink: sink0 = 0, rot: rot0 = 0, squash: squash0 = 1, hatLift: hatLift0 = 0, ...rest } = props;
+  const { c, x, y, s, f: facing = 1, e, arms, speaker, lines: lineIds, mouthStyle = "plain", seed, blinks = true, moves = [], path = [], pose = [], idle = 1, accents = 1, frontProp, backProp, between, behind, headOverlay, from, to, shadow: _shadow, stance: stance0 = "stand", lean: lean0 = 0, sink: sink0 = 0, rot: rot0 = 0, squash: squash0 = 1, hatLift: hatLift0 = 0, ...rest } = props;
   if ((from !== undefined && f < from) || (to !== undefined && f >= to)) return null;
   const sd = seed ?? speaker ?? "performer";
   const ph = seedNum(sd);
@@ -164,7 +169,8 @@ export const Performer: React.FC<PerformerProps> = (props) => {
   const anticip = takeAnticipation(f, ekeys);
   const brow = mv.brow! + acc.brow * accents + anticip;
   let lid = clamp01(ex.lid + mv.lid!);
-  if (blinks && !still && lid < 0.85) lid = Math.max(lid, blink(f, 30, sd));
+  // look v2.1: blinks every 0.6-2.3 s plus one on every expression swap
+  if (blinks && !still && lid < 0.85) lid = Math.max(lid, CAM_V2 ? blinkV2(f, sd, ekeys.filter((k) => k.at > -1e8).map((k) => k.at)) : blink(f, 30, sd));
   const face: Expr = {
     ...ex,
     lid,
@@ -188,6 +194,7 @@ export const Performer: React.FC<PerformerProps> = (props) => {
   const ho = slot(headOverlay, f);
 
   return (
+    <PerformerLight x={pa.x} y={pa.y} k={kk} sc={mv.scale!} lifted={-(mv.dy! + ps.dy + gaitDy) * kk} shadow={props.shadow}>
     <Person
       {...rest}
       c={c}
@@ -213,5 +220,6 @@ export const Performer: React.FC<PerformerProps> = (props) => {
       behind={slot(behind, f)}
       headOverlay={ho || fxHead ? <>{ho}{fxHead}</> : undefined}
     />
+    </PerformerLight>
   );
 };

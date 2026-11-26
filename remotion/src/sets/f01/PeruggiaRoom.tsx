@@ -4,6 +4,7 @@
 // exterior pull-back used at the midpoint (RoomExterior).
 import React from "react";
 import { Glow, L, Veil, W } from "./common";
+import { Plane, useSetLook } from "../../films/F01/anim/look";
 import { MonaLisa } from "./Paintings";
 
 export const ROOM = {
@@ -26,13 +27,15 @@ const WindowView: React.FC<{ view: RoomWindow }> = ({ view }) => {
     <g>
       <clipPath id="roomWin"><rect x={x} y={y} width={w} height={h} /></clipPath>
       <g clipPath="url(#roomWin)">
-        <rect x={x} y={y} width={w} height={h} fill={night ? "#2A3A5E" : view === "rain" ? "#9AA6B2" : view === "snow" ? "#D6DEE6" : view === "spring" ? "#CFE3E6" : "#C6DAE2"} />
+        <Plane k={0.3} far>
+        <rect x={x - 200} y={y - 200} width={w + 400} height={h + 400} fill={night ? "#2A3A5E" : view === "rain" ? "#9AA6B2" : view === "snow" ? "#D6DEE6" : view === "spring" ? "#CFE3E6" : "#C6DAE2"} />
         <path d={`M ${x} ${y + 240} L ${x + 60} ${y + 180} L ${x + 140} ${y + 180} L ${x + 180} ${y + 220} L ${x + 260} ${y + 160} L ${x + w} ${y + 200} L ${x + w} ${y + h} L ${x} ${y + h} Z`} fill={night ? "#1A2540" : "#8E97A3"} />
         {[[x + 90, y + 140], [x + 220, y + 120]].map(([cx, cy], i) => <rect key={i} x={cx} y={cy} width={22} height={50} fill={night ? "#1A2540" : "#9A7A66"} />)}
         {night ? [[x + 40, y + 280], [x + 200, y + 300], [x + 120, y + 330]].map(([a, b], i) => <rect key={i} x={a} y={b} width={18} height={24} fill="#F2D88A" />) : null}
         {view === "rain" ? Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M ${x + (i * 47) % w} ${y + (i * 83) % h} l -12 34`} stroke="#E6EEF4" strokeWidth={3} />) : null}
         {view === "snow" ? Array.from({ length: 14 }).map((_, i) => <circle key={i} cx={x + (i * 53) % w} cy={y + (i * 71) % h} r={6} fill="#FFFFFF" />) : null}
         {view === "spring" ? <circle cx={x + 230} cy={y + 70} r={40} fill="#FFE9A0" /> : null}
+        </Plane>
       </g>
       <rect x={x - 14} y={y - 14} width={w + 28} height={h + 28} fill="none" stroke="#E8DCC4" strokeWidth={14} />
       <path d={`M ${x + w / 2} ${y} L ${x + w / 2} ${y + h} M ${x} ${y + h * 0.45} L ${x + w} ${y + h * 0.45}`} stroke="#E8DCC4" strokeWidth={10} />
@@ -44,6 +47,7 @@ const WindowView: React.FC<{ view: RoomWindow }> = ({ view }) => {
 export const PeruggiaRoom: React.FC<{ light?: "day" | "night" | "candle"; view?: RoomWindow; cloth?: boolean; table?: boolean; doorAjar?: boolean; bed?: boolean; smallDoor?: boolean }> = ({ light = "day", view = "roofs", cloth = false, table = true, doorAjar, bed = true, smallDoor }) => {
   const { floorY, table: t, door } = ROOM;
   const sd = ROOM.smallDoor;
+  useSetLook(light === "day" ? "roomDay" : "roomLamp");
   return (
     <g>
       <rect x={-400} y={-400} width={W + 800} height={2000} fill="#B9C2A4" />

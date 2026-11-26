@@ -17,6 +17,7 @@ import { reachBack, reachFront } from "../../anim/ik";
 import { Performer } from "../../anim/Performer";
 import { Shot } from "../../anim/Shot";
 import { arc, bob, Burst, Card, Dust, laughShake, jolt, Notes, pop, Pop, Snore, st, W } from "./parts";
+import { SetLook } from "../../anim/look";
 
 const R13 = rowFrom("13");
 const R14 = rowFrom("14");
@@ -181,6 +182,7 @@ const Corridor: React.FC = () => {
   const cols = ["#8E9A6A", "#6E8A92", "#7E6E5A", "#A8785A", "#5E6A7A"];
   return (
     <g>
+    <SetLook name="salonDay" />
       <rect x={-900} y={-700} width={3800} height={2600} fill="#B0624F" />
       <path d={`M -900 -700 L ${VP.x - 70} ${VP.y - 90} L ${VP.x + 70} ${VP.y - 90} L 2800 -700 Z`} fill="#E4D3AE" />
       <path d={`M -900 1700 L ${VP.x - 70} ${VP.y + 50} L ${VP.x + 70} ${VP.y + 50} L 2800 1700 Z`} fill="#C4935F" />

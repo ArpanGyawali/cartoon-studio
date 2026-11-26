@@ -3,6 +3,7 @@
 // Variants: light (dawn/day/evening/night), her spot (on / empty with hooks / the Raphael / none).
 import React from "react";
 import { Glow, L, Veil, W } from "./common";
+import { useSetLook } from "../../films/F01/anim/look";
 import { Canvas, Castiglione, Hooks, MonaLisa } from "./Paintings";
 
 export const SC = {
@@ -23,6 +24,8 @@ export type SalonProps = {
 
 export const SalonCarre: React.FC<SalonProps> = ({ light = "day", spot = "mona", monaLook, bench, flowers }) => {
   const { floorY, monaCx, monaCy, monaW, hookY } = SC;
+  // look v2.1: the gallery's light follows the story (the empty wall goes colder)
+  useSetLook(light === "dawn" ? "salonDawn" : light === "evening" ? "salonEvening" : light === "night" ? "salonNight" : spot === "empty" ? "salonEmpty" : "salonDay");
   return (
     <g>
       <rect x={-400} y={-400} width={W + 800} height={2000} fill="#B0624F" />

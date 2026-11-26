@@ -6,7 +6,7 @@ import { Cam, DaysMissing, newsFont, periodFont } from "../../../../sets/f01/com
 import { PeruggiaRoom } from "../../../../sets/f01/PeruggiaRoom";
 import { PeriodOffice } from "../../../../sets/f01/PeriodOffice";
 import { MonaLisa } from "../../../../sets/f01/Paintings";
-import { A, bump, clamp01, cut, dip, env, headTilt, hop, lerp, lineOff, lineOn, nod, pop, punchIn, punchlineHold, push, ramp, rowFrom, rowTo, sweatDrop, useFilmFrame, whip, wobble } from "./api";
+import { A, bump, clamp01, cut, dip, env, headTilt, hop, lerp, lineOff, lineOn, nod, pop, punchIn, snapIn, punchlineHold, push, ramp, rowFrom, rowTo, sweatDrop, useFilmFrame, whip, wobble } from "./api";
 import { ARMS, X, xp } from "../../cast/Person";
 import { GERI, PERUGGIA, PERUGGIA_SUIT, POGGI } from "../../cast/cast";
 import { Letter, Lire, Pen } from "../../props";
@@ -107,7 +107,7 @@ const Write: React.FC = () => {
         push(SIGN - 14, 22, [1000, 540, 1.14], "smooth"),
         push(lineOn(N2), DISC - lineOn(N2) - 10, [1060, 540, 1.26]),
       ]}
-      camFx={[punchIn(DISC, 1.2, [1250, 600])]}
+      camFx={[snapIn(DISC, 1.2, [1250, 600])]}
       fg={<>
         <FgTable x={420} y={830} w={1560} h={500} />
         <g transform={`translate(${LETTER.x} ${LETTER.y}) rotate(-3)`}>

@@ -12,6 +12,7 @@ import { reachBack, reachFront } from "../../anim/ik";
 import { Shot, type SfxCue } from "../../anim/Shot";
 import { FgTable } from "../../sb/helpers";
 import { Performer, Burst, ek, NEV, Pop, Show, st, StampIn, Thumbprint, tk, wd, WithF } from "./kit";
+import { SetLook } from "../../anim/look";
 
 const R29 = rowFrom("29");
 const R30 = rowFrom("30");
@@ -246,6 +247,7 @@ const X0 = 560;
 const DY = 590;
 const Corridor: React.FC = () => (
   <g>
+    <SetLook name="office" />
     <rect x={-800} y={-600} width={9000} height={2400} fill="#C0C1B3" />
     <rect x={-800} y={640} width={9000} height={250} fill="#8E765E" opacity={0.6} />
     {Array.from({ length: 13 }).map((_, i) => (

@@ -2,6 +2,7 @@
 // rail/cage for the accused, press cameras, packed benches (backs of heads in the foreground).
 import React from "react";
 import { L, Veil, W } from "./common";
+import { useSetLook } from "../../films/F01/anim/look";
 
 export const COURT = {
   floorY: 900,
@@ -11,6 +12,7 @@ export const COURT = {
 
 export const FlorenceCourt: React.FC<{ cage?: boolean; bench?: boolean; press?: boolean; crowd?: boolean }> = ({ cage = true, bench = true, press = true, crowd = true }) => {
   const b = COURT.bench;
+  useSetLook("court");
   const c = COURT.cage;
   return (
     <g>

@@ -3,6 +3,7 @@
 // The cast (5 px near-black ink) always sits on top of these and reads first.
 import React from "react";
 import { fonts } from "../../theme";
+import { NestCam } from "../../films/F01/anim/look";
 
 export const W = 1920;
 export const H = 1080;
@@ -16,7 +17,7 @@ export const Veil: React.FC<{ color?: string; o?: number }> = ({ color = "#F1E6D
 
 /** Camera over a background: shows the region centred on (cx, cy) at `zoom` (1 = the full 1920x1080). */
 export const Cam: React.FC<{ cx?: number; cy?: number; zoom?: number; children: React.ReactNode }> = ({ cx = W / 2, cy = H / 2, zoom = 1, children }) => (
-  <g transform={`translate(${W / 2} ${H / 2}) scale(${zoom}) translate(${-cx} ${-cy})`}>{children}</g>
+  <g transform={`translate(${W / 2} ${H / 2}) scale(${zoom}) translate(${-cx} ${-cy})`}><NestCam cx={cx} cy={cy} zoom={zoom}>{children}</NestCam></g>
 );
 
 /** Soft light pool / vignette (radial). */

@@ -3,6 +3,7 @@
 // handle. Open, the door shows a long, quiet ground-floor gallery INSIDE the museum (not the street).
 import React from "react";
 import { Glow, L, Veil, W } from "./common";
+import { Plane, useSetLook } from "../../films/F01/anim/look";
 
 export const STAIR = {
   floorY: 930,
@@ -19,7 +20,8 @@ const Gallery: React.FC<{ x: number; y: number; w: number; h: number }> = ({ x, 
     <g>
       <clipPath id="stairGal"><rect x={x} y={y} width={w} height={h} /></clipPath>
       <g clipPath="url(#stairGal)">
-        <rect x={x} y={y} width={w} height={h} fill="#E9D6B0" />
+        <Plane k={0.45} far>
+        <rect x={x - 200} y={y - 200} width={w + 400} height={h + 400} fill="#E9D6B0" />
         <path d={`M ${x} ${y + h} L ${vx - 30} ${vy + 20} L ${vx + 30} ${vy + 20} L ${x + w} ${y + h} Z`} fill="#D2A774" />
         <path d={`M ${x} ${y} L ${vx - 30} ${vy - 70} L ${vx + 30} ${vy - 70} L ${x + w} ${y} Z`} fill="#F4E8CC" />
         <path d={`M ${x} ${y} L ${vx - 30} ${vy - 70} L ${vx - 30} ${vy + 20} L ${x} ${y + h} Z`} fill="#DCC49A" />
@@ -40,6 +42,7 @@ const Gallery: React.FC<{ x: number; y: number; w: number; h: number }> = ({ x, 
         <ellipse cx={x + w * 0.66 + 17} cy={y + h * 0.6 - 16} rx={14} ry={18} fill="#EFE6D2" stroke="#8A7A66" strokeWidth={2} />
         <path d={`M ${vx} ${vy + 20} L ${vx} ${y + h}`} stroke="#C29866" strokeWidth={3} />
         <Glow id="galGlow" cx={vx} cy={vy} r={240} color="#FFFFFF" o={0.5} />
+        </Plane>
       </g>
     </g>
   );
@@ -47,6 +50,7 @@ const Gallery: React.FC<{ x: number; y: number; w: number; h: number }> = ({ x, 
 
 export const ServiceStair: React.FC<{ door?: "shut" | "open"; handle?: boolean; pile?: boolean; shadow?: boolean; light?: "morning" | "dim" }> = ({ door = "shut", handle = true, pile, shadow, light = "morning" }) => {
   const d = STAIR.door;
+  useSetLook(light === "dim" ? "stairDim" : "stairMorning");
   return (
     <g>
       <rect x={-400} y={-400} width={W + 800} height={2000} fill="#CFC5B3" />

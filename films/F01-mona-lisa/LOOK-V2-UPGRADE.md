@@ -30,3 +30,28 @@ Reference implementation: `remotion/src/episodes/E008/reel/Sketch008.tsx` + `E00
 - Steps 1-2 are a couple of files. Steps 3-4 touch 9 set files and the act wrappers: do it inline, set by set, no parallel agents (memory `save-credits`).
 - Render: 18.6k frames at 1920x1080; light filters cost render time. Render one act first to measure, then the rest.
 - Disk: ~20 GB free on punim0401. Clean `build-*` bundles and half-res A/B files afterwards.
+
+## Progress (2026-11-27, session 2)
+- Done, steps 1-5: camera.ts v2.1 grammar behind the `look` input prop (default v2.1; `--props '{"look":"v1"}'` = v7):
+  smootherstep glides >= 18 f, creep 0.08 %/f cap 6 % from the last settle/hard cut, kicks for shakes, no drift,
+  punch-ins glide 18-24 f except one `snapIn` per act (cold open: her eyes; act 1: the lock springs; act 2: "except
+  on Mondays!"; act 3: the discount; acts 4 + payoff: none). Performer: blinkV2 + swap blinks, Lit key/shade + floor
+  contact shadow (`shadow={false}` to turn off per performer). `films/F01/anim/look.tsx`: per-set light presets
+  (sets call useSetLook; act-local sets use <SetLook/>), <Plane k far> parallax anchored on each cut's opening view
+  (window views, gallery beyond the door, skyline, Notre-Dame, Duomo, far bank), Atmosphere pools + vignette, a blurred
+  foreground prop on wide shots only (opening zoom <= 1.2), film grade + paper. Set <Cam> re-expresses the camera (NestCam).
+- Sharpness v7 vs v8 face crops: 0.91-0.98 (OK). Stills A/B: renders/F01/ab8/sheet.jpg + ab-f*.jpg.
+- Cold open A/B: renders/F01/ab8/ab-coldopen.mp4 (half-res BEFORE|AFTER), coldopen-v8.mp4 (full res, audio).
+  short_qa: held 3 % -> 2 %, pops 40 -> 34. Render cost: 100 s per 1150 frames on 32 cpus (whole film ~30 min).
+- NEXT: creator approves the cold open A/B -> render all acts (scripts/ab-coldopen-f01.sh pattern, look v2.1),
+  film-master.sh, film-qa.sh, short_qa.py, thumbnails, save as renders/F01-film-v8.mp4.
+- Creator OK'd the cold open A/B (2026-11-27) with two notes, both done: (1) subtle shadows: soft body+head blobs on the
+  wall behind each character, opacity 0.17, cut at the floor line, interiors only (`noWall` on street/graphic presets);
+  (2) foreground props must never cover the story (the rope crossed the title banner on a push-in): props now scale about
+  the frame centre (a push-in carries them out of frame), never shrink back in, drift inwards <= 40 px, and are smaller
+  (rope, plant, bed post without its bar). Stills: renders/F01/ab8b/sheet.jpg. Full render: Slurm job 35819991 (VER=v8r,
+  then film-master.sh -> F01-film-v8.mp4).
+- v8 DONE 2026-11-27: renders/F01-film-v8.mp4 (10:20, mastered with the score). film-qa identical to v7 (-14.1 LUFS,
+  peak -1.7 dB, same 4 deliberate pauses + 0.4 s black at 10:07, no freezes); all six acts from the fresh bundle.
+  Thumbnails unaffected (Thumbs.tsx draws Person directly, none of the look code). Awaiting creator OK, then delete
+  F01-film-v8r.mp4 (pre-master), the f01_film_v8r scratch, renders/F01/ab8*, and F01-film-v7.mp4 if no longer wanted.

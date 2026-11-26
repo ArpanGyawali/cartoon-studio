@@ -5,7 +5,7 @@ import React from "react";
 import { Cam } from "../../../../sets/f01/common";
 import { ServiceStair } from "../../../../sets/f01/ServiceStair";
 import { INK } from "../../../../sketch/kit";
-import { clamp01, cut, EASE, freeze, headTilt, hop, impact, lerp, punchIn, punchlineHold, push, ramp, shrug, sweatDrop, tiptoe, walkCycle } from "../../../../rigs/moves";
+import { clamp01, cut, EASE, freeze, headTilt, hop, impact, lerp, snapIn, punchlineHold, push, ramp, shrug, sweatDrop, tiptoe, walkCycle } from "../../../../rigs/moves";
 import { ARMS, X, xp } from "../../cast/Person";
 import { PERUGGIA, PLUMBER } from "../../cast/cast";
 import { BrassHandle, Key, Palm, Toolbag } from "../../props";
@@ -222,7 +222,7 @@ export const StageB: React.FC = () => {
         push(SNEAK_END + 1, PUNCH - SNEAK_END, [860, 640, 1.8]),
         push(PUNCH + 6, END - PUNCH - 6, [852, 668, 1.92]), // creep in on her stare
       ]}
-      camFx={[punchIn(PUNCH, 1.75, [819, 757])]} // her eyes, looking at us
+      camFx={[snapIn(PUNCH, 1.75, [819, 757])]} // her eyes, looking at us
       fg={<><DoorFingers /><WaveMarks /></>}
     >
       <g transform="translate(1480 1062) scale(1.5)"><Toolbag /></g>

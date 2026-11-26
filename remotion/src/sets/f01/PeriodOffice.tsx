@@ -4,6 +4,7 @@
 import React from "react";
 import { Glow, L, SignText, Veil, W } from "./common";
 import { Canvas } from "./Paintings";
+import { Plane, useSetLook } from "../../films/F01/anim/look";
 
 export type OfficeDress = "curator" | "lab" | "flat" | "magistrate" | "shop" | "uffizi" | "duveen" | "dinner";
 export const OFFICE = { floorY: 880, desk: { x: 1000, y: 640, w: 760 } } as const;
@@ -15,6 +16,7 @@ const WALL: Record<OfficeDress, string> = {
 export const PeriodOffice: React.FC<{ dress: OfficeDress; desk?: boolean; blinds?: boolean }> = ({ dress, desk = true, blinds }) => {
   const d = OFFICE.desk;
   const f = OFFICE.floorY;
+  useSetLook(dress === "dinner" ? "florenceDim" : "office");
   return (
     <g>
       <rect x={-400} y={-400} width={W + 800} height={2000} fill={WALL[dress]} />
@@ -25,6 +27,14 @@ export const PeriodOffice: React.FC<{ dress: OfficeDress; desk?: boolean; blinds
       {dress !== "duveen" && dress !== "dinner" ? (
         <g>
           <rect x={120} y={120} width={360} height={420} fill={dress === "shop" ? "#E9D6A8" : "#C6D6DE"} {...L} />
+          {/* look v2.1: a soft roofline through the window, on a far plane (blurred, slow parallax) */}
+          <clipPath id="offWin"><rect x={122} y={122} width={356} height={416} /></clipPath>
+          <g clipPath="url(#offWin)">
+            <Plane k={0.3} far>
+              <path d="M -80 470 L 60 400 L 180 420 L 220 360 L 330 380 L 380 330 L 520 390 L 700 380 L 700 800 L -80 800 Z" fill={dress === "shop" ? "#CDB98A" : "#A9B6C0"} />
+              <rect x={250} y={300} width={22} height={60} fill={dress === "shop" ? "#B8A070" : "#97A3AD"} />
+            </Plane>
+          </g>
           <path d="M 300 120 L 300 540 M 120 330 L 480 330" stroke="#E8DCC4" strokeWidth={10} />
           <rect x={100} y={100} width={400} height={460} fill="none" stroke="#E8DCC4" strokeWidth={14} />
           {blinds ? (

@@ -3,6 +3,7 @@
 // sign (TRIPOLI, later HOTEL LA GIOCONDA) and a window for the postcard.
 import React from "react";
 import { Glow, L, SignText, Veil, W } from "./common";
+import { Plane, useSetLook } from "../../films/F01/anim/look";
 
 export const HOTEL = {
   floorY: 880,
@@ -15,6 +16,7 @@ export const HOTEL = {
 
 export const FlorenceHotel: React.FC<{ v: "room" | "lobby" | "front"; sign?: "TRIPOLI" | "GIOCONDA" | "repaint"; dim?: boolean }> = ({ v, sign = "TRIPOLI", dim = true }) => {
   const f = HOTEL.floorY;
+  useSetLook(v === "front" ? "florence" : dim ? "florenceDim" : "florence");
   if (v === "room") {
     const b = HOTEL.bed;
     return (
@@ -25,6 +27,13 @@ export const FlorenceHotel: React.FC<{ v: "room" | "lobby" | "front"; sign?: "TR
         {/* dim shuttered window */}
         <rect x={1300} y={160} width={300} height={400} fill="#8E8A7A" {...L} />
         <rect x={1360} y={200} width={180} height={320} fill="#B8B4A0" />
+        {/* look v2.1: Florence roofs through the gap in the shutters (far plane) */}
+        <clipPath id="hotWin"><rect x={1360} y={200} width={180} height={320} /></clipPath>
+        <g clipPath="url(#hotWin)">
+          <Plane k={0.3} far>
+            <path d="M 1200 420 L 1380 380 L 1440 400 L 1470 330 Q 1500 300 1530 330 L 1560 400 L 1700 380 L 1700 700 L 1200 700 Z" fill="#A08E7A" />
+          </Plane>
+        </g>
         <rect x={1150} y={150} width={150} height={420} fill="#5E7A5A" {...L} />
         <rect x={1600} y={150} width={150} height={420} fill="#5E7A5A" {...L} />
         {[200, 260, 320, 380, 440, 500].map((y) => <path key={y} d={`M 1160 ${y} L 1290 ${y} M 1610 ${y} L 1740 ${y}`} stroke="#4A6046" strokeWidth={4} />)}
@@ -83,9 +92,11 @@ export const FlorenceHotel: React.FC<{ v: "room" | "lobby" | "front"; sign?: "TR
   return (
     <g>
       <rect x={-400} y={-400} width={W + 800} height={2000} fill="#C6DAE2" />
-      {/* the Duomo's dome far behind, so we know it's Florence */}
+      {/* the Duomo's dome far behind, so we know it's Florence (look v2.1: far plane) */}
+      <Plane k={0.4} far>
       <path d="M 1620 300 Q 1620 120 1760 110 Q 1900 120 1900 300 Z" fill="#C9886A" />
       <rect x={1740} y={70} width={40} height={50} fill="#EDE6D6" />
+      </Plane>
       <rect x={-400} y={40} width={1950} height={f - 40} fill="#E2C28E" {...L} />
       {/* upper windows with green shutters */}
       {[120, 1300].map((x) => (

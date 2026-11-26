@@ -13,6 +13,7 @@ import { CUES } from "../roughcut/sfx";
 import { resolve } from "../roughcut/anchors";
 import { LINES } from "../roughcut/timing";
 import { FilmClock, useFilmFrame, useFilmOffset } from "./clock";
+import { FilmGrade, FilmLookDefs, FilmPaper, ShotAtmos, ShotLookProvider } from "./look";
 
 export type { BubbleMap, BubblePos, BubbleSpec, BubbleTail } from "../roughcut/Bubbles";
 
@@ -83,20 +84,25 @@ export const Shot: React.FC<ShotProps> = ({ from, to, cam, camFx = [], clamp = t
   const f = useFilmFrame();
   const visible = f >= from && f < to;
   const cutRec = useContext(CutContext);
+  const cuts = [
+    ...cam.filter((k) => (k.dur ?? 0) <= 0).map((k) => k.at),
+    ...camFx.filter((e) => e.kind === "whip").map((e) => (e as { at: number }).at),
+  ].filter((at) => at <= f);
+  const last = Math.max(from, ...cuts);
   if (visible && cutRec) {
-    const cuts = [
-      ...cam.filter((k) => (k.dur ?? 0) <= 0).map((k) => k.at),
-      ...camFx.filter((e) => e.kind === "whip").map((e) => (e as { at: number }).at),
-    ].filter((at) => at <= f);
-    const last = Math.max(from, ...cuts);
     cutRec.at = cutRec.f === f ? Math.max(cutRec.at, last) : last;
     cutRec.f = f;
   }
   let c = camAt(f, cam, camFx);
   if (clamp) c = clampView(c, stageW, stageH);
+  // look v2.1: the view at the last hard cut anchors parallax (the cut's first frame = the composed still)
+  let c0 = camAt(Math.max(last, cam[0]?.at ?? last), cam, []);
+  if (clamp) c0 = clampView(c0, stageW, stageH);
+  const rec = { c, v0: [c0.cx, c0.cy, c0.zoom] as [number, number, number], look: undefined };
   const id = `shotblur${from}`;
   if (!visible) return null;
   return (
+        <ShotLookProvider value={rec}>
         <g>
           {c.blur > 0.5 ? (
             <filter id={id} x="-10%" y="-10%" width="120%" height="120%">
@@ -108,8 +114,10 @@ export const Shot: React.FC<ShotProps> = ({ from, to, cam, camFx = [], clamp = t
             {children}
             {fg}
           </g>
+          <ShotAtmos id={`at${from}`} />
           {overlay}
         </g>
+        </ShotLookProvider>
   );
 };
 
@@ -145,7 +153,8 @@ export const Film: React.FC<{
     <AbsoluteFill style={{ background: "#141414" }}>
       <svg width={1920} height={1080} viewBox="0 0 1920 1080">
         <clipPath id="f01anim"><rect width={1920} height={1080} /></clipPath>
-        <g clipPath="url(#f01anim)">{children}</g>
+        <FilmLookDefs />
+        <g clipPath="url(#f01anim)"><FilmGrade>{children}</FilmGrade><FilmPaper /></g>
         {captions ? <CaptionLayer bubbles={bubbles} /> : null}
       </svg>
       <Voices from={from} to={to} />

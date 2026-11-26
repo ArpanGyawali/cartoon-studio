@@ -4,6 +4,7 @@ import { INK, inked } from "../../../../sketch/kit";
 import { L, SignText, Veil, newsFont, periodFont } from "../../../../sets/f01/common";
 import { Frame, MonaLisa } from "../../../../sets/f01/Paintings";
 import { clamp01, lerp, noise, ramp } from "../../../../rigs/moves";
+import { SetLook } from "../../anim/look";
 
 export const st = (w: number, c = INK) => ({ fill: "none", stroke: c, strokeWidth: w, strokeLinecap: "round" as const, strokeLinejoin: "round" as const });
 export const GREEN = "#3E8A4A";
@@ -224,6 +225,7 @@ export const CageBars: React.FC<{ x0: number; x1: number; top: number; bars: num
 /** Court wall: panelling in the set's colours (a clean close-up background). */
 export const CourtWall: React.FC<{ light?: number }> = ({ light = 1300 }) => (
   <g>
+    <SetLook name="court" />
     <rect x={-400} y={-400} width={2720} height={2000} fill="#CDA67E" />
     <rect x={-400} y={-400} width={2720} height={470} fill="#D9BC92" />
     <rect x={-400} y={70} width={2720} height={28} fill="#8A6040" {...L} />

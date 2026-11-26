@@ -15,6 +15,7 @@ import { Performer } from "../../anim/Performer";
 import { Shot } from "../../anim/Shot";
 import { StairWithDoor } from "../../anim/stagecraft";
 import { arc, bob, Burst, Dust, Flash, gulp, MemoryEdge, Notes, shakeXY, st, W } from "./parts";
+import { SetLook } from "../../anim/look";
 
 const R20 = rowFrom("20");
 const R21 = rowFrom("21");
@@ -107,6 +108,7 @@ export const T21 = { FLICK, B1, B2, PLOP };
 /** A quiet ground-floor sculpture room (simple shapes). */
 const SculptureRoom: React.FC<{ f: number }> = ({ f }) => (
   <g>
+    <SetLook name="salonDay" />
     <rect x={-600} y={-300} width={3400} height={1200} fill="#E2D3B0" />
     <rect x={-600} y={-300} width={3400} height={380} fill="#F1E6CC" />
     <rect x={-600} y={76} width={3400} height={20} fill="#C9B48A" stroke="#6B5A4C" strokeWidth={3} />

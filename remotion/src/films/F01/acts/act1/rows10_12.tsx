@@ -1,7 +1,7 @@
 // Rows 10-12: the building site (measure, salted wine, the worst idea, the fizz), the kerb, the glass cases.
 import React from "react";
 import { Head, INK, inked } from "../../../../sketch/kit";
-import { bump, clamp01, cut, EASE, freeze, headTilt, impact, lerp, nod, noise, punchIn, punchlineHold, push, ramp, shake, wobble } from "../../../../rigs/moves";
+import { bump, clamp01, cut, EASE, freeze, headTilt, impact, lerp, nod, noise, snapIn, punchlineHold, push, ramp, shake, wobble } from "../../../../rigs/moves";
 import { Cam } from "../../../../sets/f01/common";
 import { ParisStreet } from "../../../../sets/f01/ParisStreet";
 import { Canvas } from "../../../../sets/f01/Paintings";
@@ -260,7 +260,7 @@ export const Row10: React.FC = () => {
         cut(T10.drink - 2, [690, 345, 1.62]), // he drinks: fizz, and the moustache uncurls
         push(T10.drink, 30, [690, 345, 1.7]),
       ]}
-      camFx={[punchIn(SPRUNG, 1.1, [690, 360]), shake(SPRUNG, 12, 10)]}
+      camFx={[snapIn(SPRUNG, 1.1, [690, 360]), shake(SPRUNG, 12, 10)]}
     >
       {!low ? (f < T10.salt - 10 ? <><Measure /><PainterUp /></> : <DreamAndDrink />) : null}
       {low ? <><Seasoning />{f >= T10.oi ? <Caller /> : null}</> : null}

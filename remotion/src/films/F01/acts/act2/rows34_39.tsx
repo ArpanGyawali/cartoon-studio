@@ -7,7 +7,7 @@ import { SalonCarre } from "../../../../sets/f01/SalonCarre";
 import { CabaretStage } from "../../../../sets/f01/Inserts";
 import { MonaLisa } from "../../../../sets/f01/Paintings";
 import { INK, inked } from "../../../../sketch/kit";
-import { clamp01, cut, deflate, doubleTake, EASE, freeze, gaitLegs, headTilt, hop, impact, jawDrop, lerp, nod, punchIn, punchlineHold, push, ramp, shake, sweatDrop, tiptoe, tremble, wobble } from "../../../../rigs/moves";
+import { clamp01, cut, deflate, doubleTake, EASE, freeze, gaitLegs, headTilt, hop, impact, jawDrop, lerp, nod, punchIn, snapIn, punchlineHold, push, ramp, shake, sweatDrop, tiptoe, tremble, wobble } from "../../../../rigs/moves";
 import { ARMS, X, xp } from "../../cast/Person";
 import { APOLLINAIRE, CLEANER, COWORKER_B, DETECTIVE, GENT, KAFKA, LADY, MAGISTRATE, PICASSO, POLICE, SINGER, SMOCKMAN, WORKMAN } from "../../cast/cast";
 import { Bouquet, Notebook, Suitcase } from "../../props";
@@ -493,7 +493,7 @@ const Cabaret: React.FC = () => {
       to={R40}
       set={<CabaretStage />}
       cam={[cut(CAB, [960, 540, 1]), push(CAB + 1, lineOn(QS) - CAB, [960, 520, 1.06]), push(EXC - 4, 10, [960, 500, 1.12], "smooth"), push(MON, 8, [960, 540, 1.0], "out")]}
-      camFx={[punchIn(MON + 22, 1.35, [960, 520]), shake(MON + 2, 16, 10)]}
+      camFx={[snapIn(MON + 22, 1.35, [960, 520]), shake(MON + 2, 16, 10)]}
       overlay={f >= MON ? <g>{Array.from({ length: 22 }).map((_, i) => { const t = (f - MON) / 60; return <rect key={i} x={60 + i * 86 + 40 * Math.sin(t * 6 + i)} y={-60 - (i % 5) * 120 + 1000 * t} width={18} height={26} fill={["#F4D27A", "#C44A5A", "#E9E2D2"][i % 3]} transform={`rotate(${i * 40 + f * 6} ${70 + i * 86} ${-50 - (i % 5) * 120 + 1000 * t})`} />; })}</g> : null}
     >
       {SINGERS3.map((x, i) => {

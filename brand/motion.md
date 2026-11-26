@@ -32,6 +32,10 @@ Look v2.1 (default from 2026-11-27, Sketch #008; code `remotion/src/lib/look.tsx
 - Light: `Lit` (key colour on one side, violet/blue shade on the other, gradient-blob cast shadow on a wall or chair, never the sky) + `Atmosphere` (light pools, coloured vignette) + grade. Light can tell the story (a room cooling with each rejection).
 - Depth: blur ONLY the far background (9 px) and near foreground props (14 px). Mid props, joke props, signs and characters stay sharp.
 - Every set gets one blurred foreground prop (plant, lamp, fairy lights) and a Paper texture.
+- Foreground props never cover the story (creator, 2026-11-27): small, tucked into a lower corner, wide shots only; a
+  push-in carries them OUT of frame (scale about the frame centre), never across a face, sign, banner or joke prop.
+- Subtle cast shadows: a soft body+head blob on the wall behind each character (~0.17 opacity, cut at the floor line,
+  never on sky) plus a floor contact shadow. Reference: remotion/src/films/F01/anim/look.tsx.
 
 ## Visual cadence
 - Setup beats: some visual change (cut, punch-in, pose change, graphic pop) every 45-90 frames (1.5-3 s).

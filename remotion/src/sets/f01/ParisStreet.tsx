@@ -3,6 +3,7 @@
 // on the Quai du Louvre (ditch + bench), a sunny café street, a café terrace, the Seine at midnight.
 import React from "react";
 import { Glow, L, SignText, Veil, W } from "./common";
+import { Plane, useSetLook } from "../../films/F01/anim/look";
 
 export type StreetVariant = "site" | "kerb" | "louvre" | "quai" | "sunny" | "cafe" | "seine";
 export const ST = { groundY: 900 } as const;
@@ -61,15 +62,20 @@ const Awning: React.FC<{ x: number; y: number; w: number; c1: string; c2?: strin
 
 export const ParisStreet: React.FC<{ v: StreetVariant }> = ({ v }) => {
   const g = ST.groundY;
+  useSetLook(v === "seine" ? "streetNight" : v === "sunny" || v === "cafe" ? "streetSun" : "street");
   if (v === "seine") {
     return (
       <g>
         <rect x={-400} y={-400} width={W + 800} height={2000} fill="#1F2E4E" />
+        <Plane k={0.25}>
         <circle cx={1500} cy={170} r={70} fill="#F2E8C8" />
         <Glow id="moon" cx={1500} cy={170} r={260} color="#F2E8C8" o={0.25} />
+        </Plane>
+        <Plane k={0.4} far>
         {/* Notre-Dame towers far away, a silhouette */}
         <NotreDame x={420} y={570} s={0.62} color="#2E3D5E" />
-        <path d="M 0 560 L 1920 560 L 1920 620 L 0 620 Z" fill="#2A3858" />
+        <path d="M -400 560 L 2320 560 L 2320 620 L -400 620 Z" fill="#2A3858" />
+        </Plane>
         <rect x={-400} y={600} width={W + 800} height={200} fill="#2E4870" />
         {[640, 690, 740].map((y, i) => <path key={y} d={`M ${200 + i * 300} ${y} l 160 0 M ${1200 - i * 200} ${y + 20} l 120 0`} stroke="#6A86B0" strokeWidth={4} strokeLinecap="round" />)}
         <path d="M 1350 600 L 1650 600 L 1500 800 Z" fill="#E8DDB0" opacity={0.15} />
@@ -88,7 +94,7 @@ export const ParisStreet: React.FC<{ v: StreetVariant }> = ({ v }) => {
   return (
     <g>
       <rect x={-400} y={-400} width={W + 800} height={2000} fill="#BFD3DC" />
-      <Glow id="sky" cx={1500} cy={0} r={900} color="#FFF6DA" o={0.6} />
+      <Plane k={0.25}><Glow id="sky" cx={1500} cy={0} r={900} color="#FFF6DA" o={0.6} /></Plane>
       {v === "site" ? (
         <g>
           <rect x={-400} y={60} width={W + 800} height={g - 60} fill="#E2D6BE" {...L} />
@@ -120,7 +126,7 @@ export const ParisStreet: React.FC<{ v: StreetVariant }> = ({ v }) => {
       {v === "louvre" ? (
         <g>
           {/* the Louvre: long pale wing, arched windows, a domed pavilion; Notre-Dame towers far away */}
-          <NotreDame x={1640} y={560} s={0.62} />
+          <Plane k={0.4} far><NotreDame x={1640} y={560} s={0.62} /></Plane>
           <rect x={-400} y={300} width={1800} height={g - 300} fill="#E9DFC8" {...L} />
           <path d="M -400 300 L -360 200 L 1360 200 L 1400 300 Z" fill="#8E97A3" {...L} />
           <path d="M 380 300 L 380 120 Q 560 0 740 120 L 740 300 Z" fill="#8E97A3" {...L} />
@@ -138,8 +144,10 @@ export const ParisStreet: React.FC<{ v: StreetVariant }> = ({ v }) => {
       {v === "quai" ? (
         <g>
           {/* river side: parapet + the far bank */}
+          <Plane k={0.45} far>
           <rect x={-400} y={560} width={W + 800} height={120} fill="#9FB8C4" />
           <rect x={800} y={480} width={1400} height={90} fill="#C9BFAA" />
+          </Plane>
           <rect x={-400} y={650} width={W + 800} height={70} fill="#C9C1B2" {...L} />
           <Tree x={1180} y={720} s={0.9} />
           <Tree x={1700} y={720} s={0.85} />
