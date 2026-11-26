@@ -5,7 +5,7 @@ import React from "react";
 import { AbsoluteFill, Audio, Easing, interpolate, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { fonts } from "../../../theme";
 import { blink } from "../../../lib/springs";
-import { Character, INK, toScene, type Arms, type Expr, type MouthKind, type Pt } from "../../../sketch/kit";
+import { Character, Emoji, INK, toScene, type Arms, type Expr, type MouthKind, type Pt } from "../../../sketch/kit";
 import { AB, AP, ArmchairFront, BelieveStamp, Bulb, BUNTY, CallScreen, ContactList, EarPhone, H, Milk, PINKY, PinkyRoom, Rooftop, Teddy, type Undies, Title, W, WindLines, XB, XP } from "../scene";
 import { CUES, WORDS, type LineId } from "./cues";
 import * as T from "./timing";
@@ -267,7 +267,8 @@ export const Sketch008: React.FC<{ noCaptions?: boolean; coverTitle?: boolean; u
         {coverTitle ? (
           <g transform="translate(540 1580) rotate(-2)">
             <rect x={-450} y={-104} width={900} height={216} rx={34} fill="#FFC857" stroke={INK} strokeWidth={8} />
-            <text textAnchor="middle" fontFamily={fonts.display} fontWeight={800} fontSize={88} fill={INK}><tspan x={0} y={-14}>My single friend</tspan><tspan x={0} y={78} fill="#C8323B">every night</tspan></text>
+            <text textAnchor="middle" fontFamily={fonts.display} fontWeight={800} fontSize={88} fill={INK}><tspan x={0} y={-14}>My single friend</tspan><tspan x={-60} y={78} fill="#C8323B">every night</tspan></text>
+            <Emoji kind="skull" x={258} y={50} s={2.1} />
           </g>
         ) : null}
       </svg>
