@@ -11,7 +11,7 @@ Snappy eases, overshoot on pops, holds before reveals, nothing floaty. Limited a
 | Stretch | 2-4 | |
 | Smear | 1 | stretched duplicate on whip moves (point, head turn) |
 | Pose hold | 8-12 | before the next move |
-| Blink | 4-6 | every 2-5 s at random (seeded) |
+| Blink | 4 | every 0.6-2.3 s (seeded, `blinkV2`) plus one on every expression swap |
 | Secondary lag | 3-5 | Proof's tail, Mr. Sure's curl follow the body |
 
 ## Spring presets (Remotion defaults: mass 1, damping 10, stiffness 100 = bouncy)
@@ -24,10 +24,14 @@ Snappy eases, overshoot on pops, holds before reveals, nothing floaty. Limited a
 Set `durationInFrames` when timing must be exact.
 
 ## Camera (cheap ways to change the picture without a new shot)
-- Punch-in on the reveal: scale 1.0 -> 1.15-1.25 over 4-6 frames, snap spring.
-- Whip pan desk <-> screen wall: 6-8 frames, motion blur on those frames only (`CameraMotionBlur` costs up to ~N samples x render time; never wrap the whole reel).
-- Parallax: three planes (wall, desk, foreground props) at 0.3x / 0.6x / 1.0x of a slow 20-40 px drift.
-- Stamp shake: 12-16 px decaying offset over 6-8 frames, on the thud.
+Look v2.1 (default from 2026-11-27, Sketch #008; code `remotion/src/lib/look.tsx`, details docs/production-playbook.md 1d):
+- Moves are smootherstep glides of 18-40 frames. Every hold creeps in slowly (`creep`, ~0.12-0.35 %/frame). No 4-6 frame snap punch-ins: at most ONE snap zoom per reel (films: per act), on the biggest beat.
+- Impact = `kick`: a 7-frame offset that flips sign every frame and decays (replaces the old 12-16 px stamp shake). No hand-held drift/float.
+- Parallax: `layerXf` depth factors sky 0.2-0.3, back wall 0.6, mid props 0.7, characters 1, foreground 1.3-1.6, plus a slow lateral truck (~0.5 px/frame).
+- Whip pan: `whipAt`, ONE continuous pan across both scenes over ~10 frames with horizontal blur; never slide a scene off (it exposes black).
+- Light: `Lit` (key colour on one side, violet/blue shade on the other, gradient-blob cast shadow on a wall or chair, never the sky) + `Atmosphere` (light pools, coloured vignette) + grade. Light can tell the story (a room cooling with each rejection).
+- Depth: blur ONLY the far background (9 px) and near foreground props (14 px). Mid props, joke props, signs and characters stay sharp.
+- Every set gets one blurred foreground prop (plant, lamp, fairy lights) and a Paper texture.
 
 ## Visual cadence
 - Setup beats: some visual change (cut, punch-in, pose change, graphic pop) every 45-90 frames (1.5-3 s).

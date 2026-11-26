@@ -3,6 +3,7 @@
 import React from "react";
 import { fonts } from "../../theme";
 import { Emoji, INK, inked, type Arms, type Expr, type Look, type Pt } from "../../sketch/kit";
+import { Depth } from "../../lib/look";
 
 export const W = 1080;
 export const H = 1920;
@@ -93,7 +94,8 @@ const Skyline: React.FC<{ y: number; c: string; win: string; seed: number; dx?: 
 
 /** Night rooftop. `wind` 0..1 flaps the laundry; `t` is the frame (for the flap). */
 export type Undies = "torn" | "polka";
-export const Rooftop: React.FC<{ t: number; wind?: number; believe?: number; undies?: Undies }> = ({ t, wind = 0.4, believe = 0, undies = "torn" }) => {
+/** `depth`: LookDefs id; when set (look v2) the sky/skyline blur (far) and the tank/dish/laundry blur lightly (mid). */
+export const Rooftop: React.FC<{ t: number; wind?: number; believe?: number; undies?: Undies; depth?: string; par?: { far?: string; mid?: string } }> = ({ t, wind = 0.4, believe = 0, undies = "torn", depth, par }) => {
   const flap = (i: number) => Math.sin(t * 0.35 + i) * 18 * wind;
   return (
     <g>
@@ -101,6 +103,7 @@ export const Rooftop: React.FC<{ t: number; wind?: number; believe?: number; und
         <linearGradient id="sky8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1C2347" /><stop offset="0.7" stopColor="#3A3F73" /><stop offset="1" stopColor="#6B5C8C" /></linearGradient>
         <linearGradient id="sun8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#FF9A5A" /><stop offset="0.55" stopColor="#FFC857" /><stop offset="1" stopColor="#FFE9A8" /></linearGradient>
       </defs>
+      <Depth id={depth ?? ""} on={!!depth} layer="far" xf={par?.far}>
       <rect x={-200} y={-200} width={1500} height={2400} fill="url(#sky8)" />
       {[[120, 220], [300, 140], [860, 260], [980, 120], [620, 90], [460, 300], [760, 380]].map(([x, y], i) => (
         <circle key={i} cx={x} cy={y} r={3 + (i % 3)} fill="#FFF6D6" opacity={0.5 + 0.5 * Math.abs(Math.sin(t * 0.06 + i))} />
@@ -108,6 +111,8 @@ export const Rooftop: React.FC<{ t: number; wind?: number; believe?: number; und
       <circle cx={880} cy={330} r={74} fill="#FFF2C4" /><circle cx={906} cy={312} r={70} fill="#3A3F73" opacity={0.0} />
       <Skyline y={1000} c="#2B2F57" win="#6A6896" seed={3} />
       <Skyline y={1120} c="#232647" win="#F3C66B" seed={7} dx={-40} />
+      </Depth>
+      <Depth id={depth ?? ""} on={false} layer="mid" xf={par?.mid}>
       {/* water tank, left */}
       <g>
         <rect x={-30} y={760} width={270} height={360} rx={30} fill="#2C2C33" {...L} stroke="#141418" />
@@ -143,6 +148,7 @@ export const Rooftop: React.FC<{ t: number; wind?: number; believe?: number; und
         <path d="M -40 -2 l 0 -10 M 40 -2 l 0 -10" stroke="#C9C6CF" strokeWidth={6} strokeLinecap="round" />
       </g>
       )}
+      </Depth>
       {/* parapet */}
       <rect x={-200} y={1500} width={1500} height={600} fill="#8B8593" />
       <rect x={-200} y={1480} width={1500} height={44} fill="#A39DAB" {...L} />
@@ -179,8 +185,10 @@ export const WindLines: React.FC<{ t: number; y?: number }> = ({ t, y = 600 }) =
 );
 
 // ---------- Pinky's room ----------
-export const PinkyRoom: React.FC<{ t: number }> = ({ t }) => (
+/** `depth`: LookDefs id; when set (look v2) wallpaper/window blur (far), shelf/signs/lamp blur lightly (mid). */
+export const PinkyRoom: React.FC<{ t: number; depth?: string; par?: { wall?: string; lamp?: string } }> = ({ t, depth, par }) => (
   <g>
+    <Depth id={depth ?? ""} on={!!depth} layer="far" xf={par?.wall}>
     <rect x={-200} y={-200} width={1500} height={2400} fill="#F6D7D9" />
     {Array.from({ length: 48 }, (_, i) => <circle key={i} cx={(i % 8) * 160 + ((i >> 3) % 2) * 80 - 40} cy={(i >> 3) * 210 + 40} r={9} fill="#F0C2C7" />)}
     {/* window with fairy lights, right */}
@@ -194,6 +202,8 @@ export const PinkyRoom: React.FC<{ t: number }> = ({ t }) => (
       const on = 0.55 + 0.45 * Math.sin(t * 0.12 + i * 1.3);
       return <circle key={i} cx={x} cy={y} r={11} fill={["#FFD36E", "#FF9DB8", "#9FE3D0"][i % 3]} opacity={on} />;
     })}
+    </Depth>
+    <Depth id={depth ?? ""} on={false} layer="mid" xf={par?.wall}>
     {/* shelf with plushies and a heart sign, left */}
     <rect x={-20} y={470} width={330} height={20} fill="#E4B9A0" {...L} />
     <g transform="translate(60 470)"><circle cx={0} cy={-44} r={40} fill="#BFE3F2" {...L} /><circle cx={-28} cy={-80} r={14} fill="#BFE3F2" {...L} /><circle cx={28} cy={-80} r={14} fill="#BFE3F2" {...L} /></g>
@@ -203,7 +213,9 @@ export const PinkyRoom: React.FC<{ t: number }> = ({ t }) => (
       <path d="M -60 -4 c -14 -26 -50 -10 -32 16 l 32 30 l 32 -30 c 18 -26 -18 -42 -32 -16 Z" fill="#F27BA6" transform="translate(-10 -4) scale(0.8)" />
       <text x={34} y={14} textAnchor="middle" fontFamily={fonts.display} fontWeight={800} fontSize={38} fill="#C2457A">be kind</text>
     </g>
+    </Depth>
     {/* her standards (v1.2): the rich/poor contrast, sets up "You're not my standard" */}
+    <g transform={par?.wall}>
     <g transform="translate(200 700) rotate(-3) scale(0.95)">
       <rect x={-140} y={-150} width={280} height={300} rx={16} fill="#FFFFFF" {...L} />
       <rect x={-140} y={-150} width={280} height={64} rx={16} fill="#F27BA6" />
@@ -215,9 +227,12 @@ export const PinkyRoom: React.FC<{ t: number }> = ({ t }) => (
         </g>
       ))}
     </g>
+    </g>
+    <Depth id={depth ?? ""} on={false} layer="mid" xf={par?.lamp}>
     {/* lamp glow */}
     <circle cx={120} cy={1000} r={260} fill="#FFE7B0" opacity={0.35} />
     <path d="M 60 880 L 180 880 L 210 980 L 30 980 Z" fill="#FFD9A0" {...L} /><rect x={112} y={980} width={16} height={200} fill="#C9A37E" />
+    </Depth>
     {/* armchair back */}
     <path d="M 170 1900 L 170 1000 Q 170 860 330 850 L 780 850 Q 940 860 940 1000 L 940 1900 Z" fill="#E88BAE" {...L} stroke="#9E4A6E" />
     <path d="M 240 1900 L 240 1040 Q 240 930 360 925 L 750 925 Q 870 930 870 1040 L 870 1900 Z" fill="#F2A3C0" />
@@ -355,5 +370,32 @@ export const Title: React.FC<{ s?: number }> = ({ s = 1 }) => (
     <rect x={-330} y={-66} width={660} height={132} rx={30} fill="#FFFFFF" stroke={INK} strokeWidth={7} />
     <text x={-46} y={24} textAnchor="middle" fontFamily={fonts.display} fontWeight={800} fontSize={66} fill={INK}>My single friend</text>
     <Emoji kind="skull" x={262} y={2} s={1.5} />
+  </g>
+);
+
+// ---------- v2.1 foreground layers (always drawn blurred, parallax k ~1.5) ----------
+/** Tulsi pot in the near bottom-right corner of the rooftop (South Asian rooftops have one). */
+export const TulsiPot: React.FC<{ t: number }> = ({ t }) => (
+  <g transform={`translate(1010 1980) rotate(${Math.sin(t * 0.05) * 1.2})`}>
+    <path d="M -150 -260 L 150 -260 L 120 40 L -120 40 Z" fill="#B5562F" />
+    <rect x={-170} y={-300} width={340} height={60} rx={14} fill="#C9683C" />
+    <path d="M -150 -200 L 150 -200" stroke="#8E3F20" strokeWidth={14} />
+    {[[-90, -420, 80, 0.9], [10, -500, 95, 1], [100, -410, 75, 0.85], [-30, -360, 70, 0.8], [60, -600, 70, 0.9], [-80, -560, 65, 0.85]].map(([x, y, r, o], i) => (
+      <ellipse key={i} cx={x} cy={y} rx={r} ry={r * 0.72} fill={i % 2 ? "#2F6E35" : "#3E8E41"} opacity={o} transform={`rotate(${(i - 3) * 14} ${x} ${y})`} />
+    ))}
+    <path d="M 0 -280 L 10 -620 M 0 -300 L -90 -430 M 4 -330 L 100 -420" stroke="#4B6B2E" strokeWidth={12} strokeLinecap="round" />
+  </g>
+);
+/** Fairy-light string drooping across the near top of Pinky's room: big soft bokeh. */
+export const FairyFore: React.FC<{ t: number }> = ({ t }) => (
+  <g transform="translate(0 170)">
+    <path d="M -120 40 Q 260 300 620 150 Q 900 40 1220 210" stroke="#4A3A40" strokeWidth={6} fill="none" />
+    {Array.from({ length: 8 }, (_, i) => {
+      const u = i / 7;
+      const x = -60 + u * 1220;
+      const y = u < 0.55 ? 40 + 260 * Math.sin((u / 0.55) * Math.PI) * 0.62 + 20 : 150 - 90 * Math.sin(((u - 0.55) / 0.45) * Math.PI) + 60 * (u - 0.55) / 0.45;
+      const on = 0.6 + 0.4 * Math.sin(t * 0.1 + i * 1.7);
+      return <circle key={i} cx={x} cy={y + 30} r={34} fill={["#FFD36E", "#FF9DB8", "#9FE3D0"][i % 3]} opacity={on} />;
+    })}
   </g>
 );

@@ -198,28 +198,29 @@
    "line": "bunty_05",
    "speaker": "bunty",
    "text": "Hi Pinky! Why won't you be my girlfriend?",
-   "tts_text": "Hi Pinky! Why won't you be my girlfriend?",
+   "tts_text": "Hi, Pink-ee! Why won't you be my girlfriend?",
    "voice": "hm_psi",
    "model": "chatterbox std 0.1.7",
-   "seconds": 2.47,
-   "asr_master": "Hi Pinkie, why won't you be my girlfriend?",
+   "seconds": 2.27,
+   "asr_master": "Hi Pinky, why won't you be my girlfriend?",
    "ref": "ref_buntyup_hm_psi.wav",
    "set": [
-    1.1,
-    0.3,
-    0.85
+    0.85,
+    0.35,
+    0.8
    ],
-   "seed": 22,
+   "seed": 33,
    "shape": {
-    "shift": -0.46,
-    "range": 1.22,
-    "end": 1.53,
+    "shift": -2.31,
+    "range": 0.8,
+    "end": 1.26,
     "rate": 1.05
    },
    "med": 222.2,
    "spread": 13.4,
    "end": 3.4,
-   "sim": 0.88
+   "sim": 0.88,
+   "note": "2026-11-27 re-voiced: creator heard 'Vicky'; picked take B by ear"
   }
  ]
 }

@@ -230,47 +230,47 @@
   ]
  },
  "bunty_05": {
-  "duration": 2.47,
+  "duration": 2.27,
   "words": [
    {
     "text": "Hi",
     "start": 0.0,
-    "end": 0.22
+    "end": 0.24
    },
    {
     "text": "Pinky!",
-    "start": 0.22,
-    "end": 0.64
+    "start": 0.24,
+    "end": 0.7
    },
    {
     "text": "Why",
-    "start": 0.98,
-    "end": 1.16
+    "start": 1.0,
+    "end": 1.14
    },
    {
     "text": "won't",
-    "start": 1.16,
-    "end": 1.38
+    "start": 1.14,
+    "end": 1.36
    },
    {
     "text": "you",
-    "start": 1.38,
-    "end": 1.5
+    "start": 1.36,
+    "end": 1.44
    },
    {
     "text": "be",
-    "start": 1.5,
-    "end": 1.68
+    "start": 1.44,
+    "end": 1.56
    },
    {
     "text": "my",
-    "start": 1.68,
-    "end": 1.9
+    "start": 1.56,
+    "end": 1.76
    },
    {
     "text": "girlfriend?",
-    "start": 1.9,
-    "end": 2.22
+    "start": 1.76,
+    "end": 2.04
    }
   ]
  }

@@ -17,6 +17,12 @@ description: Build the Remotion composition for an approved episode from its bea
 10. Keep text and faces inside the safe area; toggle the overlay to check.
 11. For realistic AI inserts (rare): note them in the brief so the upload can be labelled.
 
+## Look v2.1 (default for every reel and sketch from #009; docs/production-playbook.md 1d, brand/motion.md "Camera")
+- Import from `remotion/src/lib/look.tsx`; copy the wiring from `E008/reel/Sketch008.tsx` (LookDefs, Lit with blobs + castClip, Atmosphere, Paper, Depth, layerXf parallax, creep, kick, whipAt, blinkV2).
+- Sets: wrap layers in `Depth` far (blurred) / mid (`on={false}`, sharp) with parallax xf, and add one blurred foreground prop.
+- One scene light per set (`SceneLight`), key amount 0.12-0.18; let it follow the story where it can.
+- Never a second character copy under a filter/clip/opacity; check sharpness with `scripts/sharpness.py` against a plain render.
+
 ## Lessons from Case #001 (see docs/production-playbook.md sections 5-7)
 - Storyboard as full frames (no stacked panels), plus a contact sheet with the line under each thumbnail; name your 3 weakest scenes.
 - Comedy pass on every scene before the final render: a clear subject, one readable gag, something every 1.5-3 s, anticipation/squash/secondary motion, a deadpan guest, Mr. Sure's curl as mood meter, the badge swinging on hits.

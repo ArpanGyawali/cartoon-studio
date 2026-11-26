@@ -55,6 +55,10 @@ BEATS = {"bunty_02": (1, 0.30), "pinky_02": (1, 0.28), "pinky_03": (1, 0.30), "b
 # patch the #007 v2 pipeline onto this episode
 V.WORK, V.TAKES, V.EP, V.VOICE, V.BASE, V.REFS, V.DIR, V.REACT, V.OKW = WORK, TAKES, EP, VOICE, BASE, REFS, DIR, {}, OKW
 V.SEEDS = [11, 22, 33, 44, 55, 66]
+if os.environ.get("PINKYFIX"):  # 2026-11-27: creator hears "Vicky" in bunty_05 (ASR heard Pinky): force a hard P, creator picks by ear
+    DIR = {"bunty_05": X("buntyup", [UP_HOT, UP], ["Hi, Pinky! Why won't you be my girlfriend?", "Hey Pinky! Why won't you be my girlfriend?",
+                                                   "Hi Pinkie! Why won't you be my girlfriend?", "Hi, Pink-ee! Why won't you be my girlfriend?"], 3, 13, 5, 1.05)}
+    TAKES = WORK / "takes_pinkyfix"; V.DIR, V.TAKES = DIR, TAKES
 B.LINES = LINES
 V.refp = lambda tok: CV / "refs" / f"ref_{tok}_{VOICE[tok[:5]]}.wav"
 V.role = lambda lid: lid.split("_")[0]
@@ -101,5 +105,33 @@ def cmd_finalize(_):
     json.dump(man, open(EP / "manifest.json", "w"), indent=1); json.dump(wj, open(EP / "words.json", "w"), indent=1)
 
 
+def cmd_candidates(_):
+    """Master the best bunty_05 take per TTS spelling into renders/sketch008/pinky-takes/ for the creator to judge by ear."""
+    picks = json.load(open(WORK / "picks.json"))["bunty_05"]; out = REPO / "renders/sketch008/pinky-takes"; out.mkdir(parents=True, exist_ok=True)
+    seen, k = set(), 0
+    for i, g in enumerate(picks):
+        if g["text"] in seen and len(picks) - i > 4 - k: continue
+        seen.add(g["text"]); fp = out / f"take_{'ABCD'[k]}.wav"; B.master(g["file"], fp)
+        print(fp.name, "pick index", i, "|", g["text"], "| asr:", g["asr"], flush=True); k += 1
+        if k == 4: break
+
+
+def cmd_swap(args):
+    """Replace ONE line's master with picks[line][index] (e.g. `swap bunty_05 1`), keeping every other line untouched."""
+    lid, k = args[0], int(args[1]); g = json.load(open(WORK / "picks.json"))[lid][k]
+    out = EP / f"{lid}.wav"; tot = B.master(g["file"], out); asr = B.asr_model()
+    t = WORK / "dialog" / f"{lid}.txt"; t.parent.mkdir(exist_ok=True); t.write_text(LINES[lid]["text"] + "\n")
+    subprocess.run(["bash", str(REPO / "scripts/lipsync.sh"), str(out), str(out.with_suffix(".json")), str(t)], check=True, env=dict(os.environ, LIPSYNC_IN_JOB="1"))
+    wj = json.load(open(EP / "words.json")); wj[lid] = B.word_times(asr, out, LINES[lid]["text"]); json.dump(wj, open(EP / "words.json", "w"), indent=1)
+    man = json.load(open(EP / "manifest.json")); hyp = B.transcribe(asr, out)
+    man["lines"] = [m if m["line"] != lid else dict(m, tts_text=g["text"], seconds=tot, asr_master=hyp, seed=g["seed"], set=g["set"], shape=g["shape"],
+                    note="2026-11-27 re-voiced: creator heard 'Vicky'; picked take B by ear") for m in man["lines"]]
+    json.dump(man, open(EP / "manifest.json", "w"), indent=1)
+    pub = REPO / "remotion/public/episodes/008/voice"
+    for f in (out, out.with_suffix(".json")): shutil.copy2(f, pub / f.name)
+    ch = json.load(open(EP / "choices.json")) if (EP / "choices.json").exists() else {}; ch[lid] = k; json.dump(ch, open(EP / "choices.json", "w"), indent=1)
+    print(lid, "->", g["text"], tot, "s | asr:", hyp, flush=True)
+
+
 if __name__ == "__main__":
-    dict(refs=cmd_refs, render=V.cmd_render, pick=V.cmd_pick, beats=cmd_beats, finalize=cmd_finalize)[sys.argv[1]](sys.argv[2:])
+    dict(refs=cmd_refs, render=V.cmd_render, pick=V.cmd_pick, beats=cmd_beats, finalize=cmd_finalize, candidates=cmd_candidates, swap=cmd_swap)[sys.argv[1]](sys.argv[2:])

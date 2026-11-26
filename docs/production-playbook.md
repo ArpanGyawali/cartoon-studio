@@ -58,6 +58,18 @@ Final: `renders/case002/case002-v2.2-final.mp4`, 56.2 s, -14 LUFS. Script `episo
 **Publishing** (`episodes/002-brown-mms/PUBLISH.md` is the template)
 - Goal for now: monetization (views and subscribers from anywhere), not earnings per view. Post at the evening of the story's home audience: Case #002 (a US story) at 04:45 NPT = 18:00 ET, an hour before the US peak. South Asian slots (13:00-16:15 and 20:00-21:00 NPT) are also being tested. Log the slot and the top 3 countries per reel.
 
+## 1d. Look v2.1 and the music bed (Sketch #008, 2026-11-27)
+Source: mromidev/claude-animated-shorts (MIT; YouTube OtbLL6OBNE4). We took its MEASURED camera/light/depth rules, not its three.js pipeline (3D stays on hold: ~2-3x the credits per reel, new 3D set per story, ~20 GB free on punim0401). Library: `remotion/src/lib/look.tsx` (portrait default; films pass `frame={LANDSCAPE}`). Reference implementation: `remotion/src/episodes/E008/reel/Sketch008.tsx` (`look` prop) + `E008/scene.tsx` (Depth-wrapped set layers, TulsiPot, FairyFore). Camera rules: brand/motion.md.
+Measured on #008 (v1 -> v2.1): dead-still frames 18 % -> 0 %, shadows lifted off black (darks p2 .065 -> .121), saturation .361 -> .378; the creator liked the depth and shadows.
+**Mistakes not to repeat**
+- A 2-3 px blur on mid props read as "low resolution". Blur only far background and near foreground; never a joke prop or sign.
+- Character sharpness: a second copy of a character under a filter, clip-path or group opacity (a silhouette shadow) made Chrome render the WHOLE frame ~30 % softer; the creator saw "blur on the main character". Shadows are gradient blobs; light overlays skip ink and black hair. After any look change run `python3 remotion/scripts/sharpness.py BEFORE.png AFTER.png x y w h` on a face crop: AFTER must be within ~10 % of BEFORE.
+- Key light above ~0.2 washes out ink and faces. Cast shadows only on a surface.
+- Whip pan: render both scenes in one continuous pan (`whipAt`), or black shows for ~3 frames.
+- A/B any look change: `scripts/ab-sketch008.sh` pattern (stills + half-res side-by-side + `short_qa.py` for both versions; Remotion's ffmpeg lacks scale/hstack, so `scripts/ffpipe.py` + `ab_compose.py`).
+**Music bed (creator, 2026-11-27): every joke sketch gets one.** CC0 only (FreePD tracks in `/data/gpfs/projects/punim0406/std/cart/f01_music/wav/`, licences in brand/sound-credits.md "F01 music"). Make 2-3 quick preview mixes for the creator to pick (pattern: #008 `Sound` component). Level: about 12 dB under the dialogue, a further ~5 dB dip under every line (`talkAmt`). It cuts DEAD for silence gags (dead air, hang-ups) and before punchlines, and comes back for the loop line. #008 uses "Managing Mischief" (Bryan Teoh); vary tracks between consecutive sketches.
+**Names in TTS:** ASR can't tell "Pinky" from "Vicky". Spell names with hard consonants ("Pink-ee") and let the creator's ear decide.
+
 ## 2. The format that worked for v2 (superseded in part by 1b and 1c)
 1. **Hook (0-2.5 s):** question card (≤ 7 words) over the strangest story-world image, plus a place/date stamp, **and the narrator speaks the question** ("Machine guns... versus emus. Who won?"). Silent hooks lose sound-on viewers. Start on a sound cue at frame 0 (the gun-cock click) and motion in the very first frame. No filler openers ("Wait...", "You won't believe..."): the first second delivers the strange thing itself. Add one tiny gag under it (the emu plugs the gun barrel with its stalk).
 2. **Guess (about 2-4 s):** Mr. Sure's confident wrong answer in a **GUESS thought cloud**, then **Proof's handover** in her own voice ("He's sure. Let's check the file."), side-eyeing him.

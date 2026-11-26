@@ -415,3 +415,8 @@ Voices: BUNTY `hm_psi`, PINKY `hf_beta` (Kokoro-82M v1.0 Hindi voices, Apache-2.
 | pen_click | copy of the Kenney file listed above (via #007) | CC0 1.0 |
 | slurp, sip, crickets, sparkle, quiz_ding, whoosh, boing, call_pop, tiny_violin | copies of our own #004 / #007 kit files (rows above) | ours |
 | vine_boom, bruh, record_scratch | copies of the #007 Remotion SFX files, unedited, same sha256 and licence note as the #007 rows above | Creator's @remotion/sfx exception (CLAUDE.md) |
+
+## Sketch #008 v1.6 music (2026-11-27)
+| File | Source | Licence |
+| --- | --- | --- |
+| remotion/public/episodes/008/music/managing_mischief_30s.wav | "Managing Mischief" by Bryan Teoh (FreePD, comedy folder), the same file as the F01 score (see "F01 music" above: catalogue, wayback licence page, mp3 sha256 bd4edf54…); first 30 s of /data/gpfs/projects/punim0406/std/cart/f01_music/wav/Managing_Mischief.wav (wav sha256 74000cd1c8373a11e6a59580f4ea3032d6c6e931480b19d4fdff51a8a5c697b6), 48 kHz stereo 16-bit. Bed ~12 dB down, ducked under dialogue, cut at the hang-up. Creator picked it from 3 previews | CC0 1.0 (FreePD: "This music is all licensed CC0 1.0 Universal Public Domain Dedication.") |

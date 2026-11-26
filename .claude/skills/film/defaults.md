@@ -47,6 +47,8 @@ Give each silent sign or ballot one small SFX.
 - Mr. Sure facing left mirrors his badge: pass `badge={false}`. Boater hat floats on him in close shots.
 - Check frames where bubble, sign and Proof can collide, and that Proof doesn't cover text.
 
+- Look v2.1 (from 2026-11-27): camera glides + creep, one snap per act, kicks, parallax, scene light + blob shadows, far/near depth blur only, music under. Library `remotion/src/lib/look.tsx` with `frame={LANDSCAPE}`; rules in brand/motion.md and playbook 1d. F01 upgrade plan: `films/F01-mona-lisa/LOOK-V2-UPGRADE.md`.
+
 ## Voices
 - All voices synthetic first, one file per line, via `voice/tts.py` (Slurm; CPU is fine for a few lines: 16 takes in about 10 min). Cast per VOICE-FINAL.md: narrator and Mr. Sure unchanged; light accents by setting, never the joke; similar-sounding characters re-blended apart.
 - Pace per line: story ~180 wpm, 0.2-0.4 s pause then a slower flat punchline (~150-160), big moments slowest. Fresh take rather than tempo below 0.85.

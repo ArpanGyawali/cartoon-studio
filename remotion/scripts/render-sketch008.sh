@@ -50,7 +50,7 @@ command grep -E '"input_(i|tp|lra)"' "$OUT/loudness-$VER-final.txt"
 FI=$(field "$OUT/loudness-$VER-final.txt" input_i); FTP=$(field "$OUT/loudness-$VER-final.txt" input_tp)
 python3 -c "import sys; sys.exit(0 if abs($FI + 14) <= 0.5 and $FTP <= -1.0 else 1)" || { echo "FAIL: final I=$FI TP=$FTP"; exit 3; }
 echo "loudness OK: I=$FI LUFS TP=$FTP dBTP"
-npx remotion still "$BUILD" Sketch008 "$OUT/cover/sketch008-cover.png" --frame="$COVER_FRAME" --props='{"noCaptions":true,"coverTitle":true}' --log=error
+npx remotion still "$BUILD" Sketch008 "$OUT/cover/sketch008-cover.png" --frame="$COVER_FRAME" --props="{\"noCaptions\":true,\"coverTitle\":true${PROPS:+,${PROPS:1:-1}}}" --log=error
 python3 - <<'PY'
 from PIL import Image
 o = "../renders/sketch008/cover/"
