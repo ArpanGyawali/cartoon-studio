@@ -9,7 +9,7 @@ set -eo pipefail
 cd "$(dirname "$0")/.."
 OUT=../renders/sketch008
 VER=${VER:-v1}
-COVER_FRAME=${COVER_FRAME:-250}
+COVER_FRAME=${COVER_FRAME:-112}  # v1.4: Bunty smug, slicking his hair
 mkdir -p "$OUT/cover"
 npx tsc --noEmit && echo "tsc OK"
 command grep -q "PENDING: string\[\] = \[\]" src/episodes/E008/reel/cues.ts || { echo "FAIL: placeholder voices"; exit 4; }
