@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/episodes/007-mum-interview/voice/son_02.wav",
+    "duration": 1.96
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "X" },
+    { "start": 0.05, "end": 0.13, "value": "A" },
+    { "start": 0.13, "end": 0.26, "value": "D" },
+    { "start": 0.26, "end": 0.67, "value": "B" },
+    { "start": 0.67, "end": 0.81, "value": "C" },
+    { "start": 0.81, "end": 1.21, "value": "A" },
+    { "start": 1.21, "end": 1.27, "value": "C" },
+    { "start": 1.27, "end": 1.60, "value": "B" },
+    { "start": 1.60, "end": 1.74, "value": "C" },
+    { "start": 1.74, "end": 1.88, "value": "B" },
+    { "start": 1.88, "end": 1.96, "value": "X" }
+  ]
+}

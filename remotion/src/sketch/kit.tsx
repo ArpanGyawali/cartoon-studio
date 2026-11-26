@@ -32,7 +32,7 @@ export type Pt = [number, number];
 export type Look = {
   skin: string;
   skinShade: string;
-  hair: "messy" | "short" | "bun" | "bob" | "quiff" | "bald" | "long";
+  hair: "messy" | "short" | "bun" | "bob" | "quiff" | "bald" | "long" | "spiky";
   hairColor: string;
   hairStreak?: string;
   top: string;
@@ -54,8 +54,17 @@ export type Look = {
   /** Neck chain colour (drawn in the open collar). */
   chain?: string;
   mustache?: string;
+  /** Necktie colour (white collar points are drawn with it); `tieLoose` 0..1 slides the knot down and askew. */
+  tie?: string;
+  tieLoose?: number;
+  /** Boxer shorts (colour) over bare legs, with a duck print. */
+  shorts?: string;
+  /** Glasses slid down the nose (head units): she looks over them. */
+  glassesDy?: number;
   /** Glasses knocked askew (degrees). */
   glassesTilt?: number;
+  /** Hair bow colour (Sketch #008): drawn on the top of the head. */
+  bow?: string;
 };
 
 export type MouthKind =
@@ -332,11 +341,20 @@ export const Head: React.FC<{ look: Look; expr: Expr; mouth?: MouthKind; overlay
           {...inked(look.hairColor)}
         />
       ) : null}
-      {look.hair === "short" || look.hair === "messy" ? (
+      {look.hair === "short" || look.hair === "messy" || look.hair === "spiky" ? (
         <path
           d={`M ${-rx * 1.02} ${ry * 0.12} C ${-rx * 1.12} ${-ry * 1.2}, ${rx * 1.02} ${-ry * 1.32}, ${rx * 0.97} ${-ry * 0.5} C ${rx * 0.6} ${-ry * 0.8}, ${rx * 0.1} ${-ry * 0.72}, ${-rx * 0.28} ${-ry * 0.86} C ${-rx * 0.45} ${-ry * 0.5}, ${-rx * 0.62} ${-ry * 0.3}, ${-rx * 0.7} ${ry * 0.1} Z`}
           {...inked(look.hairColor)}
         />
+      ) : null}
+      {look.hair === "spiky" ? (
+        <g>
+          <path
+            d={`M ${-rx * 0.86} ${-ry * 0.5} L ${-rx * 0.98} ${-ry * 1.12} L ${-rx * 0.52} ${-ry * 0.86} L ${-rx * 0.46} ${-ry * 1.5} L ${-rx * 0.1} ${-ry * 0.98} L ${rx * 0.12} ${-ry * 1.62} L ${rx * 0.36} ${-ry * 0.98} L ${rx * 0.72} ${-ry * 1.48} L ${rx * 0.7} ${-ry * 0.84} L ${rx * 1.16} ${-ry * 1.06} L ${rx * 0.97} ${-ry * 0.5} Z`}
+            {...inked(look.hairColor)}
+          />
+          <path d={`M ${-rx * 0.4} ${-ry * 1.3} L ${-rx * 0.3} ${-ry * 1.0} M ${rx * 0.14} ${-ry * 1.42} L ${rx * 0.2} ${-ry * 1.08} M ${rx * 0.66} ${-ry * 1.3} L ${rx * 0.6} ${-ry * 1.0}`} {...stroke(6, "#FFFFFF")} opacity={0.6} />
+        </g>
       ) : null}
       {look.hair === "messy" ? (
         <path d={`M ${-rx * 0.2} ${-ry * 1.05} l ${rx * 0.05} ${-ry * 0.3} l ${rx * 0.14} ${ry * 0.24} l ${rx * 0.12} ${-ry * 0.28} l ${rx * 0.12} ${ry * 0.3} Z`} {...inked(look.hairColor)} />
@@ -356,6 +374,12 @@ export const Head: React.FC<{ look: Look; expr: Expr; mouth?: MouthKind; overlay
           {...inked(look.hairColor)}
         />
       ) : null}
+      {look.bow ? (
+        <g transform={`translate(${-rx * 0.45} ${-ry * 0.92}) rotate(-18)`}>
+          <path d="M 0 0 L -54 -30 Q -66 0 -54 30 Z M 0 0 L 54 -30 Q 66 0 54 30 Z" {...inked(look.bow, 4.5)} />
+          <circle cx={0} cy={0} r={13} {...inked(look.bow, 4.5)} />
+        </g>
+      ) : null}
       {look.hairStreak ? <path d={`M ${-rx * 0.1} ${-ry * 0.99} C ${-rx * 0.2} ${-ry * 0.8}, ${-rx * 0.35} ${-ry * 0.62}, ${-rx * 0.5} ${-ry * 0.5}`} {...stroke(9, look.hairStreak)} /> : null}
       {look.sunglasses ? (
         <g>
@@ -369,7 +393,7 @@ export const Head: React.FC<{ look: Look; expr: Expr; mouth?: MouthKind; overlay
         </>
       )}
       {look.glasses ? (
-        <g transform={look.glassesTilt ? `rotate(${look.glassesTilt} ${(e0 + e1) / 2} ${ey}) translate(0 ${Math.abs(look.glassesTilt) * 0.5})` : undefined}>
+        <g transform={look.glassesTilt || look.glassesDy ? `translate(0 ${look.glassesDy ?? 0}) rotate(${look.glassesTilt ?? 0} ${(e0 + e1) / 2} ${ey}) translate(0 ${Math.abs(look.glassesTilt ?? 0) * 0.5})` : undefined}>
           <circle cx={e0} cy={ey + 2} r={EYE_RX * 1.35 * 0.92} {...stroke(4.5)} fill="#CFE6E3" fillOpacity={0.25} />
           <circle cx={e1} cy={ey + 2} r={EYE_RX * 1.35} {...stroke(4.5)} fill="#CFE6E3" fillOpacity={0.25} />
           <path d={`M ${e0 + EYE_RX * 1.22} ${ey} Q ${(e0 + e1) / 2} ${ey - 8} ${e1 - EYE_RX * 1.32} ${ey}`} {...stroke(4.5)} />
@@ -858,7 +882,8 @@ export const Character: React.FC<CharacterProps> = ({ look, expr, mouth, stance 
       const d = `M ${ox} ${hipY + 10} L ${ox + 6} -14`;
       return (
         <g opacity={back ? 0.95 : 1}>
-          <Limb d={d} w={LIMB_W * 1.25} color={look.bottom} />
+          <Limb d={d} w={LIMB_W * (look.shorts ? 0.8 : 1.25)} color={look.shorts ? look.skin : look.bottom} />
+          {look.shorts ? <Limb d={`M ${ox} ${hipY + 10} L ${ox + 3} ${hipY + 84}`} w={LIMB_W * 2.1} color={look.shorts} /> : null}
           <ellipse cx={ox + 26} cy={-10} rx={34} ry={16} {...inked(look.shoes)} />
         </g>
       );
@@ -914,6 +939,17 @@ export const Character: React.FC<CharacterProps> = ({ look, expr, mouth, stance 
         {!arms.backHidden ? arm(R.backShoulder, arms.backElbow, arms.backHand, "back") : null}
         {leg(-26, true)}
         {leg(16, false)}
+        {look.shorts ? (
+          <g>
+            <path d={`M ${-ww - 4} ${hipY - 8} L ${-ww + 18} ${hipY + 76} L ${ww - 18} ${hipY + 76} L ${ww + 4} ${hipY - 8} Z`} {...inked(look.shorts)} />
+            {[[-62, 52], [-12, 46], [40, 54], [70, 34]].map(([dx, dy], i) => (
+              <g key={i} transform={`translate(${dx} ${hipY + dy}) scale(1.15)`}>
+                <path d="M -13 2 Q -12 13 0 13 Q 13 13 13 0 Q 8 4 3 1 Q 8 -10 -1 -12 Q -10 -11 -7 0 Z" fill="#FFC857" stroke={INK} strokeWidth={2} />
+                <path d="M -9 -6 l -8 2 l 7 3 Z" fill="#E4572E" />
+              </g>
+            ))}
+          </g>
+        ) : null}
         {kurtaHem ? <path d={kurtaHem} {...inked(look.top)} /> : null}
         <path d={torso} {...inked(look.cardigan ?? look.top)} />
         {look.cardigan ? (
@@ -930,6 +966,15 @@ export const Character: React.FC<CharacterProps> = ({ look, expr, mouth, stance 
             {look.chain ? <path d={`M ${-tw * 0.28} ${shY + 6} Q 0 ${shY + 62} ${tw * 0.28} ${shY + 6}`} {...stroke(6, look.chain)} /> : null}
             <path d={`M ${-tw * 0.36} ${shY - 2} L ${-tw * 0.82} ${shY + 44} L ${-tw * 0.1} ${shY + 50} Z`} {...inked(look.collar, 4)} />
             <path d={`M ${tw * 0.36} ${shY - 2} L ${tw * 0.82} ${shY + 44} L ${tw * 0.1} ${shY + 50} Z`} {...inked(look.collar, 4)} />
+          </g>
+        ) : look.tie ? (
+          <g>
+            <g transform={`translate(0 ${(look.tieLoose ?? 0) * 34}) rotate(${(look.tieLoose ?? 0) * 14} 0 ${shY})`}>
+              <path d={`M -13 ${shY + 8} L 13 ${shY + 8} L 9 ${shY + 34} L -9 ${shY + 34} Z`} {...inked(look.tie, 4)} />
+              <path d={`M -9 ${shY + 34} L 9 ${shY + 34} L 22 ${shY + 128} L 0 ${shY + 154} L -22 ${shY + 128} Z`} {...inked(look.tie, 4)} />
+            </g>
+            <path d={`M ${-tw * 0.42} ${shY - 2} L ${-tw * 0.62} ${shY + 30} L -8 ${shY + 34} Z`} {...inked("#FFFFFF", 4)} />
+            <path d={`M ${tw * 0.42} ${shY - 2} L ${tw * 0.62} ${shY + 30} L 8 ${shY + 34} Z`} {...inked("#FFFFFF", 4)} />
           </g>
         ) : (
           <path d={`M ${-tw * 0.32} ${shY + 3} Q 0 ${shY + 26} ${tw * 0.32} ${shY + 3}`} {...stroke(4)} />

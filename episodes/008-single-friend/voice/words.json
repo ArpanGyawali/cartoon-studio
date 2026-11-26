@@ -1,0 +1,277 @@
+{
+ "bunty_01": {
+  "duration": 1.44,
+  "words": [
+   {
+    "text": "Why",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "won't",
+    "start": 0.24,
+    "end": 0.5
+   },
+   {
+    "text": "you",
+    "start": 0.5,
+    "end": 0.56
+   },
+   {
+    "text": "be",
+    "start": 0.56,
+    "end": 0.68
+   },
+   {
+    "text": "my",
+    "start": 0.68,
+    "end": 0.86
+   },
+   {
+    "text": "girlfriend?",
+    "start": 0.86,
+    "end": 1.2
+   }
+  ]
+ },
+ "pinky_01": {
+  "duration": 1.56,
+  "words": [
+   {
+    "text": "I",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "can't",
+    "start": 0.18,
+    "end": 0.56
+   },
+   {
+    "text": "be",
+    "start": 0.56,
+    "end": 0.72
+   },
+   {
+    "text": "your",
+    "start": 0.72,
+    "end": 0.88
+   },
+   {
+    "text": "girlfriend.",
+    "start": 0.88,
+    "end": 1.24
+   }
+  ]
+ },
+ "bunty_02": {
+  "duration": 2.02,
+  "words": [
+   {
+    "text": "Why?",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "What's",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "lacking",
+    "start": 1.28,
+    "end": 1.54
+   },
+   {
+    "text": "in",
+    "start": 1.54,
+    "end": 1.74
+   },
+   {
+    "text": "you?",
+    "start": 1.74,
+    "end": 1.88
+   }
+  ]
+ },
+ "pinky_02": {
+  "duration": 2.22,
+  "words": [
+   {
+    "text": "You",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "don't",
+    "start": 0.44,
+    "end": 1.4
+   },
+   {
+    "text": "even",
+    "start": 1.4,
+    "end": 1.58
+   },
+   {
+    "text": "earn.",
+    "start": 1.58,
+    "end": 1.94
+   }
+  ]
+ },
+ "bunty_03": {
+  "duration": 2.92,
+  "words": [
+   {
+    "text": "So",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "you",
+    "start": 0.26,
+    "end": 0.52
+   },
+   {
+    "text": "earn!",
+    "start": 0.52,
+    "end": 0.84
+   },
+   {
+    "text": "Get",
+    "start": 1.28,
+    "end": 1.4
+   },
+   {
+    "text": "out",
+    "start": 1.4,
+    "end": 1.64
+   },
+   {
+    "text": "of",
+    "start": 1.64,
+    "end": 1.8
+   },
+   {
+    "text": "the",
+    "start": 1.8,
+    "end": 1.9
+   },
+   {
+    "text": "house,",
+    "start": 1.9,
+    "end": 2.12
+   },
+   {
+    "text": "get",
+    "start": 2.36,
+    "end": 2.44
+   },
+   {
+    "text": "a",
+    "start": 2.44,
+    "end": 2.56
+   },
+   {
+    "text": "job!",
+    "start": 2.56,
+    "end": 2.76
+   }
+  ]
+ },
+ "pinky_03": {
+  "duration": 1.58,
+  "words": [
+   {
+    "text": "You're",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "not",
+    "start": 0.26,
+    "end": 0.4
+   },
+   {
+    "text": "my",
+    "start": 0.4,
+    "end": 0.84
+   },
+   {
+    "text": "standard.",
+    "start": 0.84,
+    "end": 1.26
+   }
+  ]
+ },
+ "bunty_04": {
+  "duration": 1.71,
+  "words": [
+   {
+    "text": "So",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "text": "raise",
+    "start": 0.32,
+    "end": 0.9
+   },
+   {
+    "text": "your",
+    "start": 0.9,
+    "end": 1.18
+   },
+   {
+    "text": "standard!",
+    "start": 1.18,
+    "end": 1.52
+   }
+  ]
+ },
+ "bunty_05": {
+  "duration": 2.47,
+  "words": [
+   {
+    "text": "Hi",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "text": "Pinky!",
+    "start": 0.22,
+    "end": 0.64
+   },
+   {
+    "text": "Why",
+    "start": 0.98,
+    "end": 1.16
+   },
+   {
+    "text": "won't",
+    "start": 1.16,
+    "end": 1.38
+   },
+   {
+    "text": "you",
+    "start": 1.38,
+    "end": 1.5
+   },
+   {
+    "text": "be",
+    "start": 1.5,
+    "end": 1.68
+   },
+   {
+    "text": "my",
+    "start": 1.68,
+    "end": 1.9
+   },
+   {
+    "text": "girlfriend?",
+    "start": 1.9,
+    "end": 2.22
+   }
+  ]
+ }
+}

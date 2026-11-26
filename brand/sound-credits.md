@@ -294,6 +294,27 @@ Voices are synthetic: Chatterbox voice transfer from Kokoro reference voices (no
 | Sketch #006 v1.2 boy_03 "I can't… WAIT! My neighbour's house is on fire! I have to go!" | am_eric | cartoon_voice/refs/ref_boy_am_eric.wav | std | 0.35 / 0.90 / 0.85 per piece | 0.30 / 0.30 / 0.50 | 0.60 / 0.80 / 0.80 | pieces s101 / s101 / s404 (alts: one generation s202; one-seed pieces 404); "I can't..." + 0.40 s + "WAIT!" + 0.12 s + "My neighbor's house is on fire! I have to go!" (2 calls, 0.05 s gap), no stretching |
 | Sketch #006 v1.2 boy_05 "Sorry! Sorry! Sorry!" (new) | am_eric | cartoon_voice/refs/ref_boy_am_eric.wav | std | 1.00 | 0.50 | 0.80 | 505 (alts 303; 101 at 0.90 / 0.40 / 0.80); one call, TTS text "Sorry, sorry, sorry!" |
 
+## Sketch #006 South Asian recast: Boy and Girl (2026-11-21, current)
+- Creator recast both characters with Indian-accented voices like #004. Synthetic: Chatterbox standard (MIT, 0.1.7, pinned) voice transfer from Kokoro-82M (Apache-2.0) v1.0 Hindi voices `hm_omega` / `hf_beta` speaking English text through Kokoro's British-English G2P (`--lang b`), as #004. No real person cloned; AI voices disclosed as per the show bible. The am_eric / af_sarah rows above are the kept American version (episodes/006-cant-wait/voice/us-v1.2/). Details: episodes/006-cant-wait/voice/VOICE.md, "South Asian recast".
+
+| Character | Kokoro voice | Reference file | Model (std / Turbo) | exaggeration | cfg_weight | temperature | seed |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Boy | hm_omega (Hindi male, `--lang b`, speed 1.05) | cartoon_voice/refs/ref_boy_hm_omega.wav (sha256 6d89654def3f...) | std | per line | per line | per line | per line, best of 8 |
+| Girl | hf_beta (Hindi female, `--lang b`, speed 1.0) | cartoon_voice/refs/ref_girl_hf_beta.wav (sha256 0ec9e95402ea...) | std | per line | per line | per line | per line, best of 8 |
+| Sketch #006 SA boy_00 "Hey, sweetheart." (lazy) | hm_omega | cartoon_voice/refs/ref_boy_hm_omega.wav | std | 0.25 | 0.30 | 0.60 | 101 (alt 101 at 0.15 / 0.40 / 0.50) |
+| Sketch #006 SA girl_00 "Hey babe, you home?" | hf_beta | cartoon_voice/refs/ref_girl_hf_beta.wav | std | 0.65 | 0.70 | 0.75 | 606 (alt 606 at 0.65 / 0.50 / 0.75) |
+| Sketch #006 SA boy_00b "Yeah." (lazy) | hm_omega | cartoon_voice/refs/ref_boy_hm_omega.wav | std | 0.15 | 0.40 | 0.50 | 808 (alt 303) |
+| Sketch #006 SA girl_01 "Good. I'm on my way to see you." | hf_beta | cartoon_voice/refs/ref_girl_hf_beta.wav | std | 0.75 | 0.60 | 0.75 | 404 (alt 101 at 0.60 / 0.70 / 0.70); one call, TTS text "Good, I'm on my way to see you." |
+| Sketch #006 SA boy_01 "Oh REALLY? I can't WAIT!" (round 2, much more excited) | hm_omega | cartoon_voice/refs/ref_boy_hm_omega.wav | std | 1.60 / 1.60 per piece | 0.30 / 0.30 | 0.90 / 0.90 | 606 / 606 (alts: previous final 101 at 1.00 / 0.50 / 0.80 one call; 505 one call at 1.30 / 0.40 / 0.85; 909; 303); two pieces "Oh REALLY?!" + 0.12 s + "I can't WAIT!!" |
+| Sketch #006 SA girl_02 "One thing… I'm on my period." (round 2, clean onset) | hf_beta | cartoon_voice/refs/ref_girl_hf_beta.wav | std | 0.45 | 0.50 | 0.60 | 707 (alts: previous final 606 one call at 0.45 / 0.50 / 0.70; 606 one call at 0.60 temperature; 202); TTS text "One thing. I'm on my period.", two calls with a 0.25 s gap |
+| Sketch #006 SA boy_02 "I can't wait… I mean…" | hm_omega | cartoon_voice/refs/ref_boy_hm_omega.wav | std | 0.55 / 0.30 | 0.35 / 0.30 | 0.70 / 0.60 | pieces s202 / s202 joined with 0.31 s of silence (alt 707) |
+| Sketch #006 SA boy_03 "I can't… WAIT! My neighbour's house is on fire! I have to go!" | hm_omega | cartoon_voice/refs/ref_boy_hm_omega.wav | std | 0.35 / 0.90 / 0.85 per piece | 0.30 / 0.30 / 0.50 | 0.60 / 0.80 / 0.80 | pieces s202 / s303 ("WAIT!") / s606, gaps 0.40 / 0.12 s (alt: second-best pieces) |
+| Sketch #006 SA girl_03 "Oh no! I'm on your street. I'll help!" (sincere) | hf_beta | cartoon_voice/refs/ref_girl_hf_beta.wav | std | 0.60 | 0.70 | 0.70 | 707 (alts 101 with a comma, 202); one call |
+| Sketch #006 SA girl_04 "I just came for cuddles." (sweet) | hf_beta | cartoon_voice/refs/ref_girl_hf_beta.wav | std | 0.35 | 0.50 | 0.60 | 404 (alt 808 at 0.50 / 0.50 / 0.70) |
+| Sketch #006 SA boy_04 "…Cuddles?" (tiny) | hm_omega | cartoon_voice/refs/ref_boy_hm_omega.wav | std | 0.20 | 0.50 | 0.60 | 404 (alt 101); TTS text "Cuddles?" |
+| Sketch #006 SA boy_05 "Sorry! Sorry! Sorry!" | hm_omega | cartoon_voice/refs/ref_boy_hm_omega.wav | std | 1.00 | 0.50 | 0.80 | 303 (alts 606; 606 at 0.90 / 0.40 / 0.80); one call, TTS text "Sorry, sorry, sorry!" |
+| Post-processing, Sketch #006 SA | n/a | voice_006.py `master()` (same master as #001-#004) | no pitch shift, no time-stretch | 48 kHz / 24-bit, -20 dBFS RMS, -3 dBFS peak cap | | | |
+
 ## F01 table read (temp) voices: Mona Lisa film cast (2026-11-23)
 - TEMP voices for the stage-4 table read of `films/F01-mona-lisa/script-v1.md`. They are not the final casting (that's stage 6) and are not used in any published file. The output is `films/F01-mona-lisa/voice/tableread-v1.mp3` (internal). Synthetic: Chatterbox standard (MIT, chatterbox-tts 0.1.7, pinned) voice transfer from Kokoro-82M (Apache-2.0) v1.0 refs, rendered by voice/tts.py. Accented characters use Kokoro's Italian (`im_nicola`, `if_sara`), French (`ff_siwis`) and Spanish (`em_alex`) voices, or weighted style-vector blends of them with English male voices, speaking English text through Kokoro's British-English G2P (`--lang b`). The accents are light, never the joke. No real person is cloned, and no character imitates the real person's voice; AI voices are disclosed as per the show bible. Details, picks and seeds: films/F01-mona-lisa/voice/VOICE.md; results: TABLEREAD.md.
 
@@ -363,3 +384,34 @@ Voices are synthetic: Chatterbox voice transfer from Kokoro reference voices (no
 | Village Tarantella | Kevin MacLeod | world | d0daa7fdfd629e8dc2b9efcde93dbc2fb4c7cc1c05bf501f523b729582a46b06 |
 
 F01 end-scene voice: r071_sure (Mr. Sure, am_puck ref, seed 303, SMUG set, same chain as the film's other Sure lines); pipeline `films/F01-mona-lisa/voice/v16.py`. Same for r045_sure and r071_sure_b (seed 101 each; `v17.py`).
+
+## Sketch #007 "We'll Call You" (2026-11-25)
+Voices: SON `hm_psi`, MUM `hf_alpha` (the #004 refs), HR `hm_omega` (new ref `ref_hr_hm_omega.wav`); Chatterbox 0.1.7 from Kokoro refs, synthetic, no person cloned. Per-line settings: `episodes/007-mum-interview/voice/manifest.json`.
+
+| File (remotion/public/episodes/007/sfx/) | Source | Licence |
+| --- | --- | --- |
+| cooker_whistle, crash, chair_roll, chair_spin, thud_low, flip, shrink, lid_shut, slide_in, call_pop | original, numpy/scipy (remotion/scripts/make_sfx_sketch007.py) | ours |
+| sip, slurp, notif_big | copies of our #004 kit (make_sfx_sketch004.py) | ours |
+| boing, whoosh | copies of our kit (v2_boing, whoosh, above) | ours |
+| pen_click, tie_adjust | copies of the Kenney files listed above | CC0 1.0 |
+
+### Sketch #007 v2 additions (2026-11-26)
+Voices: same three Kokoro voices, new mood refs (`ref_{sonup,sonlow,mumup,mumlow,hrup,hrlow}_*.wav`, melody widened / shifted with Praat, `voice/prosody.py`); final lines lightly shaped the same way (pitch shift at most 3 st). "Pressure cooker." keeps its v1 take. Reactions hr_gasp, son_sigh: Chatterbox turbo from our own refs. v1 takes: `episodes/007-mum-interview/voice/v1/`.
+
+| File (remotion/public/episodes/007/sfx/) | Source | Licence |
+| --- | --- | --- |
+| quack, crickets, coin, choir, squeak, quiz_ding, wah_wah, sparkle, party_horn, tiny_violin | original, numpy/scipy (remotion/scripts/make_sfx_sketch007b.py) | ours |
+| hr_gasp, son_sigh | Chatterbox turbo, synthetic refs above | ours (AI voice) |
+| vine_boom.wav | Remotion SFX library, https://remotion.media/vine-boom.wav (docs https://www.remotion.dev/docs/sfx/vine-boom), fetched 2026-11-26, unedited, sha256 7f9d09eee38f22ad3dd1396e553d0125d5debdfcd73394c1575b9c60479c106e | Remotion page (read 2026-11-26): "This sound is not explicitly released under a free license such as CC0, but it is probably fine to use given its widespread use. Remotion will not take any responsibility for your use of this sound." Creator's @remotion/sfx exception (CLAUDE.md) |
+| bruh.wav | Remotion SFX library, https://remotion.media/bruh.wav (docs https://www.remotion.dev/docs/sfx/bruh), fetched 2026-11-26, unedited, sha256 f26aae93807d2b0fedb163ead74594519c511adb9c68cbc387572c97db5a4e2b | Remotion page (read 2026-11-26): "This sound is not explicitly released under a free license such as CC0, but it is probably fine to use given its widespread use. Remotion will not take any responsibility for your use of this sound." Creator's @remotion/sfx exception (CLAUDE.md) |
+| record_scratch.wav | Remotion SFX library, https://remotion.media/record-scratch.wav (docs https://www.remotion.dev/docs/sfx/record-scratch), the same file as #006, unedited, sha256 8df863375336dcfde11d3dbe50f466f7286567aee64ed6dc0077c18de7f11b71 | Remotion page (read 2026-11-26): "This sound is not explicitly released under a free license such as CC0, but it is probably fine to use given its widespread use. Remotion will not take any responsibility for your use of this sound." Creator's @remotion/sfx exception (CLAUDE.md) |
+
+## Sketch #008 "My Single Friend" (2026-11-26)
+Voices: BUNTY `hm_psi`, PINKY `hf_beta` (Kokoro-82M v1.0 Hindi voices, Apache-2.0, English text via `--lang b`), new mood refs `ref_{buntyup,buntylow}_hm_psi.wav` and `ref_{pinkyup,pinkylow}_hf_beta.wav` (melody widened / shifted with Praat, `voice/prosody.py`); Chatterbox std 0.1.7 (MIT), synthetic, no person cloned. Lines lightly shaped (pitch shift at most 3 st) plus a timed beat before the punch word in bunty_02, pinky_02, pinky_03, bunty_04. Pipeline `episodes/008-single-friend/voice/voice_008.py`; per-line settings `episodes/008-single-friend/voice/manifest.json`.
+
+| File (remotion/public/episodes/008/sfx/) | Source | Licence |
+| --- | --- | --- |
+| call_end, wind, bulb, tap, ring | original, numpy (remotion/scripts/make_sfx_sketch008.py) | ours |
+| pen_click | copy of the Kenney file listed above (via #007) | CC0 1.0 |
+| slurp, sip, crickets, sparkle, quiz_ding, whoosh, boing, call_pop, tiny_violin | copies of our own #004 / #007 kit files (rows above) | ours |
+| vine_boom, bruh, record_scratch | copies of the #007 Remotion SFX files, unedited, same sha256 and licence note as the #007 rows above | Creator's @remotion/sfx exception (CLAUDE.md) |

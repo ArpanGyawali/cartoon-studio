@@ -1,0 +1,555 @@
+{
+ "hr_01": {
+  "duration": 1.88,
+  "words": [
+   {
+    "text": "What",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "text": "is",
+    "start": 0.34,
+    "end": 0.6
+   },
+   {
+    "text": "your",
+    "start": 0.6,
+    "end": 0.78
+   },
+   {
+    "text": "biggest",
+    "start": 0.78,
+    "end": 1.1
+   },
+   {
+    "text": "weakness?",
+    "start": 1.1,
+    "end": 1.5
+   }
+  ]
+ },
+ "son_01": {
+  "duration": 1.49,
+  "words": [
+   {
+    "text": "I",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "text": "work",
+    "start": 0.22,
+    "end": 0.62
+   },
+   {
+    "text": "too",
+    "start": 0.62,
+    "end": 1.0
+   },
+   {
+    "text": "hard.",
+    "start": 1.0,
+    "end": 1.34
+   }
+  ]
+ },
+ "mum_01": {
+  "duration": 1.64,
+  "words": [
+   {
+    "text": "He",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "woke",
+    "start": 0.26,
+    "end": 0.5
+   },
+   {
+    "text": "up",
+    "start": 0.5,
+    "end": 0.82
+   },
+   {
+    "text": "at",
+    "start": 0.82,
+    "end": 1.04
+   },
+   {
+    "text": "noon.",
+    "start": 1.04,
+    "end": 1.42
+   }
+  ]
+ },
+ "hr_02": {
+  "duration": 1.03,
+  "words": [
+   {
+    "text": "Who",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "is",
+    "start": 0.28,
+    "end": 0.58
+   },
+   {
+    "text": "that?",
+    "start": 0.58,
+    "end": 0.86
+   }
+  ]
+ },
+ "son_02": {
+  "duration": 1.96,
+  "words": [
+   {
+    "text": "My...",
+    "start": 0.0,
+    "end": 0.7
+   },
+   {
+    "text": "um...",
+    "start": 0.7,
+    "end": 1.42
+   },
+   {
+    "text": "assistant?",
+    "start": 1.42,
+    "end": 1.54
+   }
+  ],
+  "note": "Whisper heard 3 words, script has 2: Whisper text kept: My... um... assistant?"
+ },
+ "mum_02": {
+  "duration": 2.78,
+  "words": [
+   {
+    "text": "Assistant?",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "Nine",
+    "start": 1.34,
+    "end": 1.58
+   },
+   {
+    "text": "months",
+    "start": 1.58,
+    "end": 1.98
+   },
+   {
+    "text": "I",
+    "start": 1.98,
+    "end": 2.18
+   },
+   {
+    "text": "carried",
+    "start": 2.18,
+    "end": 2.44
+   },
+   {
+    "text": "you.",
+    "start": 2.44,
+    "end": 2.66
+   }
+  ]
+ },
+ "hr_03": {
+  "duration": 1.14,
+  "words": [
+   {
+    "text": "Can",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "text": "you",
+    "start": 0.2,
+    "end": 0.38
+   },
+   {
+    "text": "handle",
+    "start": 0.38,
+    "end": 0.64
+   },
+   {
+    "text": "pressure?",
+    "start": 0.64,
+    "end": 0.92
+   }
+  ]
+ },
+ "son_03": {
+  "duration": 1.35,
+  "words": [
+   {
+    "text": "I",
+    "start": 0.0,
+    "end": 0.36
+   },
+   {
+    "text": "LOVE",
+    "start": 0.36,
+    "end": 0.78
+   },
+   {
+    "text": "pressure.",
+    "start": 0.78,
+    "end": 1.14
+   }
+  ]
+ },
+ "mum_03": {
+  "duration": 1.07,
+  "words": [
+   {
+    "text": "Pressure",
+    "start": 0.0,
+    "end": 0.48
+   },
+   {
+    "text": "cooker.",
+    "start": 0.48,
+    "end": 0.8
+   }
+  ]
+ },
+ "hr_04": {
+  "duration": 1.64,
+  "words": [
+   {
+    "text": "Where",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "do",
+    "start": 0.26,
+    "end": 0.4
+   },
+   {
+    "text": "you",
+    "start": 0.4,
+    "end": 0.5
+   },
+   {
+    "text": "see",
+    "start": 0.5,
+    "end": 0.72
+   },
+   {
+    "text": "him",
+    "start": 0.72,
+    "end": 0.86
+   },
+   {
+    "text": "in",
+    "start": 0.86,
+    "end": 1.02
+   },
+   {
+    "text": "five",
+    "start": 1.02,
+    "end": 1.18
+   },
+   {
+    "text": "years?",
+    "start": 1.18,
+    "end": 1.38
+   }
+  ]
+ },
+ "mum_04": {
+  "duration": 0.98,
+  "words": [
+   {
+    "text": "Same",
+    "start": 0.0,
+    "end": 0.46
+   },
+   {
+    "text": "chair.",
+    "start": 0.46,
+    "end": 0.8
+   }
+  ]
+ },
+ "hr_05a": {
+  "duration": 1.7,
+  "words": [
+   {
+    "text": "Finally.",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "Someone",
+    "start": 0.82,
+    "end": 1.1
+   },
+   {
+    "text": "honest.",
+    "start": 1.1,
+    "end": 1.44
+   }
+  ]
+ },
+ "hr_05b": {
+  "duration": 2.39,
+  "words": [
+   {
+    "text": "Ma",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "'am,",
+    "start": 0.28,
+    "end": 0.5
+   },
+   {
+    "text": "do",
+    "start": 0.68,
+    "end": 0.8
+   },
+   {
+    "text": "YOU",
+    "start": 0.8,
+    "end": 0.98
+   },
+   {
+    "text": "want",
+    "start": 0.98,
+    "end": 1.22
+   },
+   {
+    "text": "to",
+    "start": 1.22,
+    "end": 1.4
+   },
+   {
+    "text": "be",
+    "start": 1.4,
+    "end": 1.54
+   },
+   {
+    "text": "our",
+    "start": 1.54,
+    "end": 1.78
+   },
+   {
+    "text": "recruiter?",
+    "start": 1.78,
+    "end": 2.28
+   }
+  ],
+  "note": "Whisper heard 9 words, script has 8: Whisper text kept: Ma 'am, do YOU want to be our recruiter?"
+ },
+ "mum_05": {
+  "duration": 1.64,
+  "words": [
+   {
+    "text": "First.",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "Your",
+    "start": 0.9,
+    "end": 1.08
+   },
+   {
+    "text": "salary?",
+    "start": 1.08,
+    "end": 1.42
+   }
+  ]
+ },
+ "hr_06": {
+  "duration": 1.35,
+  "words": [
+   {
+    "text": "Ninety",
+    "start": 0.0,
+    "end": 0.6
+   },
+   {
+    "text": "thousand.",
+    "start": 0.6,
+    "end": 0.9
+   }
+  ]
+ },
+ "mum_06": {
+  "duration": 0.76,
+  "words": [
+   {
+    "text": "Only?",
+    "start": 0.0,
+    "end": 0.46
+   }
+  ]
+ },
+ "mum_07": {
+  "duration": 0.53,
+  "words": [
+   {
+    "text": "Age?",
+    "start": 0.0,
+    "end": 0.38
+   }
+  ]
+ },
+ "hr_07": {
+  "duration": 0.67,
+  "words": [
+   {
+    "text": "Thirty",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "text": "-four.",
+    "start": 0.3,
+    "end": 0.56
+   }
+  ],
+  "note": "Whisper heard 2 words, script has 1: Whisper text kept: Thirty -four."
+ },
+ "mum_08": {
+  "duration": 0.62,
+  "words": [
+   {
+    "text": "Married?",
+    "start": 0.0,
+    "end": 0.36
+   }
+  ]
+ },
+ "hr_08": {
+  "duration": 1.28,
+  "words": [
+   {
+    "text": "No,",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "aunty.",
+    "start": 0.78,
+    "end": 1.14
+   }
+  ]
+ },
+ "hr_10": {
+  "duration": 1.59,
+  "words": [
+   {
+    "text": "Can",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "text": "you",
+    "start": 0.22,
+    "end": 0.4
+   },
+   {
+    "text": "recruit",
+    "start": 0.4,
+    "end": 0.76
+   },
+   {
+    "text": "someone",
+    "start": 0.76,
+    "end": 1.12
+   },
+   {
+    "text": "good?",
+    "start": 1.12,
+    "end": 1.36
+   }
+  ]
+ },
+ "mum_09": {
+  "duration": 1.73,
+  "words": [
+   {
+    "text": "I",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "text": "know",
+    "start": 0.22,
+    "end": 0.68
+   },
+   {
+    "text": "a",
+    "start": 0.68,
+    "end": 1.06
+   },
+   {
+    "text": "girl.",
+    "start": 1.06,
+    "end": 1.5
+   }
+  ]
+ },
+ "hr_09": {
+  "duration": 1.19,
+  "words": [
+   {
+    "text": "You're",
+    "start": 0.0,
+    "end": 0.62
+   },
+   {
+    "text": "HIRED!",
+    "start": 0.62,
+    "end": 0.98
+   }
+  ]
+ },
+ "son_04": {
+  "duration": 1.24,
+  "words": [
+   {
+    "text": "And",
+    "start": 0.0,
+    "end": 0.48
+   },
+   {
+    "text": "me?",
+    "start": 0.48,
+    "end": 1.04
+   }
+  ]
+ },
+ "mum_10": {
+  "duration": 1.0,
+  "words": [
+   {
+    "text": "We'll",
+    "start": 0.0,
+    "end": 0.42
+   },
+   {
+    "text": "call",
+    "start": 0.42,
+    "end": 0.54
+   },
+   {
+    "text": "you.",
+    "start": 0.54,
+    "end": 0.84
+   }
+  ]
+ }
+}

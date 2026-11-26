@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/episodes/008-single-friend/voice/pinky_03.wav",
+    "duration": 1.58
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.07, "value": "X" },
+    { "start": 0.07, "end": 0.20, "value": "C" },
+    { "start": 0.20, "end": 0.27, "value": "D" },
+    { "start": 0.27, "end": 0.68, "value": "B" },
+    { "start": 0.68, "end": 0.76, "value": "A" },
+    { "start": 0.76, "end": 0.81, "value": "C" },
+    { "start": 0.81, "end": 0.92, "value": "B" },
+    { "start": 0.92, "end": 1.06, "value": "C" },
+    { "start": 1.06, "end": 1.48, "value": "B" },
+    { "start": 1.48, "end": 1.58, "value": "X" }
+  ]
+}

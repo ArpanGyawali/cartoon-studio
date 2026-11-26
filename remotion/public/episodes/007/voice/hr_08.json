@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/episodes/007-mum-interview/voice/hr_08.wav",
+    "duration": 1.28
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.07, "value": "X" },
+    { "start": 0.07, "end": 0.19, "value": "C" },
+    { "start": 0.19, "end": 0.33, "value": "E" },
+    { "start": 0.33, "end": 0.47, "value": "F" },
+    { "start": 0.47, "end": 0.68, "value": "B" },
+    { "start": 0.68, "end": 0.82, "value": "E" },
+    { "start": 0.82, "end": 1.17, "value": "B" },
+    { "start": 1.17, "end": 1.28, "value": "X" }
+  ]
+}

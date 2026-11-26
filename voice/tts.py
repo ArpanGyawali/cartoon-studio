@@ -25,12 +25,16 @@ KOKORO_ENGLISH = ("af_", "am_", "bf_", "bm_")
 KOKORO_HINDI = ("hf_", "hm_")
 # Kokoro v1.0 Italian / French / Spanish voices (Film F01 table read, 2026-11-23): same rule as Hindi, English G2P only.
 KOKORO_ACCENT = KOKORO_HINDI + ("if_", "im_", "ff_", "ef_", "em_")
-ROLES = ("sure", "narrator", "proof", "son", "mum", "boy", "girl", "dave",  # boy/girl: Sketch #006 (2026-11-20); dave: #005 (2026-11-21)
+ROLES = ("sure", "narrator", "proof", "son", "mum", "hr", "boy", "girl", "dave",  # boy/girl: Sketch #006 (2026-11-20); dave: #005 (2026-11-21)
          # Film F01 (Mona Lisa) speaking parts, 2026-11-23
          "peruggia", "geri", "poggi", "judge", "prosecutor", "lawyer", "clerk", "plumber", "guard", "chief", "beroud",
          "official", "newsboy", "detective", "magistrate", "coworker", "picasso",
          # Film F01 final voices (script v1.2), 2026-11-23: the acting head of the Louvre and the cabaret chorus
-         "curator", "singers")
+         "curator", "singers",
+         # Sketch #007 v2 (2026-11-26): mood refs of the same three Kokoro voices
+         "sonup", "sonlow", "mumup", "mumlow", "hrup", "hrlow",
+         # Sketch #008 (2026-11-26): Bunty (wacky boy) and Pinky (innocent girl) mood refs
+         "buntyup", "buntylow", "pinkyup", "pinkylow", "pinkyflat")
 _VOICE = r"(?:af|am|bf|bm|hf|hm|if|im|ff|ef|em)_[a-z]+"
 # A ref is one Kokoro voice (ref_<role>_am_puck.wav) or a weighted blend of 2-3 voices whose style vectors are mixed
 # before synthesis (ref_<role>_mix_im_nicola60_am_adam40.wav; weights in percent, summing to 100). Blends: 2026-11-23.
@@ -120,11 +124,15 @@ def cmd_ref(a):
     for _, _, audio in pipe(a.text, voice=voice, speed=a.speed):
         parts += [audio.numpy() if hasattr(audio, "numpy") else np.asarray(audio), np.zeros(int(0.25 * SR), dtype=np.float32)]
     y = np.concatenate(parts).astype(np.float32)
+    if a.shift or a.range != 1.0:  # livelier melody for a mood ref (Praat PSOLA on our own Kokoro render)
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from prosody import direct
+        y = direct(y, SR, shift=a.shift, rng=a.range)
     y = 0.89 * y / max(1e-6, float(np.abs(y).max()))
     sf.write(out, y, SR, subtype="PCM_16")
     man = load_manifest()
     man[out.name] = dict(engine="kokoro", model="hexgrad/Kokoro-82M", voice=tag if len(blend) == 1 else a.voice, lang=lang, speed=a.speed,
-                         role=a.role, text=a.text, seconds=round(len(y) / SR, 2), sha256=sha256(out),
+                         role=a.role, text=a.text, shift=a.shift, range=a.range, seconds=round(len(y) / SR, 2), sha256=sha256(out),
                          created=time.strftime("%Y-%m-%dT%H:%M:%S"))
     MANIFEST.write_text(json.dumps(man, indent=1))
     print(f"ref {out} {len(y) / SR:.1f} s")
@@ -234,6 +242,7 @@ def main():
     sp = ap.add_subparsers(dest="cmd", required=True)
     r = sp.add_parser("ref"); r.add_argument("--role", choices=list(ROLES), required=True)
     r.add_argument("--voice", required=True, help="one Kokoro voice, or a blend 'im_nicola:60,am_adam:40'"); r.add_argument("--text", required=True); r.add_argument("--speed", type=float, default=1.0)
+    r.add_argument("--shift", type=float, default=0.0, help="semitones, mood refs only"); r.add_argument("--range", type=float, default=1.0, help="melody width, mood refs only")
     r.add_argument("--lang", choices=["a", "b"], default=None, help="Kokoro G2P (default: the voice's own; required a|b for hf_/hm_/if_/im_/ff_/ef_/em_ voices and blends)")
     c = sp.add_parser("check-ref"); c.add_argument("ref")
     l = sp.add_parser("line")
