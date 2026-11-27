@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "soundFile": "/data/gpfs/projects/punim0401/Arpan/cart-std/cartoon-channel/episodes/009-mona-lisa-door/voice/S01.wav",
+    "duration": 1.52
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.03, "value": "X" },
+    { "start": 0.03, "end": 0.24, "value": "D" },
+    { "start": 0.24, "end": 0.29, "value": "C" },
+    { "start": 0.29, "end": 0.66, "value": "B" },
+    { "start": 0.66, "end": 0.74, "value": "D" },
+    { "start": 0.74, "end": 0.87, "value": "A" },
+    { "start": 0.87, "end": 1.29, "value": "B" },
+    { "start": 1.29, "end": 1.52, "value": "X" }
+  ]
+}

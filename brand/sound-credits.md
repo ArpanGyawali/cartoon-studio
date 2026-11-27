@@ -420,3 +420,18 @@ Voices: BUNTY `hm_psi`, PINKY `hf_beta` (Kokoro-82M v1.0 Hindi voices, Apache-2.
 | File | Source | Licence |
 | --- | --- | --- |
 | remotion/public/episodes/008/music/managing_mischief_30s.wav | "Managing Mischief" by Bryan Teoh (FreePD, comedy folder), the same file as the F01 score (see "F01 music" above: catalogue, wayback licence page, mp3 sha256 bd4edf54…); first 30 s of /data/gpfs/projects/punim0406/std/cart/f01_music/wav/Managing_Mischief.wav (wav sha256 74000cd1c8373a11e6a59580f4ea3032d6c6e931480b19d4fdff51a8a5c697b6), 48 kHz stereo 16-bit. Bed ~12 dB down, ducked under dialogue, cut at the hang-up. Creator picked it from 3 previews | CC0 1.0 (FreePD: "This music is all licensed CC0 1.0 Universal Public Domain Dedication.") |
+
+## Case #009 "The Locked Door" (2026-11-27)
+- Voices: narrator bm_fable v3 ref, Mr. Sure am_puck, Proof af_heart (Chatterbox from Kokoro refs, `episodes/009-mona-lisa-door/voice/voice_009.py`, picks in `picks.json`). AI voices, no cloning.
+- Music (FreePD, CC0 1.0, same files and licence record as "F01 music" above), cut by `remotion/scripts/make_music_episode009.sh`:
+  | file | source | sha256 |
+  |---|---|---|
+  | remotion/public/episodes/009/music/theft.wav | "Managing Mischief" (Bryan Teoh), 0-24 s | 502bb67ded1e549339d9caf511ab885ea27559ffca083d5a0525c550d014e904 |
+  | remotion/public/episodes/009/music/theme.wav | "Comic Game Loop - Mischief" (F01 title theme), 0-12 s | d82dcf8537dfd5f5bbf8d8697dcb06c8a82b89b09e72023085167c8f15cb8f47 |
+- SFX: existing logged kit only (shutter, whoosh, v2_squeak, tin_ping, paw_tap, pop, cat_chirp, wrong_buzz, paper_slide; v1.3 adds v2_cup_rattle, v2_clang, tweezers_tink, all ours, logged above).
+- v1.3 (script v2.4): N02, P01, N05 re-voiced (same voices and settings); old takes in cartoon_voice/ep009/archive_v23.
+- v1.4: N04 re-voiced as "Then come... someone's footsteps." (creator, 2026-11-27); old takes in cartoon_voice/ep009/archive_v24. New original SFX, ours (no third-party audio):
+  | file | source | licence |
+  |---|---|---|
+  | remotion/public/episodes/009/sfx/step_1.wav, step_2.wav, step_3.wav | original, made with numpy/scipy (remotion/scripts/make_sfx_episode009.py, `step()`): boot steps on stone stairs with a stairwell echo | ours |
+  | remotion/public/episodes/009/sfx/dread.wav | original, same script, `dread()`: low suspense drone | ours |

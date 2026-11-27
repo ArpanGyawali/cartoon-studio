@@ -23,6 +23,8 @@ import { Sketch007, SKETCH007_FRAMES } from "./episodes/E007/reel/Sketch007";
 import { Sketch008, SKETCH008_FRAMES } from "./episodes/E008/reel/Sketch008";
 import { Episode005Storyboard, EPISODE005_STORYBOARD_FRAMES } from "./episodes/E005/Storyboard";
 import { Episode005, EPISODE005_FRAMES } from "./episodes/E005/reel/Episode005";
+import { Episode009, EPISODE009_FRAMES } from "./episodes/E009/reel/Episode009";
+import { Episode009Storyboard, EPISODE009_STORYBOARD_FRAMES } from "./episodes/E009/Storyboard";
 import { SilhouetteE005 } from "./compositions/SilhouetteE005";
 import { F01Storyboard, F01_STORYBOARD_FRAMES } from "./films/F01/Storyboard";
 import { F01RoughCut, F01_ROUGHCUT_FRAMES } from "./films/F01/roughcut/RoughCut";
@@ -44,6 +46,8 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="Sketch007" component={Sketch007} durationInFrames={SKETCH007_FRAMES} fps={30} width={1080} height={1920} />
         <Composition id="Sketch008" component={Sketch008} durationInFrames={SKETCH008_FRAMES} fps={30} width={1080} height={1920} />
         <Composition id="Episode005" component={Episode005} durationInFrames={EPISODE005_FRAMES} fps={30} width={1080} height={1920} />
+        <Composition id="Episode009" component={Episode009} durationInFrames={EPISODE009_FRAMES} fps={30} width={1080} height={1920} />
+        <Composition id="Episode009Storyboard" component={Episode009Storyboard} durationInFrames={EPISODE009_STORYBOARD_FRAMES} fps={30} width={1080} height={1920} />
         <Composition id="Episode005Storyboard" component={Episode005Storyboard} durationInFrames={EPISODE005_STORYBOARD_FRAMES} fps={30} width={1080} height={1920} />
         <Still id="SilhouetteE005" component={SilhouetteE005} width={2620} height={2480} />
         <Still id="SketchStyleD" component={SketchStyleBoard} width={1080} height={1920} defaultProps={{ styleId: "D" as const }} />

@@ -1,0 +1,95 @@
+{
+ "dave": "none",
+ "final": {
+  "N01": {
+   "voice": "bm_fable",
+   "var": "b",
+   "seed": 404
+  },
+  "N02": {
+   "voice": "bm_fable",
+   "var": "a",
+   "seed": 606
+  },
+  "N03": {
+   "voice": "bm_fable",
+   "var": "b",
+   "seed": 303
+  },
+  "N03B": {
+   "voice": "bm_fable",
+   "var": "a",
+   "seed": 505
+  },
+  "N04": {
+   "voice": "bm_fable",
+   "var": "a",
+   "seed": 1010
+  },
+  "S01": {
+   "voice": "am_puck",
+   "var": "a",
+   "seed": 505
+  },
+  "P01": {
+   "voice": "af_heart",
+   "var": "a",
+   "seed": 404
+  },
+  "N05": {
+   "voice": "bm_fable",
+   "var": "b",
+   "seed": 707
+  }
+ },
+ "alt": [
+  {
+   "line": "N01",
+   "voice": "bm_fable",
+   "var": "b",
+   "seed": 909
+  },
+  {
+   "line": "N02",
+   "voice": "bm_fable",
+   "var": "b",
+   "seed": 202
+  },
+  {
+   "line": "N03",
+   "voice": "bm_fable",
+   "var": "b",
+   "seed": 404
+  },
+  {
+   "line": "N03B",
+   "voice": "bm_fable",
+   "var": "b",
+   "seed": 606
+  },
+  {
+   "line": "N04",
+   "voice": "bm_fable",
+   "var": "a",
+   "seed": 303
+  },
+  {
+   "line": "S01",
+   "voice": "am_puck",
+   "var": "b",
+   "seed": 909
+  },
+  {
+   "line": "P01",
+   "voice": "af_heart",
+   "var": "a",
+   "seed": 606
+  },
+  {
+   "line": "N05",
+   "voice": "bm_fable",
+   "var": "a",
+   "seed": 505
+  }
+ ]
+}
